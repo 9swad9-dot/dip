@@ -1,0 +1,16 @@
+PASS Preference persists across restart and organizations without changing working records
+PASS Existing generated cards text icons and XAML controls switch both directions
+PASS Calendar preserves selected date and month year decade navigation with themed templates
+PASS Dark text accents status badges and primary actions have sufficient contrast
+PASS Document paper text and table borders retain print colors in both themes
+PASS Remediation advice refreshes after editing and supports reviewed selection in both themes
+PASS Expired and unconfirmed products cannot be selected in the recommendation UI
+PASS Navigation removes regulator requests and header profile while retaining settings
+PASS Large process selector preserves hidden choices across filters bulk actions and read-only views
+PASS System relations save across reopen isolate organizations and retain KII rules in both themes
+PASS Sidebar keeps utilities fixed and opens the audit log inside settings
+PASS Integrated details toggle preserves selected record filters and per-organization preferences
+PASS Normative directory finds all workflow documents preserves classifiers and supports reading search
+PASS Offline reader displays all original pages formulas readable typography and no sources tab
+PASS Icon-only navigation preserves the page and saves expansion across restart
+PASS Protection directory searches certificate variants checks selected system and renders both themes

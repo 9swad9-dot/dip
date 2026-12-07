@@ -3,6 +3,7 @@ using System.Text;
 using System.Xml.Linq;
 using Kii.Core;
 
+if (args is ["--pp-demo", var destination]) { PracticeDemo.Run(destination); return; }
 if(args.FirstOrDefault()=="--verify-workflow-restart"){UsabilityTests.VerifyRestart(args[1]);return;}
 if(args.FirstOrDefault()=="--verify-history-restart"){ComplianceHistoryReviewTests.VerifyRestart(args[1]);return;}
 if(args.FirstOrDefault()=="--verify-systems-restart"){InformationSystemsTests.VerifyRestart(args[1]);return;}

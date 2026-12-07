@@ -1,0 +1,438 @@
+{
+  "publications": {
+    "69": {
+      "id": "69",
+      "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202306230016",
+      "status": 200,
+      "type": "pdf",
+      "bytes": 206017,
+      "sha256": "ab233741eb427ad4e4a1bd00ea17765a55b130cef4aafcd435ce5513c3ea5e42"
+    },
+    "68": {
+      "id": "68",
+      "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202007100002",
+      "status": 200,
+      "type": "pdf",
+      "bytes": 102242,
+      "sha256": "2231da9de94b304ef8f7d1c88d9b5c3cdf4066cb30eff05baa693bacb2789a25"
+    },
+    "77": {
+      "id": "77",
+      "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202108100027",
+      "status": 200,
+      "type": "pdf",
+      "bytes": 1842851,
+      "sha256": "05b481fb9a2a73c0500b85fe73490945cde3aa295cea899857ca93157e5a04b4"
+    },
+    "235": {
+      "id": "235",
+      "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001201802220016",
+      "status": 200,
+      "type": "pdf",
+      "bytes": 970895,
+      "sha256": "57f1562007356d658c66d52f7180ab4c1a4dc8c87267220be9371ee896bd080d"
+    },
+    "548": {
+      "id": "548",
+      "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202512300058",
+      "status": 200,
+      "finalUrl": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202512300058",
+      "type": "pdf",
+      "bytes": 415149,
+      "sha256": "61b0d81c56cfa8aa76ac335d98237efd9a4768ae05c0cdf7fe83a2137ca79430"
+    },
+    "1119": {
+      "id": "1119",
+      "url": "https://minobrnauki.gov.ru/open_ministry/gossluzhba/entry/files/Постановление Правительства РФ от 01.11.2012 N 1119  Об утве.pdf",
+      "status": 200,
+      "finalUrl": "https://minobrnauki.gov.ru/open_ministry/gossluzhba/entry/files/%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%B0%20%D0%A0%D0%A4%20%D0%BE%D1%82%2001.11.2012%20N%201119%20%20%D0%9E%D0%B1%20%D1%83%D1%82%D0%B2%D0%B5.pdf",
+      "type": "pdf",
+      "bytes": 138277,
+      "sha256": "ce134ca95525971ae9b253398e693b6c28ad4ca4f6a929727b35ed7fe18823fb"
+    },
+    "321": {
+      "id": "321",
+      "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202608310027",
+      "status": 200,
+      "finalUrl": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202608310027",
+      "type": "pdf",
+      "bytes": 577216,
+      "sha256": "be091f9196473ab68e79b7736e2fec07e3f280d3140c1db17bcf21ad28768cc8"
+    },
+    "297": {
+      "id": "297",
+      "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202608210010",
+      "status": 200,
+      "finalUrl": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202608210010",
+      "type": "pdf",
+      "bytes": 313298,
+      "sha256": "8ff4224e36c8efc3f4e7df5fa92f91be2a75365a9a2abea0e179f3aebcde0a59"
+    },
+    "553": {
+      "id": "553",
+      "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202512300059",
+      "status": 200,
+      "finalUrl": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202512300059",
+      "type": "pdf",
+      "bytes": 679704,
+      "sha256": "3d825579897e4f06021c8cee9e3ff49e323f2ae833cb7658145ec9ddc54eb7ba"
+    },
+    "60": {
+      "id": "60",
+      "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202606250029",
+      "status": 200,
+      "finalUrl": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202606250029",
+      "type": "pdf",
+      "bytes": 499237,
+      "sha256": "6e593135c8a5eaf574bc4751b0782f840eb905e5341ed23270485deccef6d74a"
+    },
+    "360": {
+      "id": "360",
+      "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202602260020",
+      "status": 200,
+      "finalUrl": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202602260020",
+      "type": "pdf",
+      "bytes": 33601562,
+      "sha256": "0d48cbeea7e517535dac72a135712179b2aab1375e4b3e56f2197d5ccf5ed444"
+    },
+    "1237": {
+      "id": "1237",
+      "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202605290092",
+      "status": 200,
+      "finalUrl": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202605290092",
+      "type": "pdf",
+      "bytes": 259391,
+      "sha256": "985af54a7242b5b40734c25082f330a13cdcf9fd8761bfaf3b048bc56e2e192c"
+    },
+    "21-official": {
+      "id": "21-official",
+      "url": "https://minjust.consultant.ru/files/6146",
+      "sha256": "248024338187c2bd7751db577a999e76e4c224b130aa5cebaae09c88c54cce5f",
+      "size": 1219132,
+      "localPublishedCopy": true
+    }
+  },
+  "comparisons": [
+    {
+      "html": "21.html",
+      "source": "21-official",
+      "pages": [
+        1,
+        20
+      ],
+      "method": "Windows OCR ru-RU, printed page range",
+      "distinctMatchingEightWordSequences": 2038,
+      "pdfDistinctEightWordSequences": 4345,
+      "localDistinctEightWordSequences": 4391,
+      "byPdfPage": {
+        "1": 46,
+        "2": 25,
+        "3": 193,
+        "4": 228,
+        "5": 294,
+        "6": 281,
+        "7": 282,
+        "8": 151,
+        "9": 21,
+        "10": 36,
+        "11": 56,
+        "12": 43,
+        "13": 55,
+        "14": 44,
+        "15": 42,
+        "16": 35,
+        "17": 70,
+        "18": 73,
+        "19": 55,
+        "20": 48
+      }
+    },
+    {
+      "html": "21.html",
+      "source": "68",
+      "pages": [
+        1,
+        2
+      ],
+      "method": "Windows OCR ru-RU, printed page range",
+      "distinctMatchingEightWordSequences": 84,
+      "pdfDistinctEightWordSequences": 368,
+      "localDistinctEightWordSequences": 4391,
+      "byPdfPage": {
+        "1": 51,
+        "2": 33
+      }
+    },
+    {
+      "html": "235.html",
+      "source": "235",
+      "pages": [
+        1,
+        13
+      ],
+      "method": "Windows OCR ru-RU, printed page range",
+      "distinctMatchingEightWordSequences": 2078,
+      "pdfDistinctEightWordSequences": 2866,
+      "localDistinctEightWordSequences": 3866,
+      "byPdfPage": {
+        "1": 31,
+        "2": 148,
+        "3": 174,
+        "4": 185,
+        "5": 211,
+        "6": 199,
+        "7": 244,
+        "8": 192,
+        "9": 172,
+        "10": 190,
+        "11": 222,
+        "12": 179,
+        "13": 19
+      }
+    },
+    {
+      "html": "235.html",
+      "source": "69",
+      "pages": [
+        1,
+        5
+      ],
+      "method": "Windows OCR ru-RU, printed page range",
+      "distinctMatchingEightWordSequences": 126,
+      "pdfDistinctEightWordSequences": 681,
+      "localDistinctEightWordSequences": 3866,
+      "byPdfPage": {
+        "1": 23,
+        "2": 17,
+        "3": 42,
+        "4": 74,
+        "5": 0
+      }
+    },
+    {
+      "html": "1119.html",
+      "source": "1119",
+      "pages": [
+        1,
+        6
+      ],
+      "method": "embedded PDF text",
+      "distinctMatchingEightWordSequences": 1116,
+      "pdfDistinctEightWordSequences": 1312,
+      "localDistinctEightWordSequences": 1375,
+      "byPdfPage": null
+    },
+    {
+      "html": "77.html",
+      "source": "77",
+      "pages": [
+        1,
+        28
+      ],
+      "method": "Windows OCR ru-RU, printed page range",
+      "distinctMatchingEightWordSequences": 4030,
+      "pdfDistinctEightWordSequences": 6074,
+      "localDistinctEightWordSequences": 6757,
+      "byPdfPage": {
+        "1": 65,
+        "2": 211,
+        "3": 193,
+        "4": 213,
+        "5": 255,
+        "6": 286,
+        "7": 288,
+        "8": 221,
+        "9": 269,
+        "10": 293,
+        "11": 271,
+        "12": 237,
+        "13": 101,
+        "14": 194,
+        "15": 227,
+        "16": 63,
+        "17": 27,
+        "18": 149,
+        "19": 112,
+        "20": 16,
+        "21": 33,
+        "22": 162,
+        "23": 31,
+        "24": 9,
+        "25": 39,
+        "26": 40,
+        "27": 171,
+        "28": 39
+      }
+    },
+    {
+      "html": "77.html",
+      "source": "60",
+      "pages": [
+        1,
+        8
+      ],
+      "method": "Windows OCR ru-RU, printed page range",
+      "distinctMatchingEightWordSequences": 1106,
+      "pdfDistinctEightWordSequences": 1703,
+      "localDistinctEightWordSequences": 6757,
+      "byPdfPage": {
+        "1": 44,
+        "2": 107,
+        "3": 169,
+        "4": 178,
+        "5": 174,
+        "6": 229,
+        "7": 165,
+        "8": 135
+      }
+    },
+    {
+      "html": "321.html",
+      "source": "321",
+      "pages": [
+        1,
+        11
+      ],
+      "method": "Windows OCR ru-RU, printed page range",
+      "distinctMatchingEightWordSequences": 1318,
+      "pdfDistinctEightWordSequences": 1862,
+      "localDistinctEightWordSequences": 1967,
+      "byPdfPage": {
+        "1": 60,
+        "2": 94,
+        "3": 83,
+        "4": 186,
+        "5": 141,
+        "6": 176,
+        "7": 219,
+        "8": 198,
+        "9": 135,
+        "10": 187,
+        "11": 0
+      }
+    },
+    {
+      "html": "297.html",
+      "source": "297",
+      "pages": [
+        1,
+        7
+      ],
+      "method": "Windows OCR ru-RU, printed page range",
+      "distinctMatchingEightWordSequences": 590,
+      "pdfDistinctEightWordSequences": 951,
+      "localDistinctEightWordSequences": 1021,
+      "byPdfPage": {
+        "1": 42,
+        "2": 40,
+        "3": 120,
+        "4": 127,
+        "5": 139,
+        "6": 168,
+        "7": 65
+      }
+    },
+    {
+      "html": "548.html",
+      "source": "548",
+      "pages": [
+        1,
+        8
+      ],
+      "method": "Windows OCR ru-RU, printed page range",
+      "distinctMatchingEightWordSequences": 680,
+      "pdfDistinctEightWordSequences": 1110,
+      "localDistinctEightWordSequences": 1083,
+      "byPdfPage": {
+        "1": 28,
+        "2": 91,
+        "3": 110,
+        "4": 149,
+        "5": 98,
+        "6": 183,
+        "7": 133,
+        "8": 46
+      }
+    },
+    {
+      "html": "553.html",
+      "source": "553",
+      "pages": [
+        1,
+        2
+      ],
+      "method": "Windows OCR ru-RU, printed page range",
+      "distinctMatchingEightWordSequences": 120,
+      "pdfDistinctEightWordSequences": 226,
+      "localDistinctEightWordSequences": 279,
+      "byPdfPage": {
+        "1": 73,
+        "2": 82
+      }
+    },
+    {
+      "html": "553-1.html",
+      "source": "553",
+      "pages": [
+        3,
+        10
+      ],
+      "method": "Windows OCR ru-RU, printed page range",
+      "distinctMatchingEightWordSequences": 1026,
+      "pdfDistinctEightWordSequences": 1550,
+      "localDistinctEightWordSequences": 1531,
+      "byPdfPage": {
+        "3": 123,
+        "4": 124,
+        "5": 167,
+        "6": 127,
+        "7": 177,
+        "8": 147,
+        "9": 127,
+        "10": 102
+      }
+    },
+    {
+      "html": "553-2.html",
+      "source": "553",
+      "pages": [
+        11,
+        12
+      ],
+      "method": "Windows OCR ru-RU, printed page range",
+      "distinctMatchingEightWordSequences": 182,
+      "pdfDistinctEightWordSequences": 273,
+      "localDistinctEightWordSequences": 266,
+      "byPdfPage": {
+        "11": 114,
+        "12": 93
+      }
+    },
+    {
+      "html": "378.html",
+      "officialUrl": "https://minjust.consultant.ru/files/11180#page=1",
+      "printedPage": 1,
+      "method": "selected phrase from the Ministry of Justice facsimile text index",
+      "matched": true,
+      "phrase": "утвердить прилагаемые Состав и содержание организационных и технических мер"
+    },
+    {
+      "html": "378-annex.html",
+      "officialUrl": "https://minjust.consultant.ru/files/11180#page=12",
+      "printedPage": 12,
+      "method": "selected phrase from the Ministry of Justice facsimile text index",
+      "matched": true,
+      "phrase": "назначение обладающего достаточными навыками должностного лица"
+    },
+    {
+      "html": "pravo-body-1.html",
+      "officialUrl": "http://pravo.gov.ru/proxy/ips/?doc_itself=&nd=609386261&page=1&rdk=1",
+      "method": "complete HTTP response equality against archived SHA-256",
+      "matched": true,
+      "downloadedOfficialScans": {
+        "360": true,
+        "1237": true
+      }
+    }
+  ]
+}

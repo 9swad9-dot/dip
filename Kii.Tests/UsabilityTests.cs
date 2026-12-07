@@ -19,6 +19,14 @@ static class UsabilityTests
         test("Evidence links preserve independent results, reuse one file, and survive reopening",()=>{
             var(s,a,b,oa,ob)=Setup();var e=Evidence(s,a,oa);var r=Assessment(s,oa);EvidenceLibrary.Link(s,r,r.Controls,e);Workflow.Save(s,r);var reopened=new Store(s.Root).Find(r.Id)!;check(reopened.Controls.All(c=>c.EvidenceFiles.Single().EvidenceId==e.Id),"Explicit links");check(reopened.Controls[0].State=="Реализовано"&&reopened.Controls[1].State=="Частично","No copied outcome");check(Directory.GetFiles(Path.Combine(s.Root,"files")).Length==1,"One stored file reused");check(EvidenceLibrary.Describe(reopened.Controls[0]).Contains(e.Attachments[0].Hash),"Export includes hash and version");
         });
+        test("Rejected bulk evidence selection leaves every control unchanged", () => {
+            var (s, org, _, obj, _) = Setup();
+            var document = Evidence(s, org, obj);
+            var assessment = Assessment(s, obj);
+            var before = JsonSerializer.Serialize(assessment.Controls);
+            reject(() => EvidenceLibrary.Link(s, assessment, [assessment.Controls[0], new Control()], document), "Foreign control in selection");
+            check(JsonSerializer.Serialize(assessment.Controls) == before, "Rejected selection was atomic");
+        });
         test("Evidence rejects foreign organization, foreign system, invalid dates and missing files",()=>{
             var(s,a,b,oa,ob)=Setup();var e=Evidence(s,a,oa);var r=Assessment(s,ob);reject(()=>EvidenceLibrary.Link(s,r,r.Controls,e),"Foreign organization");var second=Workflow.New("objects",s);second.Name="Другая система";Workflow.Save(s,second);r=Assessment(s,second);reject(()=>EvidenceLibrary.Link(s,r,r.Controls,e),"Foreign system");e.Fields["systemIds"]=ob.Id;reject(()=>Workflow.Save(s,e),"Foreign scope");e.Fields["systemIds"]=oa.Id;e.Fields["validFrom"]="2026-12-20";e.Fields["validUntil"]="2026-12-01";reject(()=>Workflow.Save(s,e),"Reversed dates");e.Fields.Remove("validFrom");e.Fields.Remove("validUntil");e.Attachments.Clear();reject(()=>Workflow.Save(s,e),"Missing files");
         });

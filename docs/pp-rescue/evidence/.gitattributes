@@ -1,0 +1,2 @@
+# Preserve the byte representation of captured evidence on every checkout.
+* -text

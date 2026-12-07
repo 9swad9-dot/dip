@@ -1,0 +1,10 @@
+﻿Не удалось добавить "C:\Users\local-user\AppData\Local\Temp/KII-PP-RESCUE-01/cli\.dotnet\tools" в переменную среды PATH. Добавьте этот каталог в PATH, чтобы использовать средства, установленные с помощью команды dotnet tool install.
+  Определение проектов для восстановления...
+  Восстановлен C:\Users\local-user\Desktop\kii\KII-Rescue\Kii.Desktop\Kii.Desktop.csproj (за 43 мс).
+  Kii.Desktop -> C:\Users\local-user\Desktop\kii\KII-Rescue\Kii.Desktop\bin\Release\net11.0-windows\KII.dll
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:04.56

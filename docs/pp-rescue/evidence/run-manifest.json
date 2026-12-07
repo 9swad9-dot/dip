@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-07",
+  "branch": "rescue/pp-2026-12-07",
+  "baseline": "0bfe8eb2d53c29db3c245824974442fe338dad93",
+  "applicationVersion": "1.15.0",
+  "sdk": "11.0.100",
+  "runtime": "11.0.0",
+  "dotnetExe": "C:\\Program Files\\dotnet\\dotnet.exe",
+  "targetTFM": [
+    "net11.0",
+    "net11.0-windows"
+  ],
+  "tempRoot": "%TEMP%/KII-PP-RESCUE-01",
+  "inputDigest": {
+    "sha256": "a0a34e5d61cb621b4905f9fbb4c2d9162576e9ef237081b4173167b7466a910a",
+    "files": 562,
+    "algorithm": "UTF-8 of sorted forward slash relative path, TAB, lowercase SHA-256 of raw bytes, LF. Case-sensitive Unicode lexical sort. Includes three project folders excluding bin/obj: C#, csproj, XAML, ICO, manifest and the whole ReferenceData folder; NormativeFiles.props, NuGet.Config, build.ps1, .gitattributes, and the 63 paths in source-hashes.json."
+  },
+  "finalBinaries": {
+    "Kii.Desktop/bin/Release/net11.0-windows/KII.dll": "bf13862ffd215ca3d2edd405a530968748b80f676ff5ecd733ab32cfee972ec3",
+    "Kii.Tests/bin/Release/net11.0/Kii.Tests.dll": "2f3c73d471a656c44ec479dc59d0ce0250c0bf2061faccefccaaf557f81f897f",
+    "Kii.UiTests/bin/Release/net11.0-windows/Kii.UiTests.dll": "f4555b68ad28bb386a042f77929df4abbe837082d52efbafcbfc03f3fb416a7f",
+    "<TEMP>/delivery11/release/KII/KII.exe": "55f538cea6ffb1a26f77c8ce60d6012803f04dfcd9caf3b12f031ba13cf37de7",
+    "<TEMP>/delivery11/release/KII/KII.dll": "c2e4aa42ef4195d5e1027905a1e44ae252a3733e1dbd77728c84b795bb4e9d44"
+  },
+  "targetRuns": [
+    {
+      "id": "target-baseline-build",
+      "source": "baseline11",
+      "command": "dotnet build Kii.Desktop/Kii.Desktop.csproj -c Release --nologo --disable-build-servers",
+      "exitCode": 0,
+      "evidence": "net11-baseline-build.log"
+    },
+    {
+      "id": "target-baseline-core",
+      "source": "baseline11",
+      "command": "dotnet run --project Kii.Tests -c Release --disable-build-servers -- <TEMP>/net11-baseline-core",
+      "exitCode": 1,
+      "evidence": "net11-baseline-core.log"
+    },
+    {
+      "id": "target-baseline-ui",
+      "source": "baseline11",
+      "command": "dotnet run --project Kii.UiTests -c Release --disable-build-servers -- <TEMP>/net11-baseline-ui",
+      "exitCode": 0,
+      "evidence": "net11-baseline-ui.log"
+    },
+    {
+      "id": "target-desktop",
+      "source": "worktree",
+      "command": "dotnet build Kii.Desktop/Kii.Desktop.csproj -c Release --nologo --disable-build-servers",
+      "exitCode": 0,
+      "evidence": "net11-build.log"
+    },
+    {
+      "id": "target-intermediate-core",
+      "source": "worktree before 13 snapshot recoveries",
+      "command": "dotnet run --project Kii.Tests -c Release --disable-build-servers -- <TEMP>/net11-core",
+      "exitCode": 1,
+      "evidence": "net11-core-intermediate.log"
+    },
+    {
+      "id": "target-intermediate-ui",
+      "source": "same",
+      "command": "dotnet run --project Kii.UiTests -c Release --disable-build-servers -- <TEMP>/net11-ui",
+      "exitCode": 0,
+      "evidence": "net11-ui-intermediate.log"
+    },
+    {
+      "id": "target-final-core",
+      "source": "worktree",
+      "command": "dotnet run --project Kii.Tests -c Release --disable-build-servers -- <TEMP>/net11-final-core",
+      "exitCode": 0,
+      "evidence": "net11-core.log"
+    },
+    {
+      "id": "target-final-ui",
+      "source": "worktree",
+      "command": "dotnet run --project Kii.UiTests -c Release --disable-build-servers -- <TEMP>/net11-final-ui",
+      "exitCode": 0,
+      "evidence": "net11-ui.log"
+    },
+    {
+      "id": "target-demo",
+      "source": "worktree",
+      "command": "dotnet run --no-build --project Kii.Tests -c Release -- --pp-demo <TEMP>/demo11",
+      "exitCode": 0,
+      "evidence": "net11-demo.log"
+    },
+    {
+      "id": "clean-package-before",
+      "source": "portable11",
+      "command": "build.ps1 -NoArchive -SkipTests",
+      "exitCode": 1,
+      "evidence": "net11-portable-before.log"
+    },
+    {
+      "id": "package-after-script-fix",
+      "source": "portable11",
+      "command": "build.ps1 -NoArchive -SkipTests",
+      "exitCode": 0,
+      "evidence": "net11-portable.log"
+    },
+    {
+      "id": "final-package-with-tests",
+      "source": "delivery11",
+      "command": "build.ps1 -NoArchive",
+      "exitCode": 0,
+      "evidence": "net11-delivery.log"
+    },
+    {
+      "id": "synthetic-cleanup",
+      "source": "isolated tool copy",
+      "command": "python -B tools/test-organization-cleanup.py",
+      "exitCode": 0,
+      "evidence": "cleanup.log"
+    }
+  ],
+  "initialDiagnosticsSdk8": {
+    "runs": [
+      {
+        "id": "target-before",
+        "command": "dotnet build Kii.Desktop/Kii.Desktop.csproj -c Release --nologo",
+        "exitCode": 1,
+        "evidence": "baseline-sdk8.log"
+      },
+      {
+        "id": "core-before",
+        "command": "dotnet run --project Kii.Tests -c Release --disable-build-servers -- <TEMP>/before",
+        "exitCode": 1,
+        "evidence": "before.log"
+      },
+      {
+        "id": "ui-before-isolated",
+        "command": "dotnet run --project Kii.UiTests -c Release --disable-build-servers -- <TEMP>/ui-baseline-isolated",
+        "exitCode": 0,
+        "evidence": "ui-isolated.log"
+      },
+      {
+        "id": "regression-red",
+        "command": "dotnet run --project Kii.Tests -c Release --disable-build-servers -- <TEMP>/red",
+        "exitCode": 1,
+        "evidence": "red.log"
+      },
+      {
+        "id": "publication",
+        "command": "dotnet run --project Kii.Tests -c Release --disable-build-servers -- <TEMP>/red-publish --publication-only",
+        "exitCode": 0,
+        "evidence": "publication.log"
+      },
+      {
+        "id": "core-after",
+        "command": "dotnet run --project Kii.Tests -c Release --disable-build-servers -- <TEMP>/after",
+        "exitCode": 1,
+        "evidence": "after.log"
+      },
+      {
+        "id": "ui-after",
+        "command": "dotnet run --project Kii.UiTests -c Release --disable-build-servers -- <TEMP>/ui-final",
+        "exitCode": 0,
+        "evidence": "ui-final.log"
+      },
+      {
+        "id": "demo",
+        "command": "Kii.Tests.exe --pp-demo <TEMP>/demo",
+        "exitCode": 0,
+        "evidence": "observations.json"
+      },
+      {
+        "id": "target-desktop-after",
+        "command": "dotnet build Kii.Desktop/Kii.Desktop.csproj -c Release --nologo",
+        "exitCode": 1,
+        "evidence": "target-desktop.log"
+      },
+      {
+        "id": "target-core-after",
+        "command": "dotnet run --project Kii.Tests -c Release -- <TEMP>/target-core",
+        "exitCode": 1,
+        "evidence": "target-core.log"
+      },
+      {
+        "id": "target-ui-after",
+        "command": "dotnet run --project Kii.UiTests -c Release -- <TEMP>/target-ui",
+        "exitCode": 1,
+        "evidence": "target-ui.log"
+      }
+    ],
+    "temporaryDiagnosticBinarySha256": {
+      "Kii.Desktop/bin/Release/net8.0-windows/KII.dll": "9bfbd92b2d3f642aeb78229168e1fa926bd667589b1e771bd385ed9f34108ec5",
+      "Kii.Tests/bin/Release/net8.0/Kii.Tests.dll": "2ce4b11f59dca1f50c2297c9be81b97cb31b2d2a75357dced1258bb45de33a9a",
+      "Kii.UiTests/bin/Release/net8.0-windows/Kii.UiTests.dll": "a1932ef03b4bfe92f4cc34ceeff2dfc99b7e9f7d9b8dbabba342b354cc702506"
+    }
+  },
+  "evidenceSha256": {
+    "after.log": "28c8e125f0484db35061242e38ab810b5faae389f666d770154276739962def9",
+    "automatic-matrix-decisions.json": "829e1d83288cfeb0027e21e11cd66abe6f8e9d5a78cf38c66d90843613e1eb1d",
+    "automatic-matrix-missing.json": "20e6ff05a9b6e14708dbbdf05a88115354f328d68dfd028eed7e9984b99918f4",
+    "baseline-sdk8.log": "caf6aeeaa15161753be8f2b8861a3920a591031f6510cb51fa5c93ee206de96d",
+    "before.log": "9d8ae7043a128bed8d73a648c252e0f98513416d3183df7463ff16075d1a7e84",
+    "cleanup.log": "63b21d0e861983e7a4e535d1d67bec4fb66468c058d7556d2a7c7e4a9cafa3d7",
+    "encoding-study.json": "77ae7a7894cd3f4a30051c70047c8eaca2b87b66cb8734593b08c3a1b46f4228",
+    "history.png": "ec847aac2721949b8ba1b602a3b8ccaeeab48c3159e063d5e7146d24e1dbfd13",
+    "manual-comparison.xlsx": "7a9c1814ab866176b9d0542d01d4fd5375d614b61e3603b46980cae759916824",
+    "net11-baseline-build.log": "39b24abab7e4c3c1b5f4e3fc3cec06b136ca73b113721963370d1a67d579eb57",
+    "net11-baseline-core.log": "c585e00e83706e92263ac32fbf35fa3fe3194fad7406e34a508906e15174568c",
+    "net11-baseline-ui.log": "3feb9c3fc8e8536349fc80078c1bf6d0059817b39fda708be7d6084ccdc0ac97",
+    "net11-build.log": "ba2f972eb82250ae3d639f2311e0473a0849c9622ff8aa047b95123ed81a0d64",
+    "net11-core-intermediate.log": "9cb6e4c95e927076c9eb59e1e8ef9e421cfe2cb443b35f719a71fdf4d8ab3d0d",
+    "net11-core.log": "04b34498a46d9d483e408cf849bebaec3e3a302d0f44b500918e64d2d1dd24be",
+    "net11-delivery.log": "7b4971290bc9d270bf75191b888b76aa8387c6a47d33fb508e491025fe866f30",
+    "net11-demo.log": "ea139cdcb9e0585bbea16efd851bc12566dfc35dea58c2d87f6171bd0e9baeea",
+    "net11-portable-before.log": "2aeb38545cd00417823bc42311a03686f9461957603ba37bc644f9f35143c3c1",
+    "net11-portable-startup.json": "aed46a4b7792ce221504b69f3de894f4209f6053d538e3c4674a24cd077a8713",
+    "net11-portable.log": "51750864219335f2d75fc788be1953cfca641b1a916c0a359a989a8525e6f4d7",
+    "net11-startup.json": "64e4ad6907c1573e203feeb37b5b710277ac7ec8ac6dee7c0e367ce9c30d78c7",
+    "net11-ui-intermediate.log": "3feb9c3fc8e8536349fc80078c1bf6d0059817b39fda708be7d6084ccdc0ac97",
+    "net11-ui.log": "3feb9c3fc8e8536349fc80078c1bf6d0059817b39fda708be7d6084ccdc0ac97",
+    "observations.json": "a956823e31328b1e6c9882c6ea8465b8565de3bdd6f6912faf23b2b9e0cb0a69",
+    "official-comparison.json": "0367e519b96f8d6bb667826ee02da19ace113860b1ef79401095f3e582886b24",
+    "publication.log": "18beac42e9666c3ca8367e1cd812bf014eb4e663a6132cd0cb7231dabf40f9c2",
+    "red.log": "e5a9089e3844ec2a6952caf4953d620a2a43ee331e9496c971ed1eb40cdebeec",
+    "sdk11.log": "6c16ef99cf92542ce4c36bc44018b73433e7afaa5aa10f28e78e9b170b71a7a8",
+    "selection.png": "7405041d8995568481c9ecc89e620e0aaf5b58a953599afc36dc339cce4d1916",
+    "source-hashes.json": "2c28a3e94f7ddad5b007677e8ef55b1a584892ec2eefe83d9caa78035bbed471",
+    "SOURCE_INTEGRITY.md": "3c80d9e873c8dd4431ed542fbfee7cc897a948fc628a01aafbaec4cfaa1178d6",
+    "synthetic-letter.docx": "a30dc6ce4ea412802b3bfd6c43450662e6075b819d7f875a76dfb6f3f1d56e08",
+    "synthetic-registry.docx": "a60b213b1dffab061d3bc8bbab0d57db0f91b2f466aa015a440c064b0878750a",
+    "target-core.log": "d1b3b71759cabee2009eff54545b5441bbe61ad1d724e8817d086529d29c31a1",
+    "target-desktop.log": "587b4469f01987527de3f1341cbad0b260561fbe27c06f1b45b2caf4391d152f",
+    "target-ui.log": "107a4bd3fdfe6dc4a48c4dc36f99e14ecac8e433e23e44d9665242d26935bc10",
+    "ui-final.log": "e63ac77e38b860ca9b1f3cfe424a0137b98dc33e57355a3db9fd509682e989d1",
+    "ui-isolated.log": "e63ac77e38b860ca9b1f3cfe424a0137b98dc33e57355a3db9fd509682e989d1",
+    "wpf-reader.png": "51cbefc9817cd8d8da45840b053fd329b24ec6aa3c1a6f2c86a65d5c64442d2f",
+    "wpf-registry.png": "8bc70efc6cb3f6c799d44b61589641b073326d8aee5a7ba8cf6fec12be813cf7"
+  }
+}

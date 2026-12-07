@@ -1,0 +1,8 @@
+PASS 236 schema contains all 34 numbered rows including the 2025 additions
+PASS Signing is blocked for incomplete processes while draft export remains available
+PASS Signing a category-only assessment rechecks its linked file after completion
+PASS Completed datasets produce signing-ready documents with signatures, A4 and page numbers
+PASS ODS is a real OpenDocument spreadsheet and matches all form 236 values
+PASS Submission package contains paper documents, ODS and cover letter without internal models
+PASS Publication rejects missing form values, missing signatory authority and outdated criteria
+PASS Signing-ready documents and submission packages isolate two complete organizations with same-named objects

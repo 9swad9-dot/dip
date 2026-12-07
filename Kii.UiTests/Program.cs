@@ -13,6 +13,7 @@ static class Program
     static int Main(string[] args)
     {
         var root=Path.GetFullPath(args[0]);Directory.CreateDirectory(root);
+        Environment.SetEnvironmentVariable("KII_DATA_DIR", Path.Combine(root, "application-startup"));
         var app=new Kii.App();app.InitializeComponent();var results=new List<string>();
         void Check(bool value,string label){if(!value)throw new Exception(label);}
         void Test(string name,Action action){try{action();results.Add("PASS "+name);}catch(Exception e){results.Add("FAIL "+name+": "+e);}Console.WriteLine(results[^1]);}

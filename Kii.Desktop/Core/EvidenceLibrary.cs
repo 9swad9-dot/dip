@@ -51,7 +51,14 @@ public static class EvidenceLibrary
         if(evidence.Module!="evidence"||!Covers(evidence,assessment))throw new InvalidOperationException("Подтверждение не относится к системе или организации оценки");
         var reference=new EvidenceReference{EvidenceId=evidence.Id,Name=evidence.Name,Version=evidence.Get("version"),Fingerprint=Fingerprint(evidence),Reviewer=store.Author,Files=JsonSerializer.Deserialize<List<Attachment>>(JsonSerializer.Serialize(evidence.Attachments))!};
         var probe=new Control{EvidenceFiles=[reference]};var issues=Issues(store,assessment,probe);if(issues.Count>0)throw new InvalidOperationException(string.Join("\n",issues));
-        foreach(var c in controls){if(!assessment.Controls.Contains(c))throw new InvalidOperationException("Проверка не принадлежит этой оценке");c.EvidenceFiles.RemoveAll(r=>r.EvidenceId==evidence.Id);c.EvidenceFiles.Add(JsonSerializer.Deserialize<EvidenceReference>(JsonSerializer.Serialize(reference))!);}
+        var selected = controls.ToList();
+        if (selected.Any(c => !assessment.Controls.Contains(c)))
+            throw new InvalidOperationException("Проверка не принадлежит этой оценке");
+        foreach (var c in selected)
+        {
+            c.EvidenceFiles.RemoveAll(r => r.EvidenceId == evidence.Id);
+            c.EvidenceFiles.Add(JsonSerializer.Deserialize<EvidenceReference>(JsonSerializer.Serialize(reference))!);
+        }
     }
     public static string Describe(Control c)=>c.Evidence+string.Concat(c.EvidenceFiles.Select(r=>"\nДокумент: "+r.Name+" · версия "+r.Version+" · проверено "+r.Reviewed.ToString("dd.MM.yyyy")+" · "+r.Reviewer+string.Concat(r.Files.Select(f=>"\nФайл: "+f.Name+" · SHA-256 "+f.Hash))));
     public static void ValidateAssessment(Store store,Record assessment){foreach(var c in assessment.Controls){var issues=Issues(store,assessment,c);if(issues.Count>0)throw new InvalidOperationException(c.Code+": "+string.Join("\n",issues));}}

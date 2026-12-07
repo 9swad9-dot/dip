@@ -25,6 +25,31 @@ static class PublicationTests
         var assessment=Workflow.New("compliance",s,obj.Id,automaticCompliance:false);assessment.Fields["docNumber"]="ОС-1";assessment.Fields["docDate"]="2026-12-03";assessment.Fields["basis"]="Приказ о проведении проверки и программа испытаний";assessment.Fields["scope"]="Значимый объект III категории в границах утверждённой модели угроз";assessment.Fields["method"]="Анализ документов, осмотр конфигурации и проверка контрольных сценариев";assessment.Fields["adaptationRationale"]="Базовый набор для III категории применён полностью; дополнения рассмотрены по модели угроз";assessment.Fields["reviewers"]="Александр Губанов · эксперт проверки";assessment.Fields["conclusion"]="Выявлено одно несоответствие; мероприятия, исполнитель и срок включены в план устранения.";
         foreach(var control in assessment.Controls){control.State="Реализовано";control.Evidence="Реализация подтверждена протоколом проверки конфигурации и контрольными испытаниями.";}assessment.Controls[0].State="Не реализовано";assessment.Controls[0].Evidence="Подтверждающий регламент не представлен; факт отсутствия зафиксирован в протоколе проверки.";assessment.Controls[0].Recommendation="Разработать и утвердить регламент, провести контрольную проверку.";Workflow.Save(s,assessment);Workflow.CreateRemediationTasks(s,assessment);Workflow.Save(s,assessment,complete:true);
         var artifacts=Path.Combine(root,"publication-documents");Directory.CreateDirectory(artifacts);
+        test("Signing a category-only assessment rechecks its linked file after completion", () => {
+            var isolated = new Store(Path.Combine(root, "publication-evidence"));
+            var backup = Path.Combine(isolated.Root, "fixture.zip");
+            Transfer.Backup(s, backup);
+            Transfer.Restore(isolated, backup);
+            var document = Workflow.New("evidence", isolated);
+            Organizations.Assign(isolated, document, obj.OrganizationId);
+            document.Name = "Учебный протокол для выпуска";
+            document.Status = "Действует";
+            var path = Path.Combine(isolated.Root, "synthetic-proof.txt");
+            File.WriteAllText(path, "Учебное подтверждение");
+            document.Attachments.Add(isolated.AddFile(path));
+            Workflow.Save(isolated, document);
+            var current = assessment.Clone();
+            current.Id = Guid.NewGuid().ToString("N");
+            current.Status = Modules.Statuses("compliance")[0];
+            EvidenceLibrary.Link(isolated, current, [current.Controls[0]], document);
+            Workflow.Save(isolated, current, complete: true);
+            const string type = "Оценка соответствия";
+            var signed = Reports.Build(isolated, obj, type, true);
+            check(signed.Sections.SelectMany(s => s.Rows).SelectMany(row => row).Any(cell => cell.Contains(document.Name)), "Reviewed the new assessment");
+            File.AppendAllText(isolated.ResolveFile(document.Attachments[0]), " Изменено");
+            reject(() => Reports.Build(isolated, obj, type, true), "Changed file prevents signing");
+            check(Reports.Build(isolated, obj, type).Issues.Any(i => i.Contains("изменён")), "Draft identifies the evidence problem");
+        });
         test("Completed datasets produce signing-ready documents with signatures, A4 and page numbers",()=>{
             foreach(var type in Reports.Types){var report=Reports.Build(s,type=="Перечень объектов КИИ"?null:obj,type,true);check(report.ForSigning&&report.Issues.Count==0,"Ready: "+type);var stem=Array.IndexOf(Reports.Types,type).ToString("D2");var path=Path.Combine(artifacts,stem+".docx");Reports.Docx(path,report);File.WriteAllText(Path.Combine(artifacts,stem+".json"),JsonSerializer.Serialize(report,new JsonSerializerOptions{IncludeFields=true}));using var zip=ZipFile.OpenRead(path);using var reader=new StreamReader(zip.GetEntry("word/document.xml")!.Open());var xml=XDocument.Parse(reader.ReadToEnd());check(!xml.Root!.Value.Contains("ЧЕРНОВИК")&&!xml.Root.Value.Contains("РАБОЧЕЕ ПРОСТРАНСТВО"),"No UI branding or draft in release");check(xml.Root.Value.Contains("Подписи")&&xml.Root.Value.Contains(org.Get("headName")),"Signature blocks");check(xml.Root.Value.Contains(org.Name),"Printed legal entity identity");check(zip.GetEntry("word/footer1.xml")!=null,"Page footer");}
         });

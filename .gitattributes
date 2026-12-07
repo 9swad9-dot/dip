@@ -1,0 +1,33 @@
+# Preserve line endings of bundled source snapshots with a known byte-level SHA-256.
+sources/raw/127-table.html text eol=crlf
+sources/raw/187/article-*.html text eol=lf
+sources/raw/239-consolidated.html text eol=lf
+sources/raw/239-order.html text eol=lf
+sources/raw/239-section-*.html text eol=lf
+sources/raw/categorization/1762.html text eol=crlf
+sources/raw/categorization/58-current.html text eol=crlf
+sources/raw/categorization/calendar-*.html text eol=lf
+sources/raw/compliance/117-full.html text eol=lf
+sources/raw/compliance/31-current.html text eol=lf
+sources/raw/compliance/547.html text eol=lf
+sources/raw/compliance/method-2026.html text eol=lf
+sources/raw/normative-extra/tk112.html text eol=lf
+sources/raw/sector/246-web.txt text eol=lf
+sources/raw/sector/[0-9]*.html text eol=lf
+sources/report-templates/236-2025.html text eol=crlf
+sources/report-templates/threat-method-2021.html text eol=lf
+
+# Exact snapshots with mixed CRLF and LF must bypass text normalization.
+sources/raw/compliance/21.html -text
+sources/raw/compliance/235.html -text
+sources/raw/compliance/1119.html -text
+sources/raw/compliance/378-annex.html -text
+sources/raw/compliance/378.html -text
+sources/raw/compliance/77.html -text
+sources/raw/compliance/321.html -text
+sources/raw/compliance/297.html -text
+sources/raw/compliance/548.html -text
+sources/raw/compliance/553-1.html -text
+sources/raw/compliance/553-2.html -text
+sources/raw/compliance/553.html -text
+sources/raw/industry360/pravo-body-1.html -text

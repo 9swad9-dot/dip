@@ -1,0 +1,13 @@
+﻿{
+    "Framework":  "net11.0-windows",
+    "Executable":  "delivery11/release/KII/KII.exe",
+    "Workspace":  "synthetic/demo11",
+    "WindowTitle":  "КИИ",
+    "CoreClr":  [
+                    "C:\\Users\\local-user\\AppData\\Local\\Temp\\KII-PP-RESCUE-01\\delivery11\\release\\KII\\runtime\\shared\\Microsoft.NETCore.App\\11.0.0\\coreclr.dll"
+                ],
+    "MainWindowDetected":  true,
+    "CloseMainWindow":  true,
+    "GracefulExit":  true,
+    "ExitCode":  0
+}

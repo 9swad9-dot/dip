@@ -1,0 +1,4 @@
+﻿PASS Scoped cleanup preserves other organization bytes shared references and shared attachment
+PASS Identity and backup location mismatches fail before mutation
+PASS Foreign organization dependencies prevent destructive cleanup
+Artifacts: C:\Users\local-user\AppData\Local\Temp\KII-PP-RESCUE-01\compat\test-results\cleanup-tests\run-6q89vxy9

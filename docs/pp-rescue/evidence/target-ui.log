@@ -1,0 +1,10 @@
+﻿C:\Program Files\dotnet\sdk\8.0.425\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.TargetFrameworkInference.targets(166,5): error NETSDK1045: текущий пакет SDK для .NET не поддерживает нацеливание .NET 11.0. Выберите .NET 8.0 или более раннюю версию либо используйте версию пакета SDK для .NET, которая поддерживает .NET 11.0. Скачайте SDK для .NET по ссылке https://aka.ms/dotnet/download [C:\Users\local-user\Desktop\kii\KII-Rescue\Kii.Desktop\Kii.Desktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.425\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.TargetFrameworkInference.targets(166,5): error NETSDK1045: текущий пакет SDK для .NET не поддерживает нацеливание .NET 11.0. Выберите .NET 8.0 или более раннюю версию либо используйте версию пакета SDK для .NET, которая поддерживает .NET 11.0. Скачайте SDK для .NET по ссылке https://aka.ms/dotnet/download [C:\Users\local-user\Desktop\kii\KII-Rescue\Kii.UiTests\Kii.UiTests.csproj]
+dotnet : 
+строка:2 знак:94
++ ... OPTOUT='1'; dotnet run --project Kii.UiTests -c Release -- "$env:TEMP ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Ошибка сборки. Устраните ошибки сборки и повторите попытку.

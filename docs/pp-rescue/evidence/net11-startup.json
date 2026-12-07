@@ -1,0 +1,10 @@
+﻿{
+    "Framework":  "net11.0-windows",
+    "Executable":  "Kii.Desktop/bin/Release/net11.0-windows/KII.exe",
+    "Workspace":  "synthetic/demo11",
+    "WindowTitle":  "КИИ",
+    "MainWindowDetected":  true,
+    "CloseMainWindow":  true,
+    "GracefulExit":  true,
+    "ExitCode":  0
+}

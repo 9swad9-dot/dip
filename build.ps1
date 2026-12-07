@@ -44,7 +44,7 @@ foreach ($obsolete in @('Kii.Desktop.exe','Kii.Desktop.dll','Kii.Desktop.pdb','K
 
 # AppHostRelativeDotNet value used by an isolated UI preview.
 
-& dotnet build (Join-Path $projectRoot 'Kii.Desktop/Kii.Desktop.csproj') -c Release --no-restore --nologo --disable-build-servers -t:Rebuild -p:AppHostRelativeDotNet=runtime -p:AppHostDotNetSearch=AppRelative
+& dotnet build (Join-Path $projectRoot 'Kii.Desktop/Kii.Desktop.csproj') -c Release --nologo --disable-build-servers -t:Rebuild -p:AppHostRelativeDotNet=runtime -p:AppHostDotNetSearch=AppRelative
 
 if ($LASTEXITCODE -ne 0) { throw 'Build failed.' }
 

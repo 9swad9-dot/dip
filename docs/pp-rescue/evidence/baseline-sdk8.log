@@ -1,0 +1,28 @@
+﻿Не удалось добавить "C:\Users\local-user\AppData\Local\Temp/KII-PP-RESCUE-01/cli\.dotnet\tools" в переменную среды PATH. Добавьте этот каталог в PATH, чтобы использовать средства, установленные с помощью команды dotnet tool install.
+
+Вас приветствует .NET 8.0!
+---------------------
+Версия пакета SDK: 8.0.425
+
+----------------
+Установлен сертификат разработки ASP.NET Core HTTPS.
+Чтобы доверять сертификату, выполните команду "dotnet dev-certs https --trust"
+Дополнительные сведения об HTTPS: https://aka.ms/dotnet-https
+
+----------------
+Как написать свое первое приложение: https://aka.ms/dotnet-hello-world
+Узнать о новых возможностях: https://aka.ms/dotnet-whats-new
+Просмотреть документацию: https://aka.ms/dotnet-docs
+Сообщить о проблемах и найти исходный код на GitHub: https://github.com/dotnet/core
+Для просмотра доступных команд введите команду "dotnet --help" или посетите следующую страницу: https://aka.ms/dotnet-cli.
+--------------------------------------------------------------------------------------
+  Определение проектов для восстановления...
+C:\Program Files\dotnet\sdk\8.0.425\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.TargetFrameworkInference.targets(166,5): error NETSDK1045: текущий пакет SDK для .NET не поддерживает нацеливание .NET 11.0. Выберите .NET 8.0 или более раннюю версию либо используйте версию пакета SDK для .NET, которая поддерживает .NET 11.0. Скачайте SDK для .NET по ссылке https://aka.ms/dotnet/download [C:\Users\local-user\Desktop\kii\KII-Rescue\Kii.Desktop\Kii.Desktop.csproj]
+
+Ошибка сборки.
+
+C:\Program Files\dotnet\sdk\8.0.425\Sdks\Microsoft.NET.Sdk\targets\Microsoft.NET.TargetFrameworkInference.targets(166,5): error NETSDK1045: текущий пакет SDK для .NET не поддерживает нацеливание .NET 11.0. Выберите .NET 8.0 или более раннюю версию либо используйте версию пакета SDK для .NET, которая поддерживает .NET 11.0. Скачайте SDK для .NET по ссылке https://aka.ms/dotnet/download [C:\Users\local-user\Desktop\kii\KII-Rescue\Kii.Desktop\Kii.Desktop.csproj]
+    Предупреждений: 0
+    Ошибок: 1
+
+Прошло времени 00:00:00.39

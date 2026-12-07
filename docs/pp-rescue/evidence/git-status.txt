@@ -1,0 +1,131 @@
+﻿ M Kii.Desktop/Core/Database.cs
+ M Kii.Desktop/Core/EvidenceLibrary.cs
+ M Kii.Desktop/Core/Organizations.cs
+ M Kii.Tests/ComplianceChangeTests.cs
+ M Kii.Tests/Program.cs
+ M Kii.Tests/PublicationTests.cs
+ M Kii.Tests/UsabilityTests.cs
+ M Kii.UiTests/Program.cs
+ M build.ps1
+ M sources/raw/187/article-1.html
+ M sources/raw/187/article-10.html
+ M sources/raw/187/article-11.html
+ M sources/raw/187/article-12.html
+ M sources/raw/187/article-13.html
+ M sources/raw/187/article-14.html
+ M sources/raw/187/article-15.html
+ M sources/raw/187/article-2.html
+ M sources/raw/187/article-3.html
+ M sources/raw/187/article-4.html
+ M sources/raw/187/article-5.html
+ M sources/raw/187/article-6.html
+ M sources/raw/187/article-7.html
+ M sources/raw/187/article-8.html
+ M sources/raw/187/article-9.html
+ M sources/raw/239-consolidated.html
+ M sources/raw/239-order.html
+ M sources/raw/239-section-i.html
+ M sources/raw/239-section-ii-5.html
+ M sources/raw/239-section-ii-6.html
+ M sources/raw/239-section-ii-7.html
+ M sources/raw/239-section-ii-8.html
+ M sources/raw/239-section-ii-9.html
+ M sources/raw/239-section-ii.html
+ M sources/raw/239-section-iii.html
+ M sources/raw/239-section-iv.html
+ M sources/raw/categorization/calendar-2026.html
+ M sources/raw/categorization/calendar-2027.html
+ M sources/raw/compliance/1119.html
+ M sources/raw/compliance/117-full.html
+ M sources/raw/compliance/21.html
+ M sources/raw/compliance/235.html
+ M sources/raw/compliance/297.html
+ M sources/raw/compliance/31-current.html
+ M sources/raw/compliance/321.html
+ M sources/raw/compliance/378-annex.html
+ M sources/raw/compliance/378.html
+ M sources/raw/compliance/547.html
+ M sources/raw/compliance/548.html
+ M sources/raw/compliance/553-1.html
+ M sources/raw/compliance/553-2.html
+ M sources/raw/compliance/553.html
+ M sources/raw/compliance/77.html
+ M sources/raw/compliance/method-2026.html
+ M sources/raw/industry360/pravo-body-1.html
+ M sources/raw/normative-extra/tk112.html
+ M sources/raw/sector/1487.html
+ M sources/raw/sector/246-web.txt
+ M sources/raw/sector/303.html
+ M sources/raw/sector/356.html
+ M sources/raw/sector/4.html
+ M sources/raw/sector/402.html
+ M sources/raw/sector/796.html
+ M sources/raw/sector/92.html
+ M sources/report-templates/threat-method-2021.html
+?? .gitattributes
+?? Kii.Tests/PracticeDemo.cs
+?? docs/pp-rescue/00_BASELINE.md
+?? docs/pp-rescue/01_ARCHITECTURE.md
+?? docs/pp-rescue/02_FUNCTIONAL_INVENTORY.md
+?? docs/pp-rescue/03_REPORT_TRACEABILITY.md
+?? docs/pp-rescue/04_DEFECT_REGISTER.md
+?? docs/pp-rescue/05_REGULATORY_RESEARCH.md
+?? docs/pp-rescue/06_REGULATORY_TRACEABILITY.md
+?? docs/pp-rescue/07_REFERENCE_CASES.md
+?? docs/pp-rescue/08_ANALOGS_RESEARCH.md
+?? docs/pp-rescue/09_COMPARISON_MATRIX.md
+?? docs/pp-rescue/10_PRACTICAL_VALUE.md
+?? docs/pp-rescue/11_IMPLEMENTATION_CHANGES.md
+?? docs/pp-rescue/12_TEST_RESULTS.md
+?? docs/pp-rescue/13_EXPERIMENTS.md
+?? docs/pp-rescue/14_MANUAL_COMPARISON.md
+?? docs/pp-rescue/15_DEMO_GUIDE.md
+?? docs/pp-rescue/16_TECHNICAL_SPECIFICATION.md
+?? docs/pp-rescue/17_REPORT_REVISION.md
+?? docs/pp-rescue/18_PRESENTATION_CONTENT.md
+?? docs/pp-rescue/19_DEFENSE_GUIDE.md
+?? docs/pp-rescue/20_COMMISSION_QUESTIONS.md
+?? docs/pp-rescue/INDEX.md
+?? docs/pp-rescue/STATUS.md
+?? docs/pp-rescue/evidence/SOURCE_INTEGRITY.md
+?? docs/pp-rescue/evidence/after.log
+?? docs/pp-rescue/evidence/automatic-matrix-decisions.json
+?? docs/pp-rescue/evidence/automatic-matrix-missing.json
+?? docs/pp-rescue/evidence/baseline-sdk8.log
+?? docs/pp-rescue/evidence/before.log
+?? docs/pp-rescue/evidence/cleanup.log
+?? docs/pp-rescue/evidence/encoding-study.json
+?? docs/pp-rescue/evidence/git-status.txt
+?? docs/pp-rescue/evidence/history.png
+?? docs/pp-rescue/evidence/manual-comparison.xlsx
+?? docs/pp-rescue/evidence/net11-baseline-build.log
+?? docs/pp-rescue/evidence/net11-baseline-core.log
+?? docs/pp-rescue/evidence/net11-baseline-ui.log
+?? docs/pp-rescue/evidence/net11-build.log
+?? docs/pp-rescue/evidence/net11-core-intermediate.log
+?? docs/pp-rescue/evidence/net11-core.log
+?? docs/pp-rescue/evidence/net11-delivery.log
+?? docs/pp-rescue/evidence/net11-demo.log
+?? docs/pp-rescue/evidence/net11-portable-before.log
+?? docs/pp-rescue/evidence/net11-portable-startup.json
+?? docs/pp-rescue/evidence/net11-portable.log
+?? docs/pp-rescue/evidence/net11-startup.json
+?? docs/pp-rescue/evidence/net11-ui-intermediate.log
+?? docs/pp-rescue/evidence/net11-ui.log
+?? docs/pp-rescue/evidence/observations.json
+?? docs/pp-rescue/evidence/official-comparison.json
+?? docs/pp-rescue/evidence/publication.log
+?? docs/pp-rescue/evidence/red.log
+?? docs/pp-rescue/evidence/run-manifest.json
+?? docs/pp-rescue/evidence/sdk11.log
+?? docs/pp-rescue/evidence/selection.png
+?? docs/pp-rescue/evidence/source-hashes.json
+?? docs/pp-rescue/evidence/synthetic-letter.docx
+?? docs/pp-rescue/evidence/synthetic-registry.docx
+?? docs/pp-rescue/evidence/target-core.log
+?? docs/pp-rescue/evidence/target-desktop.log
+?? docs/pp-rescue/evidence/target-ui.log
+?? docs/pp-rescue/evidence/ui-final.log
+?? docs/pp-rescue/evidence/ui-isolated.log
+?? docs/pp-rescue/evidence/wpf-reader.png
+?? docs/pp-rescue/evidence/wpf-registry.png

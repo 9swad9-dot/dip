@@ -17,6 +17,50 @@ static class ComplianceChangeTests
             var stable=a.Controls.First(c=>c.Requirements.All(r=>r.SourceId=="239")&&ComplianceProfiles.Fingerprint(c)==ComplianceProfiles.Fingerprint(before[c.RequirementKey]));check(stable.State=="Реализовано","Unchanged filled check retained");
             int count=a.ComplianceHistory.Count;ComplianceSelection.Sync(s,a,force:true);ComplianceSelection.Sync(s,a,force:true);check(a.ComplianceHistory.Count==count,"Repeated refresh does not erase or duplicate changes");Workflow.Save(s,a);ComplianceProfiles.Validate(s,a);
         });
+        (Store Store, Record Object, Record Assessment, Record Document) ArchiveDocument(string suffix)
+        {
+            var s = S(suffix);
+            var obj = Obj(s);
+            obj.Fields["regPd"] = "Да";
+            obj.Fields["regPdLevel"] = "2";
+            Workflow.Save(s, obj);
+            var assessment = Workflow.New("compliance", s, obj.Id);
+            var control = assessment.Controls.First(c => c.Requirements.All(r => r.SourceId == "21"));
+            var document = Workflow.New("evidence", s);
+            Organizations.Assign(s, document, obj.OrganizationId);
+            document.Name = "Синтетический протокол";
+            document.Status = "Действует";
+            var path = Path.Combine(s.Root, "synthetic.txt");
+            File.WriteAllText(path, "Учебный документ");
+            document.Attachments.Add(s.AddFile(path));
+            Workflow.Save(s, document);
+            EvidenceLibrary.Link(s, assessment, [control], document);
+            Workflow.Save(s, assessment);
+            obj.Fields["regPd"] = "Нет";
+            Workflow.Save(s, obj);
+            var saved = s.Find(assessment.Id)!;
+            check(saved.Controls.All(c => c.EvidenceFiles.Count == 0), "No active links");
+            check(saved.ComplianceArchive.Any(h => h.Control.EvidenceFiles.Any(e => e.EvidenceId == document.Id)), "Archived link exists");
+            return (s, obj, saved, document);
+        }
+        test("An archived control protects its evidence document from deletion", () => {
+            var (s, obj, assessment, document) = ArchiveDocument("delete-proof");
+            reject(() => s.Delete(document), "Archived evidence remains in the library");
+            obj.Fields["regPd"] = "Да";
+            Workflow.Save(s, obj);
+            var restored = s.Find(assessment.Id)!;
+            var control = restored.Controls.Single(c => c.EvidenceFiles.Any(e => e.EvidenceId == document.Id));
+            check(control.State == "Не оценено" && EvidenceLibrary.Issues(s, restored, control).Count == 0, "Restored file is available for review");
+        });
+        test("Changing organization preserves the original assessment and its history on refusal", () => {
+            var (s, obj, assessment, _) = ArchiveDocument("move-proof");
+            var other = Workflow.New("organizations", s);
+            other.Name = "Другая учебная организация";
+            Workflow.Save(s, other);
+            var original = Json(assessment);
+            reject(() => Organizations.MoveObject(s, obj.Id, other.Id), "Assessment archive belongs to the source organization");
+            check(s.Find(obj.Id)!.OrganizationId == obj.OrganizationId && Json(s.Find(assessment.Id)!) == original, "Object and assessment unchanged");
+        });
         test("Excluded requirements keep results and proof and restore them without automatic approval",()=>{
             var s=S("restore");var o=Obj(s);o.Fields["regPd"]="Да";o.Fields["regPdLevel"]="2";Workflow.Save(s,o);var a=Workflow.New("compliance",s,o.Id);Fill(a);Workflow.Save(s,a);var retired=a.Controls.First(c=>c.Requirements.All(r=>r.SourceId=="21"));var id=retired.Requirements[0].Id;
             o.Fields["regPd"]="Нет";Workflow.Save(s,o);a=s.Find(a.Id)!;var removed=ComplianceChanges.History(a).Last();var row=removed.Requirements.Single(r=>r.RequirementId==id);

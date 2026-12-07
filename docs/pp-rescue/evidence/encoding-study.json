@@ -1,0 +1,814 @@
+[
+  {
+    "file": "sources/raw/compliance/21.html",
+    "expected": "fcbaeb5a18cac1ca20ddf0fbe91c4d18b72cc8d96206e23dac2d3f0a40cff9c6",
+    "archivedSize": 253040,
+    "declaredEncoding": "windows-1251",
+    "baselineSha256": "200e6f65cb88d4ee9157e9410ce389b4516af7778b086a94685e1c96fd8a5508",
+    "gitBlobSha256": "8f355ca8baf01e69836dad336c678479142263aa4645635c7f28b95df3ce3f3a",
+    "lfOnlySha256": "8f355ca8baf01e69836dad336c678479142263aa4645635c7f28b95df3ce3f3a",
+    "crlfOnlySha256": "200e6f65cb88d4ee9157e9410ce389b4516af7778b086a94685e1c96fd8a5508",
+    "declaredTextStrictRoundTrip": true,
+    "hasBOM": false,
+    "publisherFetch": {
+      "file": "sources/raw/compliance/21.html",
+      "url": "https://base.garant.ru/70380924/",
+      "status": 200,
+      "finalUrl": "https://base.garant.ru/70380924/",
+      "bytes": 253147,
+      "sha256": "d4d5a48783d907d5778374f6947ca50fb640a3f1e8f974f1eef34f1748bea998",
+      "CRLF": 1205,
+      "LF": 3730,
+      "type": "text/html; charset=windows-1251"
+    },
+    "combinationsTried": 24,
+    "uniformEolEncodingMatches": [],
+    "recoveredSha256": "fcbaeb5a18cac1ca20ddf0fbe91c4d18b72cc8d96206e23dac2d3f0a40cff9c6",
+    "recoveredSize": 253040,
+    "recoveredCRLF": 1205,
+    "recoveredLFOnly": 2525,
+    "normalizedPayloadEqual": true,
+    "reconstruction": "line-by-line",
+    "layoutTemplate": "21.html",
+    "eolRuns": [
+      [
+        "CRLF",
+        349
+      ],
+      [
+        "LF",
+        2473
+      ],
+      [
+        "CRLF",
+        12
+      ],
+      [
+        "LF",
+        5
+      ],
+      [
+        "CRLF",
+        5
+      ],
+      [
+        "LF",
+        19
+      ],
+      [
+        "CRLF",
+        464
+      ],
+      [
+        "LF",
+        28
+      ],
+      [
+        "CRLF",
+        375
+      ]
+    ]
+  },
+  {
+    "file": "sources/raw/compliance/235.html",
+    "expected": "d5908779eaf53332dba26ca51283f7507f91aea3b0c082603a4b98ad8c757611",
+    "archivedSize": 125406,
+    "declaredEncoding": "windows-1251",
+    "baselineSha256": "b45f72709ac37b9b27bc83a651ea8251766d8eefb356bafbc50deded69c021bc",
+    "gitBlobSha256": "84b9395e8d14be04081c1f4bb8573921840fd5b9a9fae052ee082c7fac527f07",
+    "lfOnlySha256": "84b9395e8d14be04081c1f4bb8573921840fd5b9a9fae052ee082c7fac527f07",
+    "crlfOnlySha256": "b45f72709ac37b9b27bc83a651ea8251766d8eefb356bafbc50deded69c021bc",
+    "declaredTextStrictRoundTrip": true,
+    "hasBOM": false,
+    "publisherFetch": {
+      "file": "sources/raw/compliance/235.html",
+      "url": "https://base.garant.ru/71886248/",
+      "status": 200,
+      "finalUrl": "https://base.garant.ru/71886248/",
+      "bytes": 125559,
+      "sha256": "05777559e2cc1fc351a71912639e1097d890f6d24080911ac26659b118f5515b",
+      "CRLF": 1205,
+      "LF": 1640,
+      "type": "text/html; charset=windows-1251"
+    },
+    "combinationsTried": 24,
+    "uniformEolEncodingMatches": [],
+    "recoveredSha256": "d5908779eaf53332dba26ca51283f7507f91aea3b0c082603a4b98ad8c757611",
+    "recoveredSize": 125406,
+    "recoveredCRLF": 1205,
+    "recoveredLFOnly": 435,
+    "normalizedPayloadEqual": true,
+    "reconstruction": "line-by-line",
+    "layoutTemplate": "235.html",
+    "eolRuns": [
+      [
+        "CRLF",
+        349
+      ],
+      [
+        "LF",
+        380
+      ],
+      [
+        "CRLF",
+        12
+      ],
+      [
+        "LF",
+        3
+      ],
+      [
+        "CRLF",
+        5
+      ],
+      [
+        "LF",
+        24
+      ],
+      [
+        "CRLF",
+        464
+      ],
+      [
+        "LF",
+        28
+      ],
+      [
+        "CRLF",
+        375
+      ]
+    ]
+  },
+  {
+    "file": "sources/raw/compliance/1119.html",
+    "expected": "254e327aa93b75a5c08d840ff8ada2dad5b2f6364e54dbaaa709fc7d2cff3bfc",
+    "archivedSize": 87986,
+    "declaredEncoding": "windows-1251",
+    "baselineSha256": "ed0f2c11f98f8d3729793360fe2adf43426ac8d28fa4a4316e350f062d788245",
+    "gitBlobSha256": "d24ee3633e4091c4b06e67af006f2085e14501198b52f747ab56081f04b16461",
+    "lfOnlySha256": "d24ee3633e4091c4b06e67af006f2085e14501198b52f747ab56081f04b16461",
+    "crlfOnlySha256": "ed0f2c11f98f8d3729793360fe2adf43426ac8d28fa4a4316e350f062d788245",
+    "declaredTextStrictRoundTrip": true,
+    "hasBOM": false,
+    "publisherFetch": {
+      "file": "sources/raw/compliance/1119.html",
+      "url": "https://base.garant.ru/70252506/",
+      "status": 200,
+      "finalUrl": "https://base.garant.ru/70252506/",
+      "bytes": 88093,
+      "sha256": "51667837e864309417de76ea127e080a7ef8bc7a3dfb62953651f772adf8657a",
+      "CRLF": 1205,
+      "LF": 1435,
+      "type": "text/html; charset=windows-1251"
+    },
+    "combinationsTried": 24,
+    "uniformEolEncodingMatches": [],
+    "recoveredSha256": "254e327aa93b75a5c08d840ff8ada2dad5b2f6364e54dbaaa709fc7d2cff3bfc",
+    "recoveredSize": 87986,
+    "recoveredCRLF": 1205,
+    "recoveredLFOnly": 230,
+    "normalizedPayloadEqual": true,
+    "reconstruction": "line-by-line",
+    "layoutTemplate": "1119.html",
+    "eolRuns": [
+      [
+        "CRLF",
+        349
+      ],
+      [
+        "LF",
+        188
+      ],
+      [
+        "CRLF",
+        12
+      ],
+      [
+        "LF",
+        8
+      ],
+      [
+        "CRLF",
+        5
+      ],
+      [
+        "LF",
+        6
+      ],
+      [
+        "CRLF",
+        464
+      ],
+      [
+        "LF",
+        28
+      ],
+      [
+        "CRLF",
+        375
+      ]
+    ]
+  },
+  {
+    "file": "sources/raw/compliance/378-annex.html",
+    "expected": "e1c4422b5129bfd35636a2bdbc668e5fd1079675b8e9de4fcf0db0a8f7f1d7d2",
+    "archivedSize": 108761,
+    "declaredEncoding": "windows-1251",
+    "baselineSha256": "69da6ace9c3568f9e169682307f014e194e8a8e48d0c1faed05ac8eb1081bad6",
+    "gitBlobSha256": "8b11b2154a06a169b02051884b0a874a4a80dc8dcc3e400c54db5b22af6be9f5",
+    "lfOnlySha256": "8b11b2154a06a169b02051884b0a874a4a80dc8dcc3e400c54db5b22af6be9f5",
+    "crlfOnlySha256": "69da6ace9c3568f9e169682307f014e194e8a8e48d0c1faed05ac8eb1081bad6",
+    "declaredTextStrictRoundTrip": true,
+    "hasBOM": false,
+    "publisherFetch": {
+      "file": "sources/raw/compliance/378-annex.html",
+      "url": "https://base.garant.ru/70727118/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+      "status": 200,
+      "finalUrl": "https://base.garant.ru/70727118/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+      "bytes": 108914,
+      "sha256": "cc46000d2f80e51dc21e4bc156f31c4548b646b7ab0d36953d274e26db7ec1b5",
+      "CRLF": 1212,
+      "LF": 1617,
+      "type": "text/html; charset=windows-1251"
+    },
+    "combinationsTried": 24,
+    "uniformEolEncodingMatches": [],
+    "recoveredSha256": "e1c4422b5129bfd35636a2bdbc668e5fd1079675b8e9de4fcf0db0a8f7f1d7d2",
+    "recoveredSize": 108761,
+    "recoveredCRLF": 1212,
+    "recoveredLFOnly": 405,
+    "normalizedPayloadEqual": true,
+    "reconstruction": "line-by-line",
+    "layoutTemplate": "378-annex.html",
+    "eolRuns": [
+      [
+        "CRLF",
+        349
+      ],
+      [
+        "LF",
+        377
+      ],
+      [
+        "CRLF",
+        488
+      ],
+      [
+        "LF",
+        28
+      ],
+      [
+        "CRLF",
+        375
+      ]
+    ]
+  },
+  {
+    "file": "sources/raw/compliance/378.html",
+    "expected": "6b8602d88fbf663e7c7294acbe0e6c8eb1b0071aa20a48ab5a3f165a0f0a8240",
+    "archivedSize": 77045,
+    "declaredEncoding": "windows-1251",
+    "baselineSha256": "49936212845d63b282b1af3fa135722c3b6287a0c8d06f9724c7e157ef4e5986",
+    "gitBlobSha256": "921d6ecc2c0c0d1d4c6310b6d5ec7d7b77e59eb292fa3950ff911fde7d22115d",
+    "lfOnlySha256": "921d6ecc2c0c0d1d4c6310b6d5ec7d7b77e59eb292fa3950ff911fde7d22115d",
+    "crlfOnlySha256": "49936212845d63b282b1af3fa135722c3b6287a0c8d06f9724c7e157ef4e5986",
+    "declaredTextStrictRoundTrip": true,
+    "hasBOM": false,
+    "publisherFetch": {
+      "file": "sources/raw/compliance/378.html",
+      "url": "https://base.garant.ru/70727118/",
+      "status": 200,
+      "finalUrl": "https://base.garant.ru/70727118/",
+      "bytes": 77198,
+      "sha256": "bc08dfe3956eba78bc2764940e80ff21a41dcdabf59d9e180db4eb6aa7b39070",
+      "CRLF": 1270,
+      "LF": 1330,
+      "type": "text/html; charset=windows-1251"
+    },
+    "combinationsTried": 24,
+    "uniformEolEncodingMatches": [],
+    "recoveredSha256": "6b8602d88fbf663e7c7294acbe0e6c8eb1b0071aa20a48ab5a3f165a0f0a8240",
+    "recoveredSize": 77045,
+    "recoveredCRLF": 1270,
+    "recoveredLFOnly": 60,
+    "normalizedPayloadEqual": true,
+    "reconstruction": "line-by-line",
+    "layoutTemplate": "378.html",
+    "eolRuns": [
+      [
+        "CRLF",
+        414
+      ],
+      [
+        "LF",
+        19
+      ],
+      [
+        "CRLF",
+        12
+      ],
+      [
+        "LF",
+        4
+      ],
+      [
+        "CRLF",
+        5
+      ],
+      [
+        "LF",
+        9
+      ],
+      [
+        "CRLF",
+        464
+      ],
+      [
+        "LF",
+        28
+      ],
+      [
+        "CRLF",
+        375
+      ]
+    ]
+  },
+  {
+    "file": "sources/raw/compliance/77.html",
+    "expected": "30de45b58328f0342e01e0c90ac9e77068179b5543360de66ad2d2b0268d0f69",
+    "archivedSize": 199667,
+    "declaredEncoding": "windows-1251",
+    "baselineSha256": "273f5f74678f367cec95a4223b295b3878422ba3921175b6fd9950bd743c6388",
+    "gitBlobSha256": "68617a0d7e8fcf6fcf9417b3b9576b1289b669b8a50cd0342b1b2bcab48056ff",
+    "lfOnlySha256": "68617a0d7e8fcf6fcf9417b3b9576b1289b669b8a50cd0342b1b2bcab48056ff",
+    "crlfOnlySha256": "273f5f74678f367cec95a4223b295b3878422ba3921175b6fd9950bd743c6388",
+    "declaredTextStrictRoundTrip": true,
+    "hasBOM": false,
+    "publisherFetch": {
+      "file": "sources/raw/compliance/77.html",
+      "url": "https://base.garant.ru/401599204/",
+      "status": 200,
+      "finalUrl": "https://base.garant.ru/401599204/",
+      "bytes": 199820,
+      "sha256": "195b953d406643704656b13b173e403370a52121b0b878a9cd9975862f0d8033",
+      "CRLF": 1205,
+      "LF": 2870,
+      "type": "text/html; charset=windows-1251"
+    },
+    "combinationsTried": 24,
+    "uniformEolEncodingMatches": [],
+    "recoveredSha256": "30de45b58328f0342e01e0c90ac9e77068179b5543360de66ad2d2b0268d0f69",
+    "recoveredSize": 199667,
+    "recoveredCRLF": 1205,
+    "recoveredLFOnly": 1665,
+    "normalizedPayloadEqual": true,
+    "reconstruction": "line-by-line",
+    "layoutTemplate": "77.html",
+    "eolRuns": [
+      [
+        "CRLF",
+        349
+      ],
+      [
+        "LF",
+        1615
+      ],
+      [
+        "CRLF",
+        12
+      ],
+      [
+        "LF",
+        8
+      ],
+      [
+        "CRLF",
+        5
+      ],
+      [
+        "LF",
+        14
+      ],
+      [
+        "CRLF",
+        464
+      ],
+      [
+        "LF",
+        28
+      ],
+      [
+        "CRLF",
+        375
+      ]
+    ]
+  },
+  {
+    "file": "sources/raw/compliance/321.html",
+    "expected": "bce599d27c55911f492771416e8da77c9d9d299b4aa4efe7ac3dd90c06148696",
+    "archivedSize": 106650,
+    "declaredEncoding": "windows-1251",
+    "baselineSha256": "5ba93111bf7d92831c2bdc048ec6952e13a505eb804c4e62effe1f2f6dbd74a2",
+    "gitBlobSha256": "dd6931b697a85589b3127995886b50f5bca655d831e5251e27668e1976721072",
+    "lfOnlySha256": "dd6931b697a85589b3127995886b50f5bca655d831e5251e27668e1976721072",
+    "crlfOnlySha256": "5ba93111bf7d92831c2bdc048ec6952e13a505eb804c4e62effe1f2f6dbd74a2",
+    "declaredTextStrictRoundTrip": true,
+    "hasBOM": false,
+    "publisherFetch": {
+      "file": "sources/raw/compliance/321.html",
+      "url": "https://base.garant.ru/414837703/",
+      "status": 200,
+      "finalUrl": "https://base.garant.ru/414837703/",
+      "bytes": 106803,
+      "sha256": "8d1825f29aec010a03392e441b86f1ee696c9cb90ce1f45031d849488f2ad998",
+      "CRLF": 1205,
+      "LF": 1497,
+      "type": "text/html; charset=windows-1251"
+    },
+    "combinationsTried": 24,
+    "uniformEolEncodingMatches": [],
+    "recoveredSha256": "bce599d27c55911f492771416e8da77c9d9d299b4aa4efe7ac3dd90c06148696",
+    "recoveredSize": 106650,
+    "recoveredCRLF": 1205,
+    "recoveredLFOnly": 292,
+    "normalizedPayloadEqual": true,
+    "reconstruction": "line-by-line",
+    "layoutTemplate": "321.html",
+    "eolRuns": [
+      [
+        "CRLF",
+        349
+      ],
+      [
+        "LF",
+        254
+      ],
+      [
+        "CRLF",
+        17
+      ],
+      [
+        "LF",
+        10
+      ],
+      [
+        "CRLF",
+        464
+      ],
+      [
+        "LF",
+        28
+      ],
+      [
+        "CRLF",
+        375
+      ]
+    ]
+  },
+  {
+    "file": "sources/raw/compliance/297.html",
+    "expected": "0b1ad37bee1d936b9ffd4bbf2ea8bbc1356bedf6454b8bb3281e064d1aaaec05",
+    "archivedSize": 89733,
+    "declaredEncoding": "windows-1251",
+    "baselineSha256": "782e3605f1b7811c594309e6aadc6808770e15032e47f7bb31ca7bf904115381",
+    "gitBlobSha256": "2b57865adba155611a1cd94928dae10790f3da900f77363bfd9afca28e88c438",
+    "lfOnlySha256": "2b57865adba155611a1cd94928dae10790f3da900f77363bfd9afca28e88c438",
+    "crlfOnlySha256": "782e3605f1b7811c594309e6aadc6808770e15032e47f7bb31ca7bf904115381",
+    "declaredTextStrictRoundTrip": true,
+    "hasBOM": false,
+    "publisherFetch": {
+      "file": "sources/raw/compliance/297.html",
+      "url": "https://base.garant.ru/414787845/",
+      "status": 200,
+      "finalUrl": "https://base.garant.ru/414787845/",
+      "bytes": 89886,
+      "sha256": "5e6804513494be55bab026c2200fe50976c86f4066ea5a71cafeba262591cc01",
+      "CRLF": 1205,
+      "LF": 1351,
+      "type": "text/html; charset=windows-1251"
+    },
+    "combinationsTried": 24,
+    "uniformEolEncodingMatches": [],
+    "recoveredSha256": "0b1ad37bee1d936b9ffd4bbf2ea8bbc1356bedf6454b8bb3281e064d1aaaec05",
+    "recoveredSize": 89733,
+    "recoveredCRLF": 1205,
+    "recoveredLFOnly": 146,
+    "normalizedPayloadEqual": true,
+    "reconstruction": "line-by-line",
+    "layoutTemplate": "297.html",
+    "eolRuns": [
+      [
+        "CRLF",
+        349
+      ],
+      [
+        "LF",
+        106
+      ],
+      [
+        "CRLF",
+        12
+      ],
+      [
+        "LF",
+        2
+      ],
+      [
+        "CRLF",
+        5
+      ],
+      [
+        "LF",
+        10
+      ],
+      [
+        "CRLF",
+        464
+      ],
+      [
+        "LF",
+        28
+      ],
+      [
+        "CRLF",
+        375
+      ]
+    ]
+  },
+  {
+    "file": "sources/raw/compliance/548.html",
+    "expected": "5e1966dd2bfb54090ac820318cf9ca9ecb299f81897960b73a855ccc6caf7f91",
+    "archivedSize": 93731,
+    "declaredEncoding": "windows-1251",
+    "baselineSha256": "12f3736a59681be4739f82dee299f516932770c9295756a73f10daed2f81bba6",
+    "gitBlobSha256": "9ab1e782c7a39b4919f907078ac3824efed10ceca430e3627d00269299cf6905",
+    "lfOnlySha256": "9ab1e782c7a39b4919f907078ac3824efed10ceca430e3627d00269299cf6905",
+    "crlfOnlySha256": "12f3736a59681be4739f82dee299f516932770c9295756a73f10daed2f81bba6",
+    "declaredTextStrictRoundTrip": true,
+    "hasBOM": false,
+    "publisherFetch": {
+      "file": "sources/raw/compliance/548.html",
+      "url": "https://base.garant.ru/413395826/",
+      "status": 502,
+      "finalUrl": "https://base.garant.ru/413395826/"
+    },
+    "combinationsTried": 24,
+    "uniformEolEncodingMatches": [],
+    "recoveredSha256": "5e1966dd2bfb54090ac820318cf9ca9ecb299f81897960b73a855ccc6caf7f91",
+    "recoveredSize": 93731,
+    "recoveredCRLF": 1205,
+    "recoveredLFOnly": 137,
+    "normalizedPayloadEqual": true,
+    "reconstruction": "publisher template segment lengths fitted to archived size and verified by historical SHA-256",
+    "layoutTemplate": "297.html;21.html;1119.html;235.html",
+    "eolRuns": [
+      [
+        "CRLF",
+        349
+      ],
+      [
+        "LF",
+        98
+      ],
+      [
+        "CRLF",
+        12
+      ],
+      [
+        "LF",
+        1
+      ],
+      [
+        "CRLF",
+        5
+      ],
+      [
+        "LF",
+        10
+      ],
+      [
+        "CRLF",
+        464
+      ],
+      [
+        "LF",
+        28
+      ],
+      [
+        "CRLF",
+        375
+      ]
+    ]
+  },
+  {
+    "file": "sources/raw/compliance/553-1.html",
+    "expected": "d6865817e11072e09a85421d111967a497c104af3f9f4063a233039cf9cda351",
+    "archivedSize": 96758,
+    "declaredEncoding": "windows-1251",
+    "baselineSha256": "f3c62b7eec05c708c66a41cd8b25a9f8d0f78626244f5207103b41107f58f4d5",
+    "gitBlobSha256": "263937fa4be369adbf424583f5ab8cfb9cb9f7a766cd808d1718f5a238fe7c7b",
+    "lfOnlySha256": "263937fa4be369adbf424583f5ab8cfb9cb9f7a766cd808d1718f5a238fe7c7b",
+    "crlfOnlySha256": "f3c62b7eec05c708c66a41cd8b25a9f8d0f78626244f5207103b41107f58f4d5",
+    "declaredTextStrictRoundTrip": true,
+    "hasBOM": false,
+    "publisherFetch": {
+      "file": "sources/raw/compliance/553-1.html",
+      "url": "https://base.garant.ru/413395816/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+      "status": 502,
+      "finalUrl": "https://base.garant.ru/413395816/53f89421bbdaf741eb2d1ecc4ddb4c33/"
+    },
+    "combinationsTried": 24,
+    "uniformEolEncodingMatches": [],
+    "recoveredSha256": "d6865817e11072e09a85421d111967a497c104af3f9f4063a233039cf9cda351",
+    "recoveredSize": 96758,
+    "recoveredCRLF": 1214,
+    "recoveredLFOnly": 219,
+    "normalizedPayloadEqual": true,
+    "reconstruction": "alignment",
+    "layoutTemplate": "378-annex.html",
+    "eolRuns": [
+      [
+        "CRLF",
+        349
+      ],
+      [
+        "LF",
+        191
+      ],
+      [
+        "CRLF",
+        490
+      ],
+      [
+        "LF",
+        28
+      ],
+      [
+        "CRLF",
+        375
+      ]
+    ]
+  },
+  {
+    "file": "sources/raw/compliance/553-2.html",
+    "expected": "48bd1deba6b3d49d28e89cd27d694f9d9292c4f2a716175a934fa0d9f2cf674f",
+    "archivedSize": 79518,
+    "declaredEncoding": "windows-1251",
+    "baselineSha256": "c039bbf7dcb8424cfdb91c3b1d43131c6c9bf568e3051079f29c43669f457df5",
+    "gitBlobSha256": "6091c7e12447101d5d08fc020a54478c89d15ca9e7386166969692489512cf31",
+    "lfOnlySha256": "6091c7e12447101d5d08fc020a54478c89d15ca9e7386166969692489512cf31",
+    "crlfOnlySha256": "c039bbf7dcb8424cfdb91c3b1d43131c6c9bf568e3051079f29c43669f457df5",
+    "declaredTextStrictRoundTrip": true,
+    "hasBOM": false,
+    "publisherFetch": {
+      "file": "sources/raw/compliance/553-2.html",
+      "url": "https://base.garant.ru/413395816/f7ee959fd36b5699076b35abf4f52c5c/",
+      "status": 200,
+      "finalUrl": "https://base.garant.ru/413395816/f7ee959fd36b5699076b35abf4f52c5c/",
+      "bytes": 79671,
+      "sha256": "df62e6e5002d9d05cabb80a5d883096392542af6bf76a7aa5f4324c52d5fee08",
+      "CRLF": 1212,
+      "LF": 1264,
+      "type": "text/html; charset=windows-1251"
+    },
+    "combinationsTried": 24,
+    "uniformEolEncodingMatches": [],
+    "recoveredSha256": "48bd1deba6b3d49d28e89cd27d694f9d9292c4f2a716175a934fa0d9f2cf674f",
+    "recoveredSize": 79518,
+    "recoveredCRLF": 1212,
+    "recoveredLFOnly": 52,
+    "normalizedPayloadEqual": true,
+    "reconstruction": "line-by-line",
+    "layoutTemplate": "553-2.html",
+    "eolRuns": [
+      [
+        "CRLF",
+        349
+      ],
+      [
+        "LF",
+        24
+      ],
+      [
+        "CRLF",
+        488
+      ],
+      [
+        "LF",
+        28
+      ],
+      [
+        "CRLF",
+        375
+      ]
+    ]
+  },
+  {
+    "file": "sources/raw/compliance/553.html",
+    "expected": "dc2779986a0842b7aa48e7593d97c14e581115623880c4271448626b41d029c2",
+    "archivedSize": 80665,
+    "declaredEncoding": "windows-1251",
+    "baselineSha256": "e3a35b6f7144077c6fce5fa6b87835ff87eaedefdccfa8f62f7674b817a5fcdc",
+    "gitBlobSha256": "255b4b43e5d7cddb0589e532b94bf3f3979025e0d4bb09da788d2e8520368fc4",
+    "lfOnlySha256": "255b4b43e5d7cddb0589e532b94bf3f3979025e0d4bb09da788d2e8520368fc4",
+    "crlfOnlySha256": "e3a35b6f7144077c6fce5fa6b87835ff87eaedefdccfa8f62f7674b817a5fcdc",
+    "declaredTextStrictRoundTrip": true,
+    "hasBOM": false,
+    "publisherFetch": {
+      "file": "sources/raw/compliance/553.html",
+      "url": "https://base.garant.ru/413395816/",
+      "status": 200,
+      "finalUrl": "https://base.garant.ru/413395816/",
+      "bytes": 80818,
+      "sha256": "a9a9efc3bcc897d17da410f0db1bc51840f10c27537c568477df395d635df399",
+      "CRLF": 1279,
+      "LF": 1352,
+      "type": "text/html; charset=windows-1251"
+    },
+    "combinationsTried": 24,
+    "uniformEolEncodingMatches": [],
+    "recoveredSha256": "dc2779986a0842b7aa48e7593d97c14e581115623880c4271448626b41d029c2",
+    "recoveredSize": 80665,
+    "recoveredCRLF": 1279,
+    "recoveredLFOnly": 73,
+    "normalizedPayloadEqual": true,
+    "reconstruction": "line-by-line",
+    "layoutTemplate": "553.html",
+    "eolRuns": [
+      [
+        "CRLF",
+        423
+      ],
+      [
+        "LF",
+        35
+      ],
+      [
+        "CRLF",
+        17
+      ],
+      [
+        "LF",
+        10
+      ],
+      [
+        "CRLF",
+        464
+      ],
+      [
+        "LF",
+        28
+      ],
+      [
+        "CRLF",
+        375
+      ]
+    ]
+  },
+  {
+    "file": "sources/raw/industry360/pravo-body-1.html",
+    "expected": "87374f5457a29968ad1b32eafd06eb623e9983c85928735a3ff7e05c688d0abf",
+    "archivedSize": 297473,
+    "declaredEncoding": "windows-1251",
+    "baselineSha256": "da9c5a6a397334901f92744a71f119ee41c283575a337738fa899563eb131594",
+    "gitBlobSha256": "c7238c6a4e330d27eb235202150903e2606db596a807810b02e8e22043b67865",
+    "lfOnlySha256": "c7238c6a4e330d27eb235202150903e2606db596a807810b02e8e22043b67865",
+    "crlfOnlySha256": "da9c5a6a397334901f92744a71f119ee41c283575a337738fa899563eb131594",
+    "declaredTextStrictRoundTrip": true,
+    "hasBOM": false,
+    "publisherFetch": {
+      "file": "sources/raw/industry360/pravo-body-1.html",
+      "url": "http://pravo.gov.ru/proxy/ips/?doc_itself=&nd=609386261&page=1&rdk=1",
+      "status": 200,
+      "finalUrl": "http://pravo.gov.ru/proxy/ips/?doc_itself=&nd=609386261&page=1&rdk=1",
+      "bytes": 297473,
+      "sha256": "87374f5457a29968ad1b32eafd06eb623e9983c85928735a3ff7e05c688d0abf",
+      "CRLF": 210,
+      "LF": 374,
+      "type": "text/html; charset=windows-1251"
+    },
+    "combinationsTried": 24,
+    "uniformEolEncodingMatches": [],
+    "recoveredSha256": "87374f5457a29968ad1b32eafd06eb623e9983c85928735a3ff7e05c688d0abf",
+    "recoveredSize": 297473,
+    "recoveredCRLF": 210,
+    "recoveredLFOnly": 164,
+    "normalizedPayloadEqual": true,
+    "reconstruction": "line-by-line",
+    "layoutTemplate": "pravo-body-1.html",
+    "eolRuns": [
+      [
+        "LF",
+        155
+      ],
+      [
+        "CRLF",
+        210
+      ],
+      [
+        "LF",
+        9
+      ]
+    ]
+  }
+]

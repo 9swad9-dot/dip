@@ -1,0 +1,162 @@
+{
+  "profiles": [
+    {
+      "name": "А — диспетчеризация",
+      "category": "III",
+      "pd": "Нет",
+      "level": "",
+      "mark": "Да",
+      "Checks": 167,
+      "Clauses": 167,
+      "Included": [
+        "239",
+        "235",
+        "547",
+        "548"
+      ],
+      "Pending": []
+    },
+    {
+      "name": "Б — учёт ресурсов",
+      "category": "II",
+      "pd": "Нет",
+      "level": "",
+      "mark": "Да",
+      "Checks": 185,
+      "Clauses": 185,
+      "Included": [
+        "239",
+        "235",
+        "547",
+        "548"
+      ],
+      "Pending": []
+    },
+    {
+      "name": "В — учебная ИСПДн",
+      "category": "Без категории",
+      "pd": "Да",
+      "level": "3",
+      "mark": "Нет",
+      "Checks": 82,
+      "Clauses": 83,
+      "Included": [
+        "1119",
+        "21"
+      ],
+      "Pending": []
+    },
+    {
+      "name": "Г — неполная карточка",
+      "category": "",
+      "pd": "Да",
+      "level": "",
+      "mark": "Требует определения",
+      "Checks": 0,
+      "Clauses": 0,
+      "Included": [],
+      "Pending": [
+        "239",
+        "235",
+        "1119",
+        "21",
+        "547",
+        "548"
+      ]
+    },
+    {
+      "name": "Д — пересечение режимов",
+      "category": "III",
+      "pd": "Да",
+      "level": "2",
+      "mark": "Да",
+      "Checks": 247,
+      "Clauses": 276,
+      "Included": [
+        "239",
+        "235",
+        "1119",
+        "21",
+        "547",
+        "548"
+      ],
+      "Pending": []
+    },
+    {
+      "name": "Е — решение без категории",
+      "category": "Без категории",
+      "pd": "Нет",
+      "level": "",
+      "mark": "Да",
+      "Checks": 17,
+      "Clauses": 17,
+      "Included": [
+        "547"
+      ],
+      "Pending": []
+    }
+  ],
+  "tasksFirst": 1,
+  "tasksRepeat": 0,
+  "BeforeChecks": 247,
+  "AfterChecks": 260,
+  "RetainedIds": 247,
+  "PreservedStates": 102,
+  "Recheck": 145,
+  "Added": 13,
+  "Removed": 0,
+  "SameAfterReopen": true,
+  "versionIssues": [
+    "Учебный протокол ПП · версия 1: срок действия истёк",
+    "Учебный протокол ПП · версия 1: версия или область действия изменились — проверьте повторно"
+  ],
+  "hashIssues": [
+    "Учебный протокол ПП · версия 1: срок действия истёк",
+    "Учебный протокол ПП · версия 1: версия или область действия изменились — проверьте повторно",
+    "Учебный протокол ПП · версия 1: файл отсутствует или изменён"
+  ],
+  "rows": [
+    {
+      "source": "239",
+      "code": "ИАФ.0",
+      "Before": "Реализовано",
+      "After": "Не оценено",
+      "PreservedText": true
+    },
+    {
+      "source": "239",
+      "code": "ИАФ.1",
+      "Before": "Частично",
+      "After": "Не оценено",
+      "PreservedText": true
+    },
+    {
+      "source": "239",
+      "code": "УПД.3",
+      "Before": null,
+      "After": "Не оценено",
+      "PreservedText": false
+    },
+    {
+      "source": "239",
+      "code": "УПД.9",
+      "Before": null,
+      "After": null,
+      "PreservedText": false
+    },
+    {
+      "source": "239",
+      "code": "ИАФ.6",
+      "Before": null,
+      "After": null,
+      "PreservedText": false
+    },
+    {
+      "source": "547",
+      "code": "п.1",
+      "Before": "Реализовано",
+      "After": "Реализовано",
+      "PreservedText": true
+    }
+  ]
+}

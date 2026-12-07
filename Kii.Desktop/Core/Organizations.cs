@@ -78,6 +78,8 @@ public static class Organizations
         if(obj.OrganizationId==targetId)return 0;
         var all=store.All().Where(IsBusiness).ToList();var moved=all.Where(r=>r.Id==objectId||r.ObjectId==objectId).ToList();var ids=moved.Select(r=>r.Id).ToHashSet();
         bool more;do{more=false;foreach(var r in all.Where(r=>!ids.Contains(r.Id)&&ids.Contains(r.Get("sourceId"))).ToList()){moved.Add(r);ids.Add(r.Id);more=true;}}while(more);
+        if (moved.Any(r => r.ComplianceHistory.Count > 0 || r.ComplianceArchive.Count > 0))
+            throw new InvalidOperationException("История оценки и архив проверок относятся к исходной организации. Создайте объект в принимающей организации.");
         if(moved.Any(r=>r.Controls.Any(c=>c.EvidenceFiles.Count>0))||store.All("evidence").Any(e=>e.OrganizationId==obj.OrganizationId&&e.Get("systemIds").Split(',').Contains(objectId)))throw new InvalidOperationException("Перед переносом проверьте связи с подтверждающими документами исходной организации. Снимите эти связи либо создайте новый объект в принимающей организации.");
         foreach(var r in moved){if(r.Module=="documents"&&r.Get("snapshotOrganization").Length==0)r.Fields["snapshotOrganization"]=r.Organization;r.OrganizationId=targetId;r.Organization=target.Name;}
         moved.Single(r=>r.Id==objectId).Fields["processIds"]="";

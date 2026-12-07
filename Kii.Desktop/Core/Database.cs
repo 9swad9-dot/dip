@@ -107,7 +107,9 @@ public sealed partial class Store
     {
         RequireWrite(r);
         if(r.Module=="documents")throw new InvalidOperationException("Сформированные документы сохраняются в истории. Для исправления подготовьте новую версию");
-        var dependents = All().Where(x => x.Id != r.Id && (x.ObjectId == r.Id || x.OrganizationId == r.Id || x.Get("processIds").Split(',').Contains(r.Id) || x.Get("sourceId") == r.Id || x.Get("categoryProcessId") == r.Id || x.Scenarios.Any(s => s.AssetId == r.Id) || x.Links.Any(l=>l.TargetId==r.Id) || x.Controls.Any(c=>c.EvidenceFiles.Any(e=>e.EvidenceId==r.Id)) || x.Get("systemIds").Split(',').Contains(r.Id))).ToList();
+        var dependents = All().Where(x => x.Id != r.Id && (x.ObjectId == r.Id || x.OrganizationId == r.Id || x.Get("processIds").Split(',').Contains(r.Id) || x.Get("sourceId") == r.Id || x.Get("categoryProcessId") == r.Id || x.Scenarios.Any(s => s.AssetId == r.Id) || x.Links.Any(l=>l.TargetId==r.Id)
+            || x.Controls.Concat(x.ComplianceArchive.Select(h => h.Control)).Any(c => c.EvidenceFiles.Any(e => e.EvidenceId == r.Id))
+            || x.Get("systemIds").Split(',').Contains(r.Id))).ToList();
         if (dependents.Count > 0) throw new InvalidOperationException("Запись используется: " + string.Join(", ", dependents.Take(4).Select(x => x.Name)) + ". Сначала измените связи либо переведите запись в архив.");
         using var db = Open(); db.Query("BEGIN IMMEDIATE");
         try {
