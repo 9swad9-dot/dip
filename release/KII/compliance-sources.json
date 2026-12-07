@@ -1,0 +1,167 @@
+﻿[
+    {
+        "Id":  "21",
+        "Title":  "ФСТЭК №21 · ИСПДн",
+        "Edition":  "14.05.2020",
+        "File":  "21.html",
+        "Url":  "https://base.garant.ru/70380924/",
+        "OfficialUrl":  "https://minjust.consultant.ru/documents/6146",
+        "Nature":  "LegalReproduction",
+        "Sha256":  "fcbaeb5a18cac1ca20ddf0fbe91c4d18b72cc8d96206e23dac2d3f0a40cff9c6",
+        "Bytes":  253040
+    },
+    {
+        "Id":  "31-current",
+        "Title":  "ФСТЭК №31 от 14.03.2014 · АСУ ТП",
+        "Edition":  "15.03.2021",
+        "File":  "31-current.html",
+        "Url":  "https://legalacts.ru/doc/prikaz-fstek-rossii-ot-14032014-n-31/",
+        "OfficialUrl":  "https://www.consultant.ru/document/cons_doc_LAW_165503/",
+        "Nature":  "LegalReproduction",
+        "Sha256":  "bce5fb51fb2b4352ceff051b08f1adef17a0dbd94ac36689de31ba9ba4eb3570",
+        "Bytes":  264048
+    },
+    {
+        "Id":  "235",
+        "Title":  "ФСТЭК №235 · система безопасности КИИ",
+        "Edition":  "20.04.2023 · изменения №220 с 01.03.2027 не включены",
+        "File":  "235.html",
+        "Url":  "https://base.garant.ru/71886248/",
+        "OfficialUrl":  "",
+        "Nature":  "LegalReproduction",
+        "Sha256":  "d5908779eaf53332dba26ca51283f7507f91aea3b0c082603a4b98ad8c757611",
+        "Bytes":  125406
+    },
+    {
+        "Id":  "1119",
+        "Title":  "ПП РФ №1119 · уровни защищённости ПДн",
+        "Edition":  "01.11.2012",
+        "File":  "1119.html",
+        "Url":  "https://base.garant.ru/70252506/",
+        "OfficialUrl":  "https://rg.ru/documents/2012/11/07/persdannye-dok.html",
+        "Nature":  "LegalReproduction",
+        "Sha256":  "254e327aa93b75a5c08d840ff8ada2dad5b2f6364e54dbaaa709fc7d2cff3bfc",
+        "Bytes":  87986
+    },
+    {
+        "Id":  "378-annex",
+        "Title":  "ФСБ №378 · СКЗИ в ИСПДн",
+        "Edition":  "10.07.2014",
+        "File":  "378-annex.html",
+        "Url":  "https://base.garant.ru/70727118/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+        "OfficialUrl":  "https://minjust.consultant.ru/documents/11180",
+        "Nature":  "LegalReproduction",
+        "Sha256":  "e1c4422b5129bfd35636a2bdbc668e5fd1079675b8e9de4fcf0db0a8f7f1d7d2",
+        "Bytes":  108761
+    },
+    {
+        "Id":  "77",
+        "Title":  "ФСТЭК №77 · аттестация",
+        "Edition":  "27.02.2026 · действует с 01.09.2026",
+        "File":  "77.html",
+        "Url":  "https://base.garant.ru/401599204/",
+        "OfficialUrl":  "https://publication.pravo.gov.ru/documents?date=25.06.2026",
+        "Nature":  "LegalReproduction",
+        "Sha256":  "30de45b58328f0342e01e0c90ac9e77068179b5543360de66ad2d2b0268d0f69",
+        "Bytes":  199667
+    },
+    {
+        "Id":  "321",
+        "Title":  "ФСБ №321 · СКЗИ в государственных ИС",
+        "Edition":  "22.08.2026 · действует с 11.09.2026",
+        "File":  "321.html",
+        "Url":  "https://base.garant.ru/414837703/",
+        "OfficialUrl":  "https://base.garant.ru/414837703/",
+        "Nature":  "LegalReproduction",
+        "Sha256":  "bce599d27c55911f492771416e8da77c9d9d299b4aa4efe7ac3dd90c06148696",
+        "Bytes":  106650
+    },
+    {
+        "Id":  "297",
+        "Title":  "ФСБ №297 · ГосСОПКА для государственных ИС",
+        "Edition":  "06.08.2026 · действует с 01.09.2026",
+        "File":  "297.html",
+        "Url":  "https://base.garant.ru/414787845/",
+        "OfficialUrl":  "https://publication.pravo.gov.ru/document/0001202608210010",
+        "Nature":  "LegalReproduction",
+        "Sha256":  "0b1ad37bee1d936b9ffd4bbf2ea8bbc1356bedf6454b8bb3281e064d1aaaec05",
+        "Bytes":  89733
+    },
+    {
+        "Id":  "548",
+        "Title":  "ФСБ №548 · непрерывное взаимодействие с ГосСОПКА",
+        "Edition":  "25.12.2025",
+        "File":  "548.html",
+        "Url":  "https://base.garant.ru/413395826/",
+        "OfficialUrl":  "https://base.garant.ru/413395826/",
+        "Nature":  "LegalReproduction",
+        "Sha256":  "5e1966dd2bfb54090ac820318cf9ca9ecb299f81897960b73a855ccc6caf7f91",
+        "Bytes":  93731
+    },
+    {
+        "Id":  "553-1",
+        "Title":  "ФСБ №553 · порядок установки средств ГосСОПКА",
+        "Edition":  "26.12.2025",
+        "File":  "553-1.html",
+        "Url":  "https://base.garant.ru/413395816/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+        "OfficialUrl":  "https://publication.pravo.gov.ru/document/0001202512300059",
+        "Nature":  "LegalReproduction",
+        "Sha256":  "d6865817e11072e09a85421d111967a497c104af3f9f4063a233039cf9cda351",
+        "Bytes":  96758
+    },
+    {
+        "Id":  "553-2",
+        "Title":  "ФСБ №553 · технические условия",
+        "Edition":  "26.12.2025",
+        "File":  "553-2.html",
+        "Url":  "https://base.garant.ru/413395816/f7ee959fd36b5699076b35abf4f52c5c/",
+        "OfficialUrl":  "https://publication.pravo.gov.ru/document/0001202512300059",
+        "Nature":  "LegalReproduction",
+        "Sha256":  "48bd1deba6b3d49d28e89cd27d694f9d9292c4f2a716175a934fa0d9f2cf674f",
+        "Bytes":  79518
+    },
+    {
+        "Id":  "117",
+        "Title":  "ФСТЭК №117 · ГИС и государственные ИС",
+        "Edition":  "08.05.2026 · п.32 в редакции, действующей до 01.03.2027",
+        "File":  "117-full.html",
+        "Url":  "https://legalacts.ru/doc/prikaz-fstek-rossii-ot-11042025-n-117-ob-utverzhdenii/",
+        "OfficialUrl":  "https://publication.pravo.gov.ru/document/0001202506170011",
+        "Nature":  "LegalReproduction",
+        "Sha256":  "28d64f6045b2baa257d09e0ed2cc07e159ed5eb8e9fc065fca1f015d9f821409",
+        "Bytes":  222907
+    },
+    {
+        "Id":  "547",
+        "Title":  "ФСБ №547 · информирование и реагирование",
+        "Edition":  "25.12.2025",
+        "File":  "547.html",
+        "Url":  "https://legalacts.ru/doc/prikaz-fsb-rossii-ot-25122025-n-547-ob-utverzhdenii/",
+        "OfficialUrl":  "https://minjust.consultant.ru/special/documents/document/57932",
+        "Nature":  "LegalReproduction",
+        "Sha256":  "cdbca4c5ea16e742620757b371fd868baad5d33a61aeeaafa37e556031b2cf5f",
+        "Bytes":  90830
+    },
+    {
+        "Id":  "method-2026",
+        "Title":  "ФСТЭК · методический документ 12.04.2026",
+        "Edition":  "12.04.2026",
+        "File":  "method-2026.html",
+        "Url":  "https://legalacts.ru/doc/metodicheskii-dokument-sostav-i-soderzhanie-meroprijatii-i-mer-po/",
+        "OfficialUrl":  "https://fstec.ru/dokumenty/vse-dokumenty/spetsialnye-normativnye-dokumenty/metodicheskij-dokument-ot-12-aprelya-2026-g",
+        "Nature":  "LegalReproduction",
+        "Sha256":  "5f4f6dfbf0e89e1e6944ab4cec75313f7d34f409910a93f5a2db6f505d3ca6df",
+        "Bytes":  930671
+    },
+    {
+        "Id":  "method-pdf",
+        "Title":  "Официальный методический документ ФСТЭК",
+        "Edition":  "12.04.2026",
+        "File":  "method-official.pdf",
+        "Url":  "https://fstec.ru/files/1485/---12--2026-/3020/---12--2026-.pdf",
+        "OfficialUrl":  "https://fstec.ru/files/1485/---12--2026-/3020/---12--2026-.pdf",
+        "Nature":  "OfficialExport",
+        "Sha256":  "8bab1f9f3cfe4448fc2fc9c1970a075f1544433c1f80647bb693c16c44d1b057",
+        "Bytes":  1596363
+    }
+]

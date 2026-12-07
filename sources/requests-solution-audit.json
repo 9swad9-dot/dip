@@ -1,0 +1,192 @@
+[
+  {
+    "id": "secret-net",
+    "url": "https://www.securitycode.net/upload/iblock/1fe/Secret%20Net%20Studio%208.5.pdf",
+    "file": "solution-audit/secret-net.pdf"
+  },
+  {
+    "id": "dallas",
+    "url": "https://dallaslock.ru/about/sertifikaty/",
+    "file": "solution-audit/dallas.html"
+  },
+  {
+    "id": "drweb",
+    "url": "https://company.drweb.ru/licenses_and_certificates/fstek/",
+    "file": "solution-audit/drweb.html"
+  },
+  {
+    "id": "kes",
+    "url": "https://support.kaspersky.ru/corporate/lifecycle/certified-versions",
+    "file": "solution-audit/kes.html"
+  },
+  {
+    "id": "vipnet",
+    "url": "https://infotecs.ru/press-center/publications/uvedomlenie-o-planakh-zaversheniya-prodazh-vipnet-coordinator-hw-4/",
+    "file": "solution-audit/vipnet.html"
+  },
+  {
+    "id": "usergate",
+    "url": "https://usergate.com/pravovaya-informaciya/licenzii-sertifikaty",
+    "file": "solution-audit/usergate.html"
+  },
+  {
+    "id": "ptnad",
+    "url": "https://ptsecurity.com/docs/certificates/",
+    "file": "solution-audit/ptnad.html"
+  },
+  {
+    "id": "siem",
+    "url": "https://ptsecurity.com/products/mpsiem/",
+    "file": "solution-audit/siem.html"
+  },
+  {
+    "id": "ug-siem",
+    "url": "https://usergate.com/pravovaya-informaciya/licenzii-sertifikaty",
+    "file": "solution-audit/ug-siem.html"
+  },
+  {
+    "id": "rv-siem",
+    "url": "https://rvision.ru/news/r-vision-siem-poluchil-sertifikat-sootvetstviya-fstek-rossii",
+    "file": "solution-audit/rv-siem.html"
+  },
+  {
+    "id": "vm",
+    "url": "https://ptsecurity.com/products/mp-vm/",
+    "file": "solution-audit/vm.html"
+  },
+  {
+    "id": "redcheck",
+    "url": "https://www.redcheck.ru/",
+    "file": "solution-audit/redcheck.html"
+  },
+  {
+    "id": "scaner",
+    "url": "https://etecs.ru/getscanervs/",
+    "file": "solution-audit/scaner.html"
+  },
+  {
+    "id": "rubackup",
+    "url": "https://www.rubackup.ru/news/rubackup-poluchil-sertifikat-fstek-rossii-po-4-mu-urovnyu-doveriya/",
+    "file": "solution-audit/rubackup.html"
+  },
+  {
+    "id": "cyber-storage",
+    "url": "https://cyberprotect.ru/products/",
+    "file": "solution-audit/cyber-storage.html"
+  },
+  {
+    "id": "cyber-backup",
+    "url": "https://cyberprotect.ru/products/",
+    "file": "solution-audit/cyber-backup.html"
+  },
+  {
+    "id": "sterra",
+    "url": "https://www.s-terra.ru/press/news/polucheny-sertifikaty-na-kriptoshlyuzy-s-terra-versii-5-0/",
+    "file": "solution-audit/sterra.html"
+  },
+  {
+    "id": "csp",
+    "url": "https://cryptopro.ru/certificates?page=1&pid=1417",
+    "file": "solution-audit/csp.html"
+  },
+  {
+    "id": "vip-csp",
+    "url": "https://www.infotecs.ru/products/vipnet-csp/",
+    "file": "solution-audit/vip-csp.html"
+  },
+  {
+    "id": "vgate",
+    "url": "https://www.securitycode.net/products/vgate/",
+    "file": "solution-audit/vgate.html"
+  },
+  {
+    "id": "dallas-vi",
+    "url": "https://dallaslock.ru/about/sertifikaty/",
+    "file": "solution-audit/dallas-vi.html"
+  },
+  {
+    "id": "luntry",
+    "url": "https://rt-solar.ru/products/luntry/certified_fstec_1c/",
+    "file": "solution-audit/luntry.html"
+  },
+  {
+    "id": "kcs",
+    "url": "https://www.kaspersky.ru/about/press-releases/kaspersky-container-security-uspeshno-proshyol-sertifikaciyu-fstek",
+    "file": "solution-audit/kcs.html"
+  },
+  {
+    "id": "garda-waf",
+    "url": "https://garda.ai/blog/news/garda-sertifitsirovala-flagmanskiy-produkt-garda-waf-po-trebovaniyam-fstek-rossii",
+    "file": "solution-audit/garda-waf.html"
+  },
+  {
+    "id": "ug-waf",
+    "url": "https://usergate.com/news/usergate-obnovil-sertifikat-fstek-na-svoj-flagmanskij-produkt-12130",
+    "file": "solution-audit/ug-waf.html"
+  },
+  {
+    "id": "dallas-waf",
+    "url": "https://dallaslock.ru/about/sertifikaty/",
+    "file": "solution-audit/dallas-waf.html"
+  },
+  {
+    "id": "garda-db",
+    "url": "https://garda.ai/products/data-protection/dbf",
+    "file": "solution-audit/garda-db.html"
+  },
+  {
+    "id": "red-db",
+    "url": "https://rdb.red-soft.ru/about/news/novosti/prodleno-deystvie-sertifikata-fstek-rossii-dlya-subd-red-baza-dannykh-4-uroven-doveriya-i-4-klass-za/",
+    "file": "solution-audit/red-db.html"
+  },
+  {
+    "id": "safe-mobile",
+    "url": "https://safe-mobile.ru/faq/security-and-certifications/",
+    "file": "solution-audit/safe-mobile.html"
+  },
+  {
+    "id": "aurora-center",
+    "url": "https://auroraos.ru/tpost/kal7jc1ef1-fstek-rossii-prodlila-sertifikat-na-os-a",
+    "file": "solution-audit/aurora-center.html"
+  },
+  {
+    "id": "garda-ddos",
+    "url": "https://garda.ai/blog/news/obnovlennaya-versiya-garda-anti-ddos-proshla-sertifikatsiyu-fstek-rossii",
+    "file": "solution-audit/garda-ddos.html"
+  },
+  {
+    "id": "solar-ddos",
+    "url": "https://rt-solar.ru/products/",
+    "file": "solution-audit/solar-ddos.html"
+  },
+  {
+    "id": "orion",
+    "url": "https://portal.bolid.ru/projects/iso-orion/safety-and-security/access-control/",
+    "file": "solution-audit/orion.html"
+  },
+  {
+    "id": "strazh",
+    "url": "https://products.rubezh.ru/solutions/strazh/",
+    "file": "solution-audit/strazh.html"
+  },
+  {
+    "id": "ptisim",
+    "url": "https://ptsecurity.com/products/isim/",
+    "file": "solution-audit/ptisim.html"
+  },
+  {
+    "id": "kics",
+    "url": "https://support.kaspersky.ru/corporate/lifecycle/certified-versions",
+    "file": "solution-audit/kics.html"
+  },
+  {
+    "id": "drweb-mail",
+    "url": "https://company.drweb.ru/licenses_and_certificates/fstek/",
+    "file": "solution-audit/drweb-mail.html"
+  },
+  {
+    "id": "ksmg",
+    "url": "https://support.kaspersky.ru/corporate/lifecycle/certified-versions",
+    "file": "solution-audit/ksmg.html"
+  }
+]

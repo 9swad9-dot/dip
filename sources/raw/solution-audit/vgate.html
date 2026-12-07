@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="description" content="Российский разработчик программных и аппаратных средств защиты информации. Наша продукция охватывает все уровни инфраструктурной безопасности." />
+<link href="/bitrix/cache/css/s1/SC2020_inner/template_ecffc5b13a61893b820046de432fd28c/template_ecffc5b13a61893b820046de432fd28c_v1.css?1795520065152438" type="text/css" rel="stylesheet" data-template-style="true"/>
+<script src="/bitrix/js/twim.recaptchafree/script.js?17314310574421"></script>
+<script src="https://www.google.com/recaptcha/api.js?onload=onloadRecaptchafree&render=explicit&hl=ru"></script>
+
+
+<script  src="/bitrix/cache/js/s1/SC2020_inner/template_5635fa6c6b6f3fb62d94b69b4feaa4e7/template_5635fa6c6b6f3fb62d94b69b4feaa4e7_v1.js?179552006589771"></script>
+
+	<title>vGate</title>
+		<meta property="og:title"
+		  content="vGate - Код Безопасности"/>
+			<meta property="og:description" content="Российский разработчик программных и аппаратных средств защиты информации. Наша продукция охватывает все уровни инфраструктурной безопасности."/>
+		<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link href="/favicon.ico" rel="shortcut icon" type="image/x-icon">
+	<link rel="icon" href="/favicon_32x32.png" sizes="32x32">
+	<link rel="icon" href="/favicon_48x48.png" sizes="48x48">
+	<link rel="icon" href="/favicon_96x96.png" sizes="96x96">
+	<link rel="icon" href="/favicon_144x144.png" sizes="144x144">
+	<script src="https://api-maps.yandex.ru/2.1/?load=package.standard&amp;lang=en&amp;onload=getYaMap" type="text/javascript"></script>
+	<link rel="stylesheet" href="/local/templates/SC2020_main/assets/fonts/golostext/golostext.css">
+	<link rel="stylesheet" href="/local/templates/SC2020_inner/custom.css">
+		<script charset="utf-8" src="https://api-maps.yandex.ru/1.1/index.xml" type="text/javascript"></script>
+	<script>
+	YMaps.jQuery(function () {
+		if (YMaps.location) {
+			document.cookie = "geo_city=" + YMaps.location.city + "; path=/;";
+		} else {
+			document.cookie = "geo_city=unknown; path=/;";
+		}
+	});
+	</script>
+<!-- Yandex.Metrika counter --> <script type="text/javascript" > (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)}; m[i].l=1*new Date(); for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }} k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)}) (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym"); ym(88259607, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true }); </script> <noscript><div><img src="https://mc.yandex.ru/watch/88259607" style="position:absolute; left:-9999px;" alt="" /></div></noscript> <!-- /Yandex.Metrika counter -->
+</head>
+<body>
+
+        <div class="cookie-popup">
+              <div class="container">
+                <div class="cookie-popup__container">
+                  <div class="cookie-popup__info">
+                        <p class="common-text">We use cookie-files to understand your preferences and make best possible experience for you. By clicking «Close» you accept cookie usage.</p>
+                  </div>
+                  <div class="cookie-popup__buttons">
+                        <div class="common-link-button"><a class="common-link-button__link common-link-button__link_single" id="btnCookie">Close</a></div>
+                  </div>
+                </div>
+              </div>
+        </div><script>
+$("#btnCookie").click(function() {
+	var date = new Date;
+	date.setDate(date.getDate() + 30); //кука на 30 дней
+	date = date.toUTCString();
+	document.cookie = "agree_cookie=yes; path=/; expires="+date;
+	$('.cookie-popup').slideUp();
+});
+
+function setCustomCookie(){
+			let date = new Date;
+			date.setDate(date.getDate() + 7);
+			date = date.toUTCString();
+			document.cookie = "sc_secret=5f4dcc3b5aa765d61d8327deb882cf99; path=/; expires=" + date + "; Secure; SameSite=Lax";
+		}
+		setCustomCookie();
+</script>
+<div id="panel">
+	</div>
+<header class="header header_line" data-element="js-header">
+  <div class="header__bar">
+	<div class="header__edge"><a class="header__logo" href="/"><img class="header__logo-image" src="/local/templates/SC2020_main/assets/img/logo-sc.svg"></a></div>
+	<div class="header__center">
+	  <ul class="menu">
+		<li class="menu__item">
+			<button class="menu-button" data-element="js-menu-item" data-tab="products">Products</button>
+		</li>
+		<li class="menu__item">
+			<button class="menu-button" data-element="js-menu-item" data-tab="service">Service</button>
+		</li>
+		<li class="menu__item">
+			<button class="menu-button" data-element="js-menu-item" data-tab="buy">Buy</button>
+		</li>
+		<li class="menu__item">
+			<button class="menu-button" data-element="js-menu-item" data-tab="company">Company</button>
+		</li>
+	  </ul>
+	</div>
+	<div class="header__edge header__edge_mobile">
+	  <button class="header__menu" data-element="js-menu-button"><span class="header__menu-line"></span><span class="header__menu-line"></span><span class="header__menu-line"></span></button>
+	</div>
+	<!--<div class="header__edge header__edge_last">
+		<a class="for-lk-menu-button" href="/personal/">
+			<button class="menu-button menu-button_icon">Личный кабинет<img class="header__account-image" src="/local/templates/SC2020_main/assets/img/047ebfe449747c61853bf1ab97d9cd10.svg"></button>
+		</a>
+	</div>-->
+  </div>
+  <!-- begin: menu-overlay-->
+  <div class="menu-overlay" data-element="js-menu-overlay">
+	<div class="menu-overlay__backdrop" data-element="js-menu-overlay-backdrop"></div>
+	<!--<div class="menu-overlay__search">
+		<div class="container">
+			<form action="/search/">
+				<div class="menu-input"><img class="menu-input__icon" src="/local/templates/SC2020_main/assets/img/206ea3f605b32dedc6bf0841a5c1869d.svg" alt="">
+				<input name="q" class="menu-input__control" placeholder="Search…">
+				</div>
+			</form>
+		</div>
+	</div>-->
+		  <div class="container">
+			<!-- begin: menu-overlay products-->
+			<div class="menu-overlay__container" data-element="js-menu-overlay-container" data-tab="products"><img class="menu-overlay__background" src="/local/templates/SC2020_main/assets/img/b0e926213c2a3443080870bebf87d000.svg" alt="">
+			  <div class="menu-overlay__accordion" data-element="js-menu-accordion">
+				<button class="menu-overlay__accordion-header" data-element="js-menu-accordion-header">Products<img class="menu-overlay__accordion-arrow" src="/local/templates/SC2020_main/assets/img/e1aa26fd86e2cf609a5c19a12920b118.svg" alt=""></button>
+				<div class="menu-overlay__accordion-panel">
+				  <div class="menu-overlay__column menu-overlay__column_gap"></div>
+				  <div class="menu-overlay__column menu-overlay__column_menu">
+					<!-- begin: menu-column-->
+					<div class="menu-column">
+					  <h3 class="menu-column__title">Network Security</h3>
+					  <div class="menu-column__line menu-column__line_continent"></div>
+					  <ul class="menu-column__list">
+						<li class="menu-column__item"><a class="menu-column__link" href="/products/kontinent-4/"><span class="menu-column__link-title">Continent 4</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/products/apksh_kontinent/"><span class="menu-column__link-title">Continent 3</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/products/skzi-kontinent-ap/"><span class="menu-column__link-title">Continent AP/ZTN</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/products/sov-kontinent/"><span class="menu-column__link-title">Continent IDS</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/products/kontinent-tls-vpn/"><span class="menu-column__link-title">Continent TLS</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/products/kontinent-waf/"><span class="menu-column__link-title">Continent WAF</span></a></li>
+					  </ul>
+					</div>
+					<!-- end: menu-column-->
+				  </div>
+				  <div class="menu-overlay__column menu-overlay__column_menu">
+					<!-- begin: menu-column-->
+					<div class="menu-column">
+					  <h3 class="menu-column__title">Virtualization security</h3>
+					  <div class="menu-column__line menu-column__line_vgate"></div>
+					  <ul class="menu-column__list">
+						<li class="menu-column__item"><a class="menu-column__link" href="/products/vgate/"><span class="menu-column__link-title">vGate</span></a></li>
+					  </ul>
+					</div>
+					<!-- end: menu-column-->
+					<!-- begin: menu-column-->
+					<div class="menu-column">
+					  <h3 class="menu-column__title">Endpoint security</h3>
+					  <div class="menu-column__line menu-column__line_sns"></div>
+					  <ul class="menu-column__list">
+						<li class="menu-column__item"><a class="menu-column__link" href="/products/secret-net-studio/"><span class="menu-column__link-title">Secret Net Studio</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/products/szi_secret_net/"><span class="menu-column__link-title">Secret Net LSP</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/products/pak_sobol/"><span class="menu-column__link-title">Sobol</span></a></li>
+					  </ul>
+					</div>
+					<!-- end: menu-column-->
+				  </div>
+				  <div class="menu-overlay__column menu-overlay__column_gap"></div>
+				  <div class="menu-overlay__column menu-overlay__column_menu">
+					<!-- begin: menu-column-->
+					<div class="menu-column">
+					  <h3 class="menu-column__title">Mobile Security</h3>
+					  <div class="menu-column__line menu-column__line_ap"></div>
+					  <ul class="menu-column__list">
+						<li class="menu-column__item"><a class="menu-column__link" href="/products/kontinent-ap-mobilnyy/"><span class="menu-column__link-title">Continent AP for Mobile</span></a></li>
+					  </ul>
+					</div>
+					<!-- end: menu-column-->
+					<!-- begin: menu-column-->
+					<div class="menu-column">
+					  <h3 class="menu-column__title">Electronic Signature</h3>
+					  <div class="menu-column__line menu-column__line_jinn"></div>
+					  <ul class="menu-column__list">
+						<li class="menu-column__item"><a class="menu-column__link" href="/products/jinn-server/"><span class="menu-column__link-title">Jinn Server</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/products/jinn-client/"><span class="menu-column__link-title">Jinn Client</span></a></li>
+					  </ul>
+					</div>
+					<!-- end: menu-column-->
+				  </div>
+					<div class="menu-column__panel-additional"><a class="menu-overlay__bottom-link" href="/download_center/?section=marketing"><img class="menu-overlay__bottom-link-img" src="/images/templates/sc2020/dacfa143a8cae9b963f5efb2f486cb93.svg" alt=""><span class="menu-overlay__bottom-link-title">Download Center</span></a></div>
+				</div>
+			  </div>
+			</div>
+			<!-- end: menu-overlay products-->
+			<!-- begin: menu-overlay expertise-->
+			<div class="menu-overlay__container" data-element="js-menu-overlay-container" data-tab="expertise"><img class="menu-overlay__background" src="/local/templates/SC2020_main/assets/img/035ab854a1aca7dd4c5138a2aee7e991.svg" alt="">
+			  <div class="menu-overlay__accordion" data-element="js-menu-accordion">
+				<button class="menu-overlay__accordion-header" data-element="js-menu-accordion-header">Expertise<img class="menu-overlay__accordion-arrow" src="/local/templates/SC2020_main/assets/img/e1aa26fd86e2cf609a5c19a12920b118.svg" alt=""></button>
+				<div class="menu-overlay__accordion-panel">
+				  <div class="menu-overlay__column menu-overlay__column_gap"></div>
+				  <div class="menu-overlay__column menu-overlay__column_gap"></div>
+				  <div class="menu-overlay__column menu-overlay__column_menu">
+					<!-- begin: menu-column-->
+					<div class="menu-column">
+					  <h3 class="menu-column__title">Защита</h3>
+					  <div class="menu-column__line menu-column__line_security"></div>
+					  <ul class="menu-column__list">
+						<li class="menu-column__item"><a class="menu-column__link" href="/solutions/zashchita-gosudarstvennykh-informatsionnykh-sistem-gis-v-sootvetstvii-s-prikazom-fstek-rossii-17/"><span class="menu-column__link-title">Государственные организации</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/solutions/zashchita-informatsii-v-finansovykh-organizatsiyakh/"><span class="menu-column__link-title">Финансовые организации</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/solutions/zashchita-kii/"><span class="menu-column__link-title">Критическая инфраструктура</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/solutions/zashchita-informatsii-v-organizatsiyakh-zdravookhraneniya/"><span class="menu-column__link-title">Здравоохранение</span></a></li>
+					  </ul>
+					</div>
+					<!-- end: menu-column-->
+				  </div>
+				  <div class="menu-overlay__column menu-overlay__column_menu">
+					<!-- begin: menu-column-->
+					<div class="menu-column">
+					  <h3 class="menu-column__title">Подключение</h3>
+					  <div class="menu-column__line menu-column__line_connecting"></div>
+					  <ul class="menu-column__list">
+						<li class="menu-column__item"><a class="menu-column__link" href="/solutions/podklyuchenie-k-is-edinyy-portal-testirovaniya-is-ept/"><span class="menu-column__link-title">ГИС ЕПТ</span><br><span class="menu-column__description">Единый портал тестирования</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/solutions/podklyuchenie-k-fgis-cs/"><span class="menu-column__link-title">ФГИС ЦС</span><br><span class="menu-column__description">Ценообразование в строительстве</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/solutions/podklyuchenie-k-sisteme-elektronnykh-pasportov-as-sep/"><span class="menu-column__link-title">АС СЭП</span><br><span class="menu-column__description">Система электронных паспортов</span></a></li>
+					  </ul>
+					</div>
+					<!-- end: menu-column-->
+				  </div>
+				  <div class="menu-overlay__column menu-overlay__column_menu">
+					<!-- begin: menu-column-->
+					<div class="menu-column">
+					  <h3 class="menu-column__title">Аналитика</h3>
+					  <div class="menu-column__line menu-column__line_analytics"></div>
+					  <ul class="menu-column__list">
+						  <li class="menu-column__item"><a class="menu-column__link" href="/documents/analytics/"><span class="menu-column__link-title">Исследования</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/company/events/"><span class="menu-column__link-title">Webinars</span></a></li>
+					  </ul>
+					</div>
+					<!-- end: menu-column-->
+				  </div>
+				</div>
+			  </div>
+			</div>
+			<!-- end: menu-overlay expertise-->
+			<!-- begin: menu-overlay service-->
+			  <div class="menu-overlay__container" data-element="js-menu-overlay-container" data-tab="service"><img class="menu-overlay__background" src="/local/templates/SC2020_main/assets/img/a03e5e2a44d9b6ac439e2c586c447fd5.svg" alt="">
+			  <div class="menu-overlay__accordion" data-element="js-menu-accordion">
+				<button class="menu-overlay__accordion-header" data-element="js-menu-accordion-header">Service<img class="menu-overlay__accordion-arrow" src="/local/templates/SC2020_main/assets/img/e1aa26fd86e2cf609a5c19a12920b118.svg" alt=""></button>
+				<div class="menu-overlay__accordion-panel">
+				  <div class="menu-overlay__column menu-overlay__column_gap"></div>
+				  <!-- begin: menu-overlay panel-->
+				  <div class="menu-overlay__column menu-overlay__column_panel">
+					<a class="menu-column__panel-link menu-column__panel-link_support" href="https://support.securitycode.ru/"><span class="menu-column__panel-title">Contact Technical Support</span></a>
+					<a class="menu-column__panel-link menu-column__panel-link_knowledge" href="/wiki/"><span class="menu-column__panel-title">Knowledge Base</span></a>
+				  </div>
+				  <!-- end: menu-overlay panel-->
+				  <!-- begin: menu-overlay panel-->
+				  <div class="menu-overlay__column menu-overlay__column_panel">
+					<a class="menu-column__panel-link menu-column__panel-link_conditions" href="/upload/documentation/Infocode_Technical Support.pdf"><span class="menu-column__panel-title">Technical Support Terms and Conditions</span></a>
+					<a class="menu-column__panel-link menu-column__panel-link_services" href="/services/professional-services/"><span class="menu-column__panel-title">Professional Services</span></a>
+				</div>
+				  <!-- end: menu-overlay panel-->
+				  <div class="menu-overlay__column menu-overlay__column_gap"></div>
+					<!--<div class="menu-column__panel-additional">
+						<a class="menu-overlay__bottom-link" href="/upload/support/Правила%20гарантийного%20обслуживания.pdf">
+							<img class="menu-overlay__bottom-link-img" src="/images/templates/sc2020/cf449c15a6facaab74c925135664dba4.svg" alt="">
+							<span class="menu-overlay__bottom-link-title">Rules for Service Under Warranty</span>
+						</a>
+						<a class="menu-overlay__bottom-link" href="/upload/support/Правила%20постгарантийного%20обслуживания.pdf">
+							<img class="menu-overlay__bottom-link-img" src="/images/templates/sc2020/fdc1afbed81def19b6f31f73e7914a6d.svg" alt="">
+							<span class="menu-overlay__bottom-link-title">Post-warranty Service Rules</span>
+						</a>
+					</div>-->
+				</div>
+			  </div>
+			</div>
+			<!-- end: menu-overlay service-->
+			<!-- begin: menu-overlay buy-->
+			<div class="menu-overlay__container" data-element="js-menu-overlay-container" data-tab="buy"><img class="menu-overlay__background" src="/local/templates/SC2020_main/assets/img/ed1cd5f80771dc078efbc83d39165b9b.svg" alt="">
+			  <div class="menu-overlay__accordion" data-element="js-menu-accordion">
+				<button class="menu-overlay__accordion-header" data-element="js-menu-accordion-header">Buy<img class="menu-overlay__accordion-arrow" src="/local/templates/SC2020_main/assets/img/e1aa26fd86e2cf609a5c19a12920b118.svg" alt=""></button>
+				<div class="menu-overlay__accordion-panel">
+				  <div class="menu-overlay__column menu-overlay__column_gap"></div>
+				  <!-- begin: menu-overlay panel-->
+				  <div class="menu-overlay__column menu-overlay__column_panel"><!--<a class="menu-column__panel-link menu-column__panel-link_partner-map" href="/where_to_buy/"><span class="menu-column__panel-title">Partner map</span></a>--><a class="menu-column__panel-link menu-column__panel-link_partner" href="/where_to_buy/become-a-partner/"><span class="menu-column__panel-title">Become a Partner</span></a></div>
+				  <!-- end: menu-overlay panel-->
+				  <!-- begin: menu-overlay panel-->
+					<div class="menu-overlay__column menu-overlay__column_panel"><a class="menu-column__panel-link menu-column__panel-link_price" href="/where_to_buy/price-list/"><span class="menu-column__panel-title">Price List</span></a></div>
+				  <!-- end: menu-overlay panel-->
+				  <div class="menu-overlay__column menu-overlay__column_gap"></div>
+				</div>
+			  </div>
+			</div>
+			<!-- end: menu-overlay buy-->
+			<!-- begin: menu-overlay buy-->
+			<div class="menu-overlay__container" data-element="js-menu-overlay-container" data-tab="company"><img class="menu-overlay__background" src="/local/templates/SC2020_main/assets/img/d108b5c676e53dbab7a4c197b76f8cc3.svg" alt="">
+			  <div class="menu-overlay__accordion" data-element="js-menu-accordion">
+				<button class="menu-overlay__accordion-header" data-element="js-menu-accordion-header">Company<img class="menu-overlay__accordion-arrow" src="/local/templates/SC2020_main/assets/img/e1aa26fd86e2cf609a5c19a12920b118.svg" alt=""></button>
+				<div class="menu-overlay__accordion-panel">
+				  <div class="menu-overlay__column menu-overlay__column_gap"></div>
+				  <!-- begin: menu-overlay panel-->
+				  <div class="menu-overlay__column menu-overlay__column_panel">
+					<!-- begin: menu-column-->
+					<div class="menu-column">
+					  <h3 class="menu-column__title"></h3>
+					  <ul class="menu-column__list">
+						<li class="menu-column__item"><a class="menu-column__link" href="/company/news/"><span class="menu-column__link-title">News</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/company/"><span class="menu-column__link-title">About Us</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/company/disclosurepolicy/"><span class="menu-column__link-title">Responsible Disclosure Policy</span></a></li>
+						<!--<li class="menu-column__item"><a class="menu-column__link" href="/company/company-s-licenses/"><span class="menu-column__link-title">Licenses and Certificates</span></a></li>-->
+						<!--<li class="menu-column__item"><a class="menu-column__link" href="/products/licenses/"><span class="menu-column__link-title">Certificates Granted for Security Code Products</span></a></li>-->
+						<li class="menu-column__item"><a class="menu-column__link" href="/company/hr/"><span class="menu-column__link-title">Work and Internships</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/company/training/"><span class="menu-column__link-title">Training for Students</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/company/education/training-courses/"><span class="menu-column__link-title">Training for Partners and Clients</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/services/technical-support/quality/"><span class="menu-column__link-title">Evaluation of Products and Services</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/company/events/"><span class="menu-column__link-title">Webinars</span></a></li>
+						<li class="menu-column__item"><a class="menu-column__link" href="/company/contacts/"><span class="menu-column__link-title">Contacts</span></a></li>
+					  </ul>
+					</div>
+					<!-- end: menu-column-->
+				  </div>
+				  <!-- end: menu-overlay panel-->
+				  <!-- begin: menu-overlay panel-->
+				  <div class="menu-overlay__column menu-overlay__column_panel"><a class="menu-column__panel-link menu-column__panel-link_leaders" href="/company/managment_team/"><span class="menu-column__panel-title">Management</span></a><a class="menu-column__panel-link menu-column__panel-link_clients" href="/clients/"><span class="menu-column__panel-title">Clients</span></a></div>
+				  <!-- end: menu-overlay panel-->
+				  <div class="menu-overlay__column menu-overlay__column_gap"></div>
+					<div class="menu-column__panel-additional">
+						<a class="menu-overlay__bottom-link" target="_blank" href="/upload/SC_press_kit.zip">
+							<img class="menu-overlay__bottom-link-img" src="/images/templates/sc2020/03a80c328da8c7182586ded99a51b69e.svg" alt="">
+							<span class="menu-overlay__bottom-link-title">Press Kit</span>
+						</a>
+					</div>
+				</div>
+			  </div>
+			</div>
+			<!-- end: menu-overlay buy-->
+                <!--<div class="menu-overlay__container">
+                  <div class="menu-overlay__accordion"><a class="menu-overlay__accordion-header" href="/personal/">Личный кабинет<img class="menu-overlay__accordion-arrow menu-overlay__accordion-arrow_rotated" src="/images/templates/sc2020/047ebfe449747c61853bf1ab97d9cd10.svg" alt=""></a></div>
+                </div>-->
+		  </div>
+  </div>
+  <!-- end: menu-overlay-->
+</header>
+
+<div class="product-cover">
+	<div class="product-cover__img" style="background-image: url(/upload/iblock/96b/345.jpg);" alt="vGate"></div>
+	<div class="container">
+		<div class="product-cover__container">
+			<div class="product-cover__column">
+				<div><h2 class="product-cover__title">vGate</h2></div>
+				<p class="product-cover__text">Virtual Machine Micro-Segmentation and Lifecycle Protection Tool									</p>
+									<div class="product-cover__link-container"><a class="product-cover__link" href="/download_center/?section=downloads&product=vGate" target="_blank">Download demo<img class="product-cover__link-image" src="/images/templates/sc2020/2a2ae41f81ee04c7632037492667c441.svg" alt="download"></a></div>
+							</div>
+			<div class="product-cover__column">
+				<img class="product-cover__product-image" src="/upload/iblock/8af/f44da3a5241b24814011b98548b6d80d.svg" alt="vGate">
+				<div class="product-cover__awards">
+											<!-- begin: product-cover-award-->
+						<div class="product-cover-award">
+							<div class="product-cover-award__background"></div>
+							<img class="product-cover-award__image" src="/upload/iblock/3f4/6152e788f9bf3f440b8acf5e2635788f.png" alt="">
+						</div>
+						<!-- end: product-cover-award-->
+																<!-- begin: product-cover-award-->
+						<div class="product-cover-award">
+							<div class="product-cover-award__background"></div>
+							<img class="product-cover-award__image" src="/upload/iblock/d7f/d117bd925e05cb1c6dc2374133cfed5c.png" alt="">
+						</div>
+						<!-- end: product-cover-award-->
+									</div>
+			</div>
+		</div>
+	</div>
+</div><div class="tabs-center" data-element="js-tabs">
+	<div class="tabs-center-items">
+		<div class="tabs-center-items__container">
+			<button class="tabs-center-item" data-element="js-tab-button" data-but-id="1">Overview</button>
+												<!--<button class="tabs-center-item" data-element="js-tab-button" data-but-id="3">Certificates</button>-->
+									<button class="tabs-center-item" data-element="js-tab-button" data-but-id="4">System requirements</button>
+						<button class="tabs-center-item" data-element="js-tab-button" data-but-id="5">Support</button>
+						<button class="tabs-center-item" data-element="js-tab-button" data-but-id="6">Licensing</button>
+					</div>
+	</div>
+	<!-- start: Обзор -->
+	<div class="tabs-center-content" data-element="js-tab-content" data-box-id="1">
+		<div class="container">
+			<div class="achievements">
+				<div class="achievements__row">
+										<div class="achievement">
+						<div class="achievement-content">
+							<h3 class="achievement__title achievement__title_small achievement__title_lines-3">All-in-one cloud security platform</h3>
+							<div class="achievement__line achievement__line_id_0"></div>
+							<p class="achievement__description achievement__description_small">vGate creates a single virtualization protection loop for VMware, Microsoft Hyper-V and Skala-R environments. This unifies security and reporting policies in a heterogeneous environment.</p>
+						</div>
+					</div>
+										<div class="achievement">
+						<div class="achievement-content">
+							<h3 class="achievement__title achievement__title_small achievement__title_lines-3">Protection of all components for environment virtualization</h3>
+							<div class="achievement__line achievement__line_id_1"></div>
+							<p class="achievement__description achievement__description_small">Administrator's workplace, management server, and hypervisor host control provide comprehensive protection of applications against attacks coming from the virtual infrastructure.</p>
+						</div>
+					</div>
+										<div class="achievement">
+						<div class="achievement-content">
+							<h3 class="achievement__title achievement__title_small achievement__title_lines-3">Transparency and audit</h3>
+							<div class="achievement__line achievement__line_id_2"></div>
+							<p class="achievement__description achievement__description_small">Correlation of vGate events and the virtualization environment detects unauthorized activity and allows the detection incidents before they cause disastrous consequences.</p>
+						</div>
+					</div>
+										<div class="achievement">
+						<div class="achievement-content">
+							<h3 class="achievement__title achievement__title_small achievement__title_lines-3">Prompt execution of requirements</h3>
+							<div class="achievement__line achievement__line_id_3"></div>
+							<p class="achievement__description achievement__description_small">Built-in security presets ensure the level of IT infrastructure security required by regulators with minimal effort by maintenance personnel.</p>
+						</div>
+					</div>
+									</div>
+			</div>
+		</div>
+		<!-- begin: features slider-->
+        <div class="slider-features" data-element="js-slider-features">
+          <div class="slider-features__pattern">
+            <div class="slider-features__pattern-line"></div>
+            <div class="slider-features__pattern-line"></div>
+            <div class="slider-features__pattern-line"></div>
+          </div><img class="slider-features__globe" src="/images/templates/sc2020//760e97f4bab304b1124f690c26515552.svg"><img class="slider-features__globe slider-features__globe_bottom" src="/images/templates/sc2020//15dc262258fd58e25f23fe39b703a8a2.svg">
+              <!-- begin: features slides-->
+              <div class="slider-features__slider" data-element="js-slider-features-container">
+                    <!-- begin: features slide-->
+                    <div class="slide-features">
+                      <div class="slide-features__slide-content">
+                        <div class="slide-features__content">
+                          <div class="slide-features__text-container">
+                            <h1 class="slide-features__title slide-features__title_line">Virtual network micro-segmentation</h1>
+                          </div>
+                          <div class="slide-features__text-container">
+                            <p class="slide-features__description">Can be superimposed over the available network topology<img class="slide-features__check" src="/images/templates/sc2020//925099d226eec35f3d518f84d876b827.svg"></p>
+                          </div>
+                          <div class="slide-features__text-container">
+                            <p class="slide-features__description">Managed via API<img class="slide-features__check" src="/images/templates/sc2020//925099d226eec35f3d518f84d876b827.svg"></p>
+                          </div>
+                        </div>
+                        <div class="slide-features__image-container"><img class="slide-features__image" src="/images/templates/sc2020//508dc55311e498e7fc8d8780fd3b4cf1.svg" alt=""></div>
+                      </div>
+                    </div>
+                    <!-- end: features slide-->
+                    <!-- begin: features slide-->
+                    <div class="slide-features">
+                      <div class="slide-features__slide-content">
+                        <div class="slide-features__content">
+                          <div class="slide-features__text-container">
+                            <h1 class="slide-features__title slide-features__title_line">Virtual machine life-cycle control</h1>
+                          </div>
+                          <div class="slide-features__text-container">
+                            <p class="slide-features__description">"Golden" template integrity control<img class="slide-features__check" src="/images/templates/sc2020//925099d226eec35f3d518f84d876b827.svg"></p>
+                          </div>
+                          <div class="slide-features__text-container">
+                            <p class="slide-features__description">Trusted load<img class="slide-features__check" src="/images/templates/sc2020//925099d226eec35f3d518f84d876b827.svg"></p>
+                          </div>
+                          <div class="slide-features__text-container">
+                            <p class="slide-features__description">Protection against the access of the environment administrator access to repositories and consoles<img class="slide-features__check" src="/images/templates/sc2020//925099d226eec35f3d518f84d876b827.svg"></p>
+                          </div>
+                          <div class="slide-features__text-container">
+                            <p class="slide-features__description">Reliable removal<img class="slide-features__check" src="/images/templates/sc2020//925099d226eec35f3d518f84d876b827.svg"></p>
+                          </div>
+                        </div>
+                        <div class="slide-features__image-container"><img class="slide-features__image" src="/images/templates/sc2020//48c7dc305699df7df351ea40b007e1be.svg" alt=""></div>
+                      </div>
+                    </div>
+                    <!-- end: features slide-->
+                    <!-- begin: features slide-->
+                    <div class="slide-features">
+                      <div class="slide-features__slide-content">
+                        <div class="slide-features__content">
+                          <div class="slide-features__text-container">
+                            <h1 class="slide-features__title slide-features__title_line">Fault tolerance and scalability</h1>
+                          </div>
+                          <div class="slide-features__text-container">
+                            <p class="slide-features__description">VMware vCenter SRM support<img class="slide-features__check" src="/images/templates/sc2020//925099d226eec35f3d518f84d876b827.svg"></p>
+                          </div>
+                          <div class="slide-features__text-container">
+                            <p class="slide-features__description">VCenter Server Appliance High Availabiliy (vCSA HA) support<img class="slide-features__check" src="/images/templates/sc2020//925099d226eec35f3d518f84d876b827.svg"></p>
+                          </div>
+                          <div class="slide-features__text-container">
+                            <p class="slide-features__description">VCenter Linked Mode support<img class="slide-features__check" src="/images/templates/sc2020//925099d226eec35f3d518f84d876b827.svg"></p>
+                          </div>
+                          <div class="slide-features__text-container">
+                            <p class="slide-features__description">VMware Auto Deploy Support<img class="slide-features__check" src="/images/templates/sc2020//925099d226eec35f3d518f84d876b827.svg"></p>
+                          </div>
+                        </div>
+                        <div class="slide-features__image-container"><img class="slide-features__image" src="/images/templates/sc2020//8dae91d3a568d525828549ed85428db9.svg" alt=""></div>
+                      </div>
+                    </div>
+                    <!-- end: features slide-->
+                    <!-- begin: features slide-->
+                    <div class="slide-features">
+                      <div class="slide-features__slide-content">
+                        <div class="slide-features__content">
+                          <div class="slide-features__text-container">
+                            <h1 class="slide-features__title slide-features__title_line">Customization templates</h1>
+                          </div>
+                          <div class="slide-features__text-container">
+                            <p class="slide-features__description">Template for FSTEC order’s requirements<img class="slide-features__check" src="/images/templates/sc2020//925099d226eec35f3d518f84d876b827.svg"></p>
+                          </div>
+                          <div class="slide-features__text-container">
+                            <p class="slide-features__description">Template for GOST 57580.1-2017 and PCI DSS requirements for financial organizations<img class="slide-features__check" src="/images/templates/sc2020//925099d226eec35f3d518f84d876b827.svg"></p>
+                          </div>
+                          <div class="slide-features__text-container">
+                            <p class="slide-features__description">In compliance with VMware Hardening guide and CIS Benchmarks safety guidelines<img class="slide-features__check" src="/images/templates/sc2020//925099d226eec35f3d518f84d876b827.svg"></p>
+                          </div>
+                        </div>
+                        <div class="slide-features__image-container"><img class="slide-features__image" src="/images/templates/sc2020//c1daba9065369260e9d23be966b3164e.svg" alt=""></div>
+                      </div>
+                    </div>
+                    <!-- end: features slide-->
+              </div>
+              <!-- end: features slides-->
+              <!-- begin: features navs-->
+              <ul class="navs-features" data-element="js-navs-features">
+                    <!-- begin: features nav-->
+                    <li class="nav-features nav-features_undefined">
+                      <p class="nav-features__text">Virtual network micro-segmentation</p>
+                      <div class="nav-features__progress">
+                        <div class="nav-features__bar"></div>
+                      </div>
+                    </li>
+                    <!-- end: features nav-->
+                    <!-- begin: features nav-->
+                    <li class="nav-features nav-features_undefined">
+                      <p class="nav-features__text">Virtual machine life-cycle control</p>
+                      <div class="nav-features__progress">
+                        <div class="nav-features__bar"></div>
+                      </div>
+                    </li>
+                    <!-- end: features nav-->
+                    <!-- begin: features nav-->
+                    <li class="nav-features nav-features_undefined">
+                      <p class="nav-features__text">Fault tolerance and scalability</p>
+                      <div class="nav-features__progress">
+                        <div class="nav-features__bar"></div>
+                      </div>
+                    </li>
+                    <!-- end: features nav-->
+                    <!-- begin: features nav-->
+                    <li class="nav-features nav-features_undefined">
+                      <p class="nav-features__text">Customization templates</p>
+                      <div class="nav-features__progress">
+                        <div class="nav-features__bar"></div>
+                      </div>
+                    </li>
+                    <!-- end: features nav-->
+              </ul>
+              <!-- end: features navs-->
+        </div>
+        <!-- end: features slider--><style>
+.slide-section-link-bus { text-decoration: none; }
+</style>
+<div class="container">
+	<div class="slider-section" data-element="js-slider-section">
+		<div class="slider-section__slider" data-element="js-slider-section-container">
+						<div class="slide-section">
+				<a class="slide-section-link-bus" href="/solutions/zashchita-gosudarstvennykh-informatsionnykh-sistem-gis-v-sootvetstvii-s-prikazom-fstek-rossii-17/" target="_blank">
+				<div class="slide-section__content slide-section__content_eden">
+					<h3 class="slide-section__title">Protection of state information systems</h3><img class="slide-section__image" src="/upload/iblock/cc3/sword.svg" alt="">
+				</div>
+				</a>
+			</div>
+						<div class="slide-section">
+				<a class="slide-section-link-bus" href="/solutions/zashchita-kii/" target="_blank">
+				<div class="slide-section__content slide-section__content_fun-green">
+					<h3 class="slide-section__title">Protection of critical information infrastructure facilities</h3><img class="slide-section__image" src="/upload/iblock/563/object.svg" alt="">
+				</div>
+				</a>
+			</div>
+						<div class="slide-section">
+				<a class="slide-section-link-bus" href="/download_center/##" target="_blank">
+				<div class="slide-section__content slide-section__content_undefined">
+					<h3 class="slide-section__title">Protection of personal data</h3><img class="slide-section__image" src="/upload/iblock/926/card.svg" alt="">
+				</div>
+				</a>
+			</div>
+						<div class="slide-section">
+				<a class="slide-section-link-bus" href="/solutions/zashchita-informatsii-v-finansovykh-organizatsiyakh/" target="_blank">
+				<div class="slide-section__content slide-section__content_deep-cerulean">
+					<h3 class="slide-section__title">Protection of information systems in credit and non-credit financial organizations</h3><img class="slide-section__image" src="/upload/iblock/eb9/cloud.svg" alt="">
+				</div>
+				</a>
+			</div>
+					</div>
+		<!-- begin: section slider controls-->
+		<div class="slider-section__controls">
+			<button class="slider-section__button" data-element="js-slider-section-prev"><img class="slider-section__button-image" src="/images/templates/sc2020/9aed820ec9d52a4f5ed58f4d311ca264.svg" alt="arrow-left"></button>
+			<button class="slider-section__button" data-element="js-slider-section-next"><img class="slider-section__button-image" src="/images/templates/sc2020/ea2d4a44a0a7928b685f5579fb12e6b4.svg" alt="arrow-right"></button>
+		</div>
+		<!-- end: section slider controls-->
+	</div>
+</div><div class="container">
+	<div class="product-news">
+		<h2 class="product-news__heading">News</h2>
+		<div class="product-news__list">
+					</div>
+		<div class="product-news__links">
+			<!--<a class="product-news__subscribe js-open-modal product-page-news-subsribe" href="/api/subscribe/news.php">Subscribe to news
+				<img class="product-news__subscribe-image" src="/images/templates/sc2020/5c84db0cbf6d179ff9e2ab1776311e7e.svg">
+			</a>-->
+			<a class="product-news__subscribe" href="/company/news/?product=255">All news on vGate				<img class="product-news__subscribe-image" src="/images/templates/sc2020/5c84db0cbf6d179ff9e2ab1776311e7e.svg">
+			</a>
+		</div>
+	</div>
+</div><div class="container">
+	<div class="inside-container">
+		<div class="icon-list">
+			<h1 class="icon-list__title">Additional materials</h1>
+				<div class="icon-list__columns">
+					<div class="icon-list__column">
+						<img class="icon-list__icon" src="/images/templates/sc2020/e1d6c6d4ec214d7e7e36414d58b3d60a.svg">
+						<div class="icon-list__line"></div>
+						<ul class="icon-list__list">
+														<li class="icon-list__list-item"><a class="icon-list__link" href="/upload/iblock/b77/wvhpqbup5vwqo00q4pii8y9px10vgyk4/vGate_ENG_2024_web.pdf" target="_blank" >vGate R2 Product Sheet<img class="icon-list__image" src="/images/templates/sc2020/54121c56397282fa134ca101c4c31bba.svg"></a></li>
+														<li class="icon-list__list-item"><a class="icon-list__link" href="/upload/iblock/c02/et9ztoge52ttc1v97urzidf1zg8bpayf/vGate_ENG_Presentation.pdf" target="_blank" >vGate R2 Presentation<img class="icon-list__image" src="/images/templates/sc2020/54121c56397282fa134ca101c4c31bba.svg"></a></li>
+														<li class="icon-list__list-item"><a class="icon-list__link" href="/upload/iblock/ba5/mvz273umaet51579gcm7bkvsa07rur32/vGate 4.7 System requirements.pdf" target="_blank" >vGate R2 system requirements<img class="icon-list__image" src="/images/templates/sc2020/54121c56397282fa134ca101c4c31bba.svg"></a></li>
+													</ul>
+					</div>
+					<div class="icon-list__column">
+												<img class="icon-list__icon" src="/images/templates/sc2020/4bb501bac278ca39abad5788b153ba8b.svg">
+						<div class="icon-list__line"></div>
+						<ul class="icon-list__list">
+														<li class="icon-list__list-item"><a class="icon-list__link" href="https://www.youtube.com/watch?v=y0elnv3hs7U" target="_blank">Microsegmentation in vGate<img class="icon-list__image" src="/images/templates/sc2020/54121c56397282fa134ca101c4c31bba.svg"></a></li>
+														<li class="icon-list__list-item"><a class="icon-list__link" href="https://www.youtube.com/watch?v=y-Or4zvOrh8" target="_blank">VDI infrastructure protection using vGate and Secret Net Studio<img class="icon-list__image" src="/images/templates/sc2020/54121c56397282fa134ca101c4c31bba.svg"></a></li>
+														<li class="icon-list__list-item"><a class="icon-list__link" href="https://www.youtube.com/watch?v=qbqPoQGvmrs" target="_blank">vGate API security automation<img class="icon-list__image" src="/images/templates/sc2020/54121c56397282fa134ca101c4c31bba.svg"></a></li>
+													</ul>
+											</div>
+	
+					<div class="icon-list__column">
+												<img class="icon-list__icon" src="/images/templates/sc2020/link_icon.svg">
+						<div class="icon-list__line"></div>
+						<ul class="icon-list__list">
+														<li class="icon-list__list-item"><a class="icon-list__link" href="https://www.anti-malware.ru/reviews/vGate-4-1" target="_blank">An independent review of vGte 4<img class="icon-list__image" src="/images/templates/sc2020/54121c56397282fa134ca101c4c31bba.svg"></a></li>
+														<li class="icon-list__list-item"><a class="icon-list__link" href="https://reestr.digital.gov.ru/reestr/301437/?sphrase_id=293991" target="_blank">vGate in the Russian software register<img class="icon-list__image" src="/images/templates/sc2020/54121c56397282fa134ca101c4c31bba.svg"></a></li>
+														<li class="icon-list__list-item"><a class="icon-list__link" href="https://reestr.digital.gov.ru/reestr/301438/?sphrase_id=293994" target="_blank">vGate S in the Russian software register<img class="icon-list__image" src="/images/templates/sc2020/54121c56397282fa134ca101c4c31bba.svg"></a></li>
+													</ul>
+											</div>
+				</div>
+		</div>
+	</div>
+</div><div class="container">
+	<div class="inside-container">
+		<h2 class="common-heading">vGate is used in</h2>
+	</div>
+</div>
+<div class="product-banner product-banner_vgate">
+	<div class="product-banner__background"></div>
+	<div class="product-banner__container">
+		<div class="container">
+			  <div class="inside-container">
+				<p class="product-banner__text">Structural part of the protected cloud 152-FZ</p>
+				<h3 class="product-banner__title">Softine cloud</h3>
+			  </div>
+		</div>
+	</div>
+</div>	</div>
+	<!-- end: Обзор -->
+	<!-- start: Модельный ряд -->
+			<!-- end: Модельный ряд -->
+	<!-- start: Сертификаты -->
+		<!--
+	<div class="tabs-center-content" data-element="js-tab-content" data-box-id="3">
+		<div class="container">
+			<div class="inside-container">
+								<div class="product-certificate">
+					<div class="product-certificate__line"></div>
+						<table class="common-table" >
+							  <thead class="common-table__head">
+									<tr class="common-table__row">
+										<th class="common-table__heading">Authority and number</th>
+										<th class="common-table__heading">Products and description</th>
+										<th class="common-table__heading">Dates</th>
+									</tr>
+							  </thead>
+														</table>
+				</div>
+			</div>
+		</div>
+	</div>
+	-->
+		<!-- end: Сертификаты -->
+	<!-- start: Системные требования  -->
+		<div class="tabs-center-content" data-element="js-tab-content" data-box-id="4">
+		<div class="container">
+			<div class="inside-container">
+				<style>
+h1 { color: #000; font-family: "Golos Text",Helvetica,Arial,sans-serif; font-weight: 500; font-size: 2.5rem; line-height: 1.2; letter-spacing: -0.044642875rem; margin: 0; padding: 1rem 0 1rem; }
+h3 { color: #000; font-family: "Golos Text",Helvetica,Arial,sans-serif; font-weight: 500; font-size: 1.8rem; line-height: 1.2; letter-spacing: -0.044642875rem; margin: 0; padding: 0; }
+.requ { border-spacing: 0; border-top: 2px solid #eee; }
+.requ td { font-family: "Golos Text",Helvetica,Arial,sans-serif; font-size: 1rem; font-weight: normal; line-height: 1.375; border-bottom: 2px solid #eee; color: #000; margin: 0; padding: .5rem 1.5rem; vertical-align: top; }
+.requ td i { font-size: 0.82rem; }
+.ul_list { list-style: none; margin: 0; padding: 1rem 0 0; }
+.ul_list li { padding-left: 1rem; position: relative; font-family: "Golos Text",Helvetica,Arial,sans-serif; font-size: 1rem; font-weight: normal; line-height: 1.375; }
+.ul_list li:before { content: "- "; position: absolute; left: 0; }
+</style>
+<h1>vGate 4.7</h1>
+<h3>Hardware</h3>
+<ul class="ul_list">
+	<li>Requirements for a configuration of computer on which vGate components are installed are the same as requirements for the operating system installed on it.</li>
+	<li>The computer designated for the authorization server must have at least one Ethernet interface when using a network configuration with a separate router and at least two Ethernet interfaces if the traffic is routed by the authorization server.</li>
+	<li>It is not recommended to use the DHCP protocol for Ethernet interfaces connected to protected perimeter and perimeter of the administration network.</li>
+</ul>
+<br/>
+<h3>Software</h3>
+<br/>
+<table class="requ">
+<tbody>
+<tr>
+	<td>Authentication server</td>
+	<td>Windows Server 2012 R2, version 6.3.9600 x64<br/>Windows Server 2016, version 1607 x64 + Update KB4103720<br/>Windows Server 2019, version 1809, 2109 x64<br/>Windows Server 2022<br/>Hard drive — 10 ГБ<br/>Ethernet network adapter<br/>The minimum required channel bandwidth for the redundancy network is 10 Mbps<br/>JaCarta drivers<br/>Rutoken drivers</td>
+</tr>
+<tr>
+	<td>Backup authorization server<br/><br/>Ethernet network adapter</td>
+	<td>Windows Server 2012 R2, version 6.3.9600 x64<br/>Windows Server 2016, version 1607 x64 + Update KB4103720<br/>Windows Server 2019, version 1809, 2109 x64<br/>Windows Server 2022 (21H2)<br/>Hard drive — 10 ГБ<br/>Ethernet network adapter<br/>The minimum required channel bandwidth for the redundancy network is 10 Mbps</td>
+</tr>
+<tr>
+	<td>vGate client</td>
+	<td>Microsoft Windows 10, version 1809, 2109 x64<br/>Microsoft Windows 11 (21H2)<br/>Windows Server 2012 R2, version 6.3.9600 x64<br/>Windows Server 2016, version 1607 x64 + Update KB4103720<br/>Windows Server 2019, version 1809, 2109 x64<br/>Windows Server 2022 (21H2)<br/>Hard drive — 200 МБ<br/>Optional (when using a personal ID):<br/>JaCarta drivers<br/>Rutoken drivers</td>
+</tr>
+<tr>
+	<td>Web console </td>
+	<td>Microsoft Edge version 91.0.864.48 (64-bit)<br/>Google Chrome version 91.0.4472.101 (64-bit) and 91.0.4472.106 (32-bit)<br/>Firefox version 89.0 (64-bit)<br/>Safari version 12.1.2</td>
+</tr>
+<tr>
+	<td>Management Console and Report Viewer</td>
+	<td>Microsoft Windows 10 version 1809, 2109 x64<br/>Microsoft Windows 11 (21H2)<br/>Windows Server 2012 R2, version 6.3.9600 x64<br/>Windows Server 2016, version 1607 x64 + Update KB4103720<br/>Windows Server 2019, version 1809, 2109 x64<br/>Windows Server 2022 (21H2)<br/>Hard drive — 200 МБ<br/>Ethernet network adapter</td>
+</tr>
+<tr>
+	<td>vGate agent for ESXi</td>
+	<td>VMware vSphere 6.5 (VMware ESXi Server 6.5)<br/>VMware vSphere 6.7 (VMware ESXi Server 6.7)<br/>VMware vSphere 7.0 (VMware ESXi Server 7.0)<br/><i>The traffic filtering component for VMware ESXi 7.0 Update 3i is not supported</i><br/><br/><i>vGate software is not guaranteed to work with free editions of ESXi, as well as on custom vSphere images (from server manufacturers HP, IBM, etc.)</i></td>
+</tr>
+<tr>
+	<td>vGate Agent for vCenter (vCSA)</td>
+	<td>Windows Server 2012 R2 + Update KB2999226<br/>Windows Server 2016 version 1607 x64 + Update KB4103720<br/>Windows Server 2019, version 1809 x64<br/>Photon OS<br/>VMware vSphere 6.5 (VMware vCenter Server 6.5)<br/>VMware vSphere 6.7 (VMware vCenter Server 6.7)<br/>VMware vCenter Server Appliance 6.5<br/>VMware vCenter Server Appliance 6.7 VMware<br/>vCenter Server Appliance 7.0<br/>Hard drive – 200 МБ<br/><i>Operation of vGate software on custom vSphere images (from server manufacturers HP, IBM, etc.) is not guaranteed</i></td>
+</tr>
+<tr>
+	<td>Agent for PSC</td>
+	<td>Platform Services Controller 6.7<br/>Platform Services Controller Appliance 6.7</td>
+</tr>
+<tr>
+	<td>vGate agent for KVM</td>
+	<td>Ubuntu 18.04.6 LTS<br/>Ubuntu 20.04.3 LTS<br/><i>Additionally, the Glibc package must be installed on the KVM server</i><br/>vGate software is supported to work with the following<br/>KVM virtualization management tools:<br/>Proxmox 7.2<br/>OpenNebula 5.10.5, Proxmox 7.0</td>
+</tr>
+<tr>
+	<td>Monitoring server</td>
+	<td>VVMware vSphere 6.5<br/>VMware vSphere 6.7<br/>VMware vSphere 7.0<br/><br/>A virtual machine that meets the minimum requirements:<br/>CPU — 2 core<br/>RAM — 4 ГБ<br/>storage — 20 ГБ</td>
+</tr>
+<tr>
+	<td>Analysis server</td>
+	<td>A virtual machine that meets the minimum requirements:<br/>CPU — 2 cores per network interface for traffic analysis<br/>RAM — 4 ГБ<br/>storage — 20 ГБ</td>
+</tr>
+</tbody>
+</table>
+<br/>			</div>
+		</div>
+	</div>
+		<!-- end: Системные требования  -->
+	<!-- start: Поддержка -->
+	<div class="tabs-center-content" data-element="js-tab-content" data-box-id="5">
+		<div class="container">
+			<div class="support-links">
+				<a class="support-link" href="https://support.securitycode.ru" target="_blank">
+					<img class="support-link__image" src="/images/templates/sc2020/7df5377313dd1f3ca2f3d494b60e3f12.svg" alt="">
+					<span class="support-link__title">Technical Support Portal</span>
+				</a>
+								<a class="support-link"  href="/wiki/vgate/" target="_blank">
+					<img class="support-link__image" src="/images/templates/sc2020/edf9f3d0fefbc486bae7e7789dbfecd7.svg" alt="">
+					<span class="support-link__title">Product Knowledge Base</span>
+				</a>
+												<a class="support-link" href="/download_center/?section=downloads&product=vGate" target="_blank">
+					<img class="support-link__image" src="/images/templates/sc2020/3478eed53cc7e77c68c357a802059eb5.svg" alt="">
+					<span class="support-link__title">Download a trial version</span>
+				</a>
+												<a class="support-link" href="/download_center/?section=stands&product=vGate" target="_blank">
+					<img class="support-link__image" src="/upload/iblock/291/169a4d7579f734a23bd557cdacd8b963.svg" alt="">
+					<!--<span class="support-link__title"></span>-->
+					<span class="support-link__title">Download a test stand</span>
+				</a>
+							</div>
+			<div class="inside-container">
+				<div class="support-list">
+					<h1 class="support-list__title">vGate Documentation</h1>
+					<p class="common-text"><style>
+#li_22774:before { content: "vGate R2 (версия 4.3)"; display: block; color: #000; font-family: "Golos Text",Helvetica,Arial,sans-serif; font-weight: 500; font-size: 1.8rem; line-height: 1.2; letter-spacing: -0.044642875rem; margin: 0; padding: 0 0 1.5rem; }
+#li_12931:before { content: "vGate-S R2"; display: block; color: #000; font-family: "Golos Text",Helvetica,Arial,sans-serif; font-weight: 500; font-size: 1.8rem; line-height: 1.2; letter-spacing: -0.044642875rem; margin: 0; padding: 1rem 0 1.5rem; }
+#li_22781:before { content: "vGate R2 (версия 4.3)"; display: block; color: #000; font-family: "Golos Text",Helvetica,Arial,sans-serif; font-weight: 500; font-size: 1.8rem; line-height: 1.2; letter-spacing: -0.044642875rem; margin: 0; padding: 0 0 1.5rem; }
+#li_22783:before { content: "vGate R2 (версия 4.3)"; display: block; color: #000; font-family: "Golos Text",Helvetica,Arial,sans-serif; font-weight: 500; font-size: 1.8rem; line-height: 1.2; letter-spacing: -0.044642875rem; margin: 0; padding: 0 0 1.5rem; }
+ul.support-list__list:before { content: "vGate for vSphere"; display: block; color: #000; font-family: "Golos Text",Helvetica,Arial,sans-serif; font-weight: 500; font-size: 2.5rem; line-height: 1.2; letter-spacing: -0.044642875rem; margin: 0; padding: 1.5rem 0 0; }
+#li_60026 { border: none; padding-bottom: 0; }
+#li_60026 p.support-list__text:nth-child(2) { padding-bottom: 1.5rem; }
+#li_60026:after { content: "vGate for Hyper-V"; display: block; color: #000; font-family: "Golos Text",Helvetica,Arial,sans-serif; font-weight: 500; font-size: 2.5rem; line-height: 1.2; letter-spacing: -0.044642875rem; margin: 0; padding: 1.5rem 0 0; border-top: 2px solid #eee; }
+/*#li_22796 { border: none; padding-bottom: 0; }*/
+/*#li_22796 p.support-list__text:nth-child(2) { padding-bottom: 1.5rem; }*/
+/*#li_22796:after { content: "vGate для Скала-Р"; display: block; color: #000; font-family: "Golos Text",Helvetica,Arial,sans-serif; font-weight: 500; font-size: 2.5rem; line-height: 1.2; letter-spacing: -0.044642875rem; margin: 0; padding: 1.5rem 0 0; border-top: 2px solid #eee; }*/
+#li_15160:before { content: "Технические задания vGate"; display: block; color: #000; font-family: "Golos Text",Helvetica,Arial,sans-serif; font-weight: 500; font-size: 2.5rem; line-height: 1.2; letter-spacing: -0.044642875rem; margin: 0; padding: 1rem 0 1.5rem; }
+#li_60022:before { content: "vGate R2 (version 4.7)"; display: block; color: #000; font-family: "Golos Text",Helvetica,Arial,sans-serif; font-weight: 500; font-size: 1.8rem; line-height: 1.2; letter-spacing: -0.044642875rem; margin: 0; padding: 0 0 1.5rem; }
+#li_22786:before { content: "vGate R2 (version 4.4)"; display: block; color: #000; font-family: "Golos Text",Helvetica,Arial,sans-serif; font-weight: 500; font-size: 1.8rem; line-height: 1.2; letter-spacing: -0.044642875rem; margin: 0; padding: 0 0 1.5rem; }
+#li_22791:before { content: "vGate R2 (version 4.4)"; display: block; color: #000; font-family: "Golos Text",Helvetica,Arial,sans-serif; font-weight: 500; font-size: 1.8rem; line-height: 1.2; letter-spacing: -0.044642875rem; margin: 0; padding: 0 0 1.5rem; }
+#li_22786, #li_22798, #li_22787, #li_22788, #li_22789, #li_22790 { display: none; }
+</style>
+
+Information contained in these documents may be changed by the developer without special notice; such changes do not violate the developer’s obligations to the user.</p>
+					<ul class="support-list__list">
+												<li class="support-list__list-item" id="li_60022">
+														<p class="support-list__text"><a class="support-list__link" href="/upload/iblock/9b6/its6nxfrydbabdwc0m06xrg9dqfbutne/Release Notes.pdf" target="_blank">Release Notes.</a></p>
+														<p class="support-list__text">Description of key features and restrictions on the use of VMware vSpherev vGate 4.7.</p>
+						</li>
+												<li class="support-list__list-item" id="li_60023">
+														<p class="support-list__text"><a class="support-list__link" href="/upload/iblock/ca7/cl77jhzqtue12lzw1mzsmt9pv9r4fvvn/vGate R2 vSphere - Admin Guide - Principles of operation.pdf" target="_blank">Administrator’s Manual. Principles of Operation.</a></p>
+														<p class="support-list__text">General information. Purpose and functional capabilities of vGate R2.</p>
+						</li>
+												<li class="support-list__list-item" id="li_60024">
+														<p class="support-list__text"><a class="support-list__link" href="/upload/iblock/bfb/nknu3pg53ojxzqh2p63v2a3enzxbnsti/vGate R2 vSphere - Admin Guide - Installation, configuration and operation.pdf" target="_blank">Administrator’s Manual. Installation, configuration and operation.</a></p>
+														<p class="support-list__text">Information on configuration, updates and removal of vGate R2.</p>
+						</li>
+												<li class="support-list__list-item" id="li_60025">
+														<p class="support-list__text"><a class="support-list__link" href="/upload/iblock/d1b/n2w7fmne7dep45hfk2ami8z9ucfj34g8/vGate R2 vSphere - User Guide.pdf" target="_blank">User Guide. Working in a safe environment.</a></p>
+														<p class="support-list__text">Information on working in a safe environment.</p>
+						</li>
+												<li class="support-list__list-item" id="li_60026">
+														<p class="support-list__text"><a class="support-list__link" href="/upload/iblock/fb9/eqoisbrifsxgux7p57ttbgob45plpy52/vGate R2 vSphere - Admin Guide - Quick Start.pdf" target="_blank">Administrator’s Manual. Quick start.</a></p>
+														<p class="support-list__text">Information on initial configuration and operation of vGate R2.</p>
+						</li>
+												<li class="support-list__list-item" id="li_22786">
+														<p class="support-list__text"><a class="support-list__link" href="/upload/iblock/273/ReleaseNotes.html" target="_blank">Release Notes.</a></p>
+														<p class="support-list__text">Description of key features and restrictions on the use of VMware vSpherev vGate 4.4.</p>
+						</li>
+												<li class="support-list__list-item" id="li_22798">
+														<p class="support-list__text"><a class="support-list__link" href="/upload/iblock/b3b/Troubleshooting.html" target="_blank">Troubleshooting.</a></p>
+														<p class="support-list__text">How to resolve typical issues.</p>
+						</li>
+												<li class="support-list__list-item" id="li_22787">
+														<p class="support-list__text"><a class="support-list__link" href="/upload/iblock/95c/vGate R2 vSphere - Руководство администратора - Принципы функционирования.pdf" target="_blank">Administrator’s Manual. Principles of Operation.</a></p>
+														<p class="support-list__text">General information. Purpose and functional capabilities of vGate R2.</p>
+						</li>
+												<li class="support-list__list-item" id="li_22788">
+														<p class="support-list__text"><a class="support-list__link" href="/upload/iblock/522/vGate R2 vSphere - Руководство администратора - Установка, настройка и эксплуатация.pdf" target="_blank">Administrator’s Manual. Installation, configuration and operation.</a></p>
+														<p class="support-list__text">Information on configuration, updates and removal of vGate R2.</p>
+						</li>
+												<li class="support-list__list-item" id="li_22789">
+														<p class="support-list__text"><a class="support-list__link" href="/upload/iblock/8b5/vGate R2 vSphere - Руководство пользователя.pdf" target="_blank">User Guide. Working in a safe environment.</a></p>
+														<p class="support-list__text">Information on working in a safe environment.</p>
+						</li>
+												<li class="support-list__list-item" id="li_22790">
+														<p class="support-list__text"><a class="support-list__link" href="/upload/iblock/466/vGate R2 vSphere - Руководство администратора - Быстрый старт.pdf" target="_blank">Administrator’s Manual. Quick start.</a></p>
+														<p class="support-list__text">Information on initial configuration and operation of vGate R2.</p>
+						</li>
+												<li class="support-list__list-item" id="li_22791">
+														<p class="support-list__text"><a class="support-list__link" href="/upload/iblock/b7b/ReleaseNotes - Hyper-V.html" target="_blank">Release Notes.</a></p>
+														<p class="support-list__text">Description of key features and restrictions on the use of Microsoft Hyper-V vGate 4.4.</p>
+						</li>
+												<li class="support-list__list-item" id="li_22792">
+														<p class="support-list__text"><a class="support-list__link" href="/upload/iblock/f4f/vGate R2 Hyper-V - Руководство администратора - Принципы функционирования.pdf" target="_blank">Administrator’s Manual. Principles of Operation (Hyper-V).</a></p>
+														<p class="support-list__text">Information on the purpose and functional capabilities of vGate R2 for Hyper-V.</p>
+						</li>
+												<li class="support-list__list-item" id="li_22793">
+														<p class="support-list__text"><a class="support-list__link" href="/upload/iblock/064/vGate R2 Hyper-V - Руководство администратора - Установка, настройка и эксплуатация.pdf" target="_blank">Administrator’s Manual. Installation, configuration and operation (Hyper-V).</a></p>
+														<p class="support-list__text">Information on configuration, updates and removal of vGate R2 for Hyper-V.</p>
+						</li>
+												<li class="support-list__list-item" id="li_22795">
+														<p class="support-list__text"><a class="support-list__link" href="/upload/iblock/577/vGate R2 Hyper-V - Руководство пользователя.pdf" target="_blank">User Guide. Working in a safe environment (Hyper-V).</a></p>
+														<p class="support-list__text">Information on working in a safe environment.</p>
+						</li>
+												<li class="support-list__list-item" id="li_22796">
+														<p class="support-list__text"><a class="support-list__link" href="/upload/iblock/3cc/vGate R2 Hyper-V - Руководство администратора - Быстрый старт.pdf" target="_blank">Administrator’s Manual. Quick start (Hyper-V).</a></p>
+														<p class="support-list__text">Information on initial configuration and operation of vGate.</p>
+						</li>
+											</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- end: Поддержка -->
+	<!-- start: Лицензирование  -->
+		<div class="tabs-center-content" data-element="js-tab-content" data-box-id="6">
+		<div class="container">
+			<div class="inside-container">
+				<br/><br/>
+<table class="accent-table">
+    <thead class="accent-table__head">
+        <tr class="accent-table__row">
+                <th class="accent-table__heading">Function</th>
+                <th class="accent-table__heading accent-table__heading_center">vGate Enterprise</th>
+                <th class="accent-table__heading accent-table__heading_center">vGate Enterprise+</th>
+        </tr>
+    </thead>
+    <thead class="accent-table__body">
+        <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">Separation of rights for virtual infrastructure management and security management</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+        <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">Authentication of virtual infrastructure, information security and computer administrators</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+        <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">Authorized control over access to confidential resources</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+        <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">Security policies for virtual infrastructure management tools and protected perimeter facilities</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+        <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">VM configuration integrity control, trusted boot</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+        <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">Recording of information security events</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+        <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">Centralized management and security events audit</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+        <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">Notifications on audit events via SMTP and Syslog protocols</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+        
+    <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">Automated deployment of vGate agents</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+            <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">Back up of configuration and Vgate event log</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+            <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">Simultaneous management of multiple vGate authorization servers</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+            <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">Synchronization of authorization server settings</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+            <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">VGate authorization server hot standby for increased fault-tolerance</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+            <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">VCenter Linked Mode support</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+            <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">VMware Auto Deploy support</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+            <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">VCenter High Availability support</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+			<tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">Vmware vSAN Operations Control</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+            <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">Information security status and events reporting</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/9980f1f3edcf3d5ddf347ae5e82945d2.svg" alt="No">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+            <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">Virtual infrastructure monitoring</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/9980f1f3edcf3d5ddf347ae5e82945d2.svg" alt="No">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+            <tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">Network segmentation</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/9980f1f3edcf3d5ddf347ae5e82945d2.svg" alt="No">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+			<tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">Integrity control of Hypervisor Configuration Files</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/9980f1f3edcf3d5ddf347ae5e82945d2.svg" alt="No">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+			<tr class="accent-table__row">
+                <td class="accent-table__cell" data-label="Function:">
+                    <p class="common-text">IS compliance scanner</p>
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise:"><img class="accent-table__img-single" src="/images/templates/sc2020/9980f1f3edcf3d5ddf347ae5e82945d2.svg" alt="No">
+                </td>
+                <td class="accent-table__cell accent-table__cell_center" data-label="vGate Enterprise+:"><img class="accent-table__img-single" src="/images/templates/sc2020/63bd282006925faf9e118a06788cdeb7.svg" alt="Yes">
+                </td>
+        </tr>
+    </thead>
+</table>			</div>
+		</div>
+	</div>
+		<!-- end: Лицензирование  -->
+</div>
+
+
+<script>
+$('.tabs-center-item[data-but-id="1"]').click(function() {
+	//location.href = location.origin + location.pathname;  //удаляем get-параметры, стр. перезагружается
+	history.pushState({}, document.title, window.location.href.split('?')[0]);  //удаляем get-параметры, стр. не перезагружается
+})
+$('.tabs-center-item[data-but-id="2"]').click(function() {
+	history.pushState({}, document.title, window.location.href.split('?')[0] + '?tab=models');
+})
+$('.tabs-center-item[data-but-id="3"]').click(function() {
+	//location.href = location.origin + location.pathname + '?tab=certificates';  //удаляем get-параметры, добавляем get, стр. перезагружается
+	//window.location.href=window.location.href.split('?')[0] + '?tab=certificates';  //удаляем get-параметры, добавляем get, стр. перезагружается
+	//history.pushState({}, document.title, window.location.href + '?tab=certificates');  //добавляем get-параметр в url, стр. не перезагружается
+	history.pushState({}, document.title, window.location.href.split('?')[0] + '?tab=certificates');  //удаляем get-параметры, добавляем get-параметр в url, стр. не перезагружается
+})
+$('.tabs-center-item[data-but-id="4"]').click(function() {
+	history.pushState({}, document.title, window.location.href.split('?')[0] + '?tab=system');
+})
+$('.tabs-center-item[data-but-id="5"]').click(function() {
+	history.pushState({}, document.title, window.location.href.split('?')[0] + '?tab=support');
+})
+$('.tabs-center-item[data-but-id="6"]').click(function() {
+	history.pushState({}, document.title, window.location.href.split('?')[0] + '?tab=license');
+})
+</script>
+<script>
+var gets = (function() {
+	var a = decodeURI(window.location.search);
+	var b = new Object();
+	a = a.substring(1).split("&");
+	for (var i = 0; i < a.length; i++) {
+		c = a[i].split("=");
+		b[c[0]] = c[1];
+	}
+	return b;
+})();
+//alert(gets['tab']);
+if (gets['tab'] == 'models') {
+	setTimeout(function () {
+		$('.tabs-center-item[data-but-id="1"]').attr('aria-active', 'false');
+		$('.tabs-center-item[data-but-id="2"]').attr('aria-active', 'true');
+		$('.tabs-center-content[data-box-id="1"]').attr('aria-visible', 'false');
+		$('.tabs-center-content[data-box-id="1"]').attr('aria-animate', 'false');
+		$('.tabs-center-content[data-box-id="2"]').attr('aria-visible', 'true');
+		$('.tabs-center-content[data-box-id="2"]').attr('aria-animate', 'true');
+	},100);
+}
+if (gets['tab'] == 'certificates') {
+	setTimeout(function () {
+		$('.tabs-center-item[data-but-id="1"]').attr('aria-active', 'false');
+		$('.tabs-center-item[data-but-id="3"]').attr('aria-active', 'true');
+		$('.tabs-center-content[data-box-id="1"]').attr('aria-visible', 'false');
+		$('.tabs-center-content[data-box-id="1"]').attr('aria-animate', 'false');
+		$('.tabs-center-content[data-box-id="3"]').attr('aria-visible', 'true');
+		$('.tabs-center-content[data-box-id="3"]').attr('aria-animate', 'true');
+	},100);
+}
+if (gets['tab'] == 'system') {
+	setTimeout(function () {
+		$('.tabs-center-item[data-but-id="1"]').attr('aria-active', 'false');
+		$('.tabs-center-item[data-but-id="4"]').attr('aria-active', 'true');
+		$('.tabs-center-content[data-box-id="1"]').attr('aria-visible', 'false');
+		$('.tabs-center-content[data-box-id="1"]').attr('aria-animate', 'false');
+		$('.tabs-center-content[data-box-id="4"]').attr('aria-visible', 'true');
+		$('.tabs-center-content[data-box-id="4"]').attr('aria-animate', 'true');
+	},100);
+}
+if (gets['tab'] == 'support') {
+	setTimeout(function () {
+		$('.tabs-center-item[data-but-id="1"]').attr('aria-active', 'false');
+		$('.tabs-center-item[data-but-id="5"]').attr('aria-active', 'true');
+		$('.tabs-center-content[data-box-id="1"]').attr('aria-visible', 'false');
+		$('.tabs-center-content[data-box-id="1"]').attr('aria-animate', 'false');
+		$('.tabs-center-content[data-box-id="5"]').attr('aria-visible', 'true');
+		$('.tabs-center-content[data-box-id="5"]').attr('aria-animate', 'true');
+	},100);
+}
+if (gets['tab'] == 'license') {
+	setTimeout(function () {
+		$('.tabs-center-item[data-but-id="1"]').attr('aria-active', 'false');
+		$('.tabs-center-item[data-but-id="6"]').attr('aria-active', 'true');
+		$('.tabs-center-content[data-box-id="1"]').attr('aria-visible', 'false');
+		$('.tabs-center-content[data-box-id="1"]').attr('aria-animate', 'false');
+		$('.tabs-center-content[data-box-id="6"]').attr('aria-visible', 'true');
+		$('.tabs-center-content[data-box-id="6"]').attr('aria-animate', 'true');
+	},100);
+}
+</script>
+<script>
+	$('#but-2-2').click(function() {
+		$('#tls-2-2').show();
+		$('#tls-2-5').hide();
+		$('#but-2-2').css('background', '#00c340');
+		$('#but-2-5').css('background', '#00a938');
+	})
+	$('#but-2-5').click(function() {
+		$('#tls-2-2').hide();
+		$('#tls-2-5').show();
+		$('#but-2-2').css('background', '#00a938');
+		$('#but-2-5').css('background', '#00c340');
+	})
+</script><!-- Modal Window Block-->
+<div class="modal-block modal-with-patern" id="modal-big">
+	<div class="modal-fade">
+	</div>
+	<div class="modal-content">
+		<div class="modal-block-close">
+		</div>
+		<div class="modal-news__desc text-format">
+		</div>
+	</div>
+</div>
+<button class="back-to-top"><img class="back-to-top__img" src="/images/templates/sc2020/a103ae1f633a23376dcc684f1d0afd89.svg" alt=""></button>
+<footer class="footer">
+	<script src="/local/templates/SC2020_inner/index.js"></script>
+	<script src="/local/templates/SC2020_inner/base.js"></script>
+	<script src="/local/templates/SC2020_inner/notify.min.js"></script>
+	  <div class="container">
+		<div class="footer__container">
+		<div class="footer__column">
+			<p class="footer__address">115230, Russia, Moscow,<br/>1st travel Nagatinskiy, 10/1</p>
+			<p class="footer__copyright">2008-2026 © «Security Code». Russian developer of software and hardware information protection tools.</p>
+			<!--<a class="footer__policy" href="/personal-data/">Политика обработки персональных данных<br>ООО «Код Безопасности»</a>-->
+			<!--<a class="footer__rekvizity" href="/company/rekvizity/">Реквизиты ООО «Код Безопасности»</a>-->
+			<!--<div class="footer__form footer_search">
+				<form style="display:contents" action="/search/">
+				  <input name="q" class="footer__input" placeholder="Поиск по сайту">
+				  <button type="submit" name="s" class="footer__button"><img class="button__image" src="/local/templates/SC2020_main/assets/img/dc975d4cb2be86d07e186a742a5ca10b.svg"
+													  alt="Кнопка поиска по сайту"></button>
+				</form>
+			</div>-->
+			<!--<div class="footer__form  subscribe_form_footer">
+			  		<form action="" style="display:contents" method="post" onsubmit="getting_subscribe_footer($(this).serialize()); return false;">
+						  <input name="email" class="footer__input" placeholder="Подписаться на рассылку">
+						  <button type="submit" class="footer__button"><img class="button__image" src="/local/templates/SC2020_main/assets/img/4419cefcc7462276cf8993a62c01dc6b.svg"
+															  alt="Кнопка подписки на рассылку"></button>
+					</form>
+					<script>
+						function getting_subscribe_footer(data) {
+							$.post(
+								"/api/subscribe/subscribe_footer.php",
+								data
+							).done(function (res) {
+								if (res['result'] == 400) {
+									alert('Возникла ошибка, попробуйте позже');
+								} else if (res['result'] == 404) {
+									alert('Вы указали неправильный email. Пожалуйста, проверьте вводимые данные');
+								} else if (res['result'] == 401) {
+									alert('Вы уже зарегистрированы на рассылку!');
+								} else if (res['result'] == 200) {
+									$('.subscribe_form_footer').html('<p style="color: #46a748; font-weight: bold; font-size: 12px;">Вы успешно подписались на рассылку!</p>');
+								}
+								console.log(res);
+							}).fail(function (res) {
+								console.log(res);
+							});
+							return false;
+						}
+					</script>
+			</div>-->
+		</div>
+		  <div class="footer__column">
+			<nav class="footer__menu">
+			  <ul class="footer__list">
+				<li class="footer__list-item"><a class="footer__link" href="#">Продукты</a></li>
+				<li class="footer__list-item"><a class="footer__link" href="#">Решения</a></li>
+				<li class="footer__list-item"><a class="footer__link" href="#">Купить</a></li>
+			  </ul>
+			  <ul class="footer__list">
+				<li class="footer__list-item"><a class="footer__link" href="#">Сервис</a></li>
+				<li class="footer__list-item"><a class="footer__link" href="#">Аналитика</a></li>
+				<li class="footer__list-item"><a class="footer__link" href="#">Компания</a></li>
+			  </ul>
+			</nav>
+			<!--<div class="footer__social">
+				<a class="social__link" href="https://vk.com/securitycodevk"><img class="social__image" src="/local/templates/SC2020_main/assets/img/d10c9c21cabe8a217f020aa68b811ee1.svg" alt="vk"></a>
+				<a class="social__link" href="https://t.me/Kodnaprovode"><img class="social__image" src="/local/templates/SC2020_main/assets/img/541dea61e31464883f388b15e8b48d9c.svg" alt="telegram"></a>
+				<a class="social__link" href="https://rutube.ru/channel/31113896/"><img class="social__image" src="/local/templates/SC2020_main/assets/img/Rutube_logo.svg" alt="rutube"></a>
+			</div>-->
+		  </div>
+		  <div class="footer__column"><a class="footer__phone" href="tel:+74959823020">+7 (495) 982-30-20</a>
+			<p class="footer__subtitle">Any questions?</p><a class="footer__phone" href="tel:+78005053020">8 (800) 505-30-20</a>
+			<p class="footer__subtitle">Technical support 24/7</p>
+		  </div>
+		</div>
+	  </div>
+</footer>
+<script>
+	$(document).ready(function(){
+		$('form').submit(function(event){
+			$(this).find('input:not([type="hidden"]):not([type="password"]):not([type="submit"]), textarea').each(function(){
+				let input = $(this);
+
+				if(
+					(input.attr('name') !== undefined && input.attr('name').toLowerCase().indexOf("mail") >= 0) ||
+					(input.attr('placeholder') !== undefined && input.attr('placeholder').toLowerCase().indexOf("mail") >= 0) ||
+					(input.attr('type') !== undefined && input.attr('type').toLowerCase().indexOf("mail") >= 0)
+				){
+					//Email
+					let regex = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+					if(!regex.test(input.val())){
+						event.preventDefault();
+						input.notify('Please enter the correct Email address', 'warn');
+						return false;
+					}
+				}else if(
+				(input.attr('name') !== undefined && input.attr('name').toLowerCase().indexOf("login") >= 0) ||
+				(input.attr('placeholder') !== undefined && input.attr('placeholder').toLowerCase().indexOf("login") >= 0) ||
+				(input.attr('placeholder') !== undefined && input.attr('placeholder').toLowerCase().indexOf("логин") >= 0)
+			){
+				//Логин
+				let regex = /^[a-zA-Z0-9._@-]+$/;
+				if(!regex.test(input.val())){
+					input.focus();
+					input.notify('Please enter the correct login', 'warn');
+					$('[id*="wait_comp_"]').remove();
+					return false;
+				}
+			}else if(
+					(input.attr('name') !== undefined && input.attr('name').toLowerCase().indexOf("phone") >= 0) ||
+					(input.attr('placeholder') !== undefined && input.attr('placeholder').toLowerCase().indexOf("phone") >= 0)
+				){
+					//Телефон
+					let regex = /^((8|\+7)[\- ]?)?(\(?\d{3}\)?[\- ]?)?[\d\- ]{7,10}$/;
+					if(!regex.test(input.val())){
+						event.preventDefault();
+						input.notify('Please enter the correct phone number, without an extension', 'warn');
+						return false;
+					}
+				}else if(
+					(input.attr('placeholder') !== undefined && input.attr('placeholder').toLowerCase().indexOf("organization") >= 0) ||
+					(input.attr('placeholder') !== undefined && input.attr('placeholder').toLowerCase().indexOf("company") >= 0)
+				){
+					//Организация
+					let regex = /^[a-zA-Zа-яА-Я0-9\s()"'.,:-]+$/;
+					if(!regex.test(input.val())){
+						event.preventDefault();
+						input.notify('The entered value must not contain special characters', 'warn');
+						return false;
+					}
+				}else if(
+					(input.prop("tagName") !== undefined && input.prop("tagName").toLowerCase() == 'textarea') &&
+					(input.attr('name') !== undefined && (!(input.attr('name').toLowerCase().indexOf("recaptcha") >= 0))) &&
+					(input.attr('id') !== undefined && (!(input.attr('id').toLowerCase().indexOf("recaptcha") >= 0)))
+				){
+					//Многострочные поля
+					let regex = /^[a-zA-Zа-яА-Я0-9\s()"'.,:\/\-!?=_&%]+$/;
+					if(!regex.test(input.val())){
+						event.preventDefault();
+						input.notify('The entered value must not contain special characters', 'warn');
+						return false;
+					}
+				}else if(
+					(input.attr('type') !== undefined && (!(input.attr('type').toLowerCase().indexOf("file") >= 0))) &&
+					(input.attr('name') !== undefined && (!(input.attr('name').toLowerCase().indexOf("captcha") >= 0)))
+				){
+					//Остальные поля
+					let regex = /^[a-zA-Zа-яА-Я0-9\s()"'.,:\/\-!?=_&%]+$/;
+					if(!regex.test(input.val())){
+						event.preventDefault();
+						input.notify('The entered value must not contain special characters', 'warn');
+						return false;
+					}
+				}
+			});
+		});
+	});
+</script>

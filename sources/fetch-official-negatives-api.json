@@ -1,0 +1,18 @@
+{
+  "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negatives",
+  "page": "https://bdu.fstec.ru/threat-section/negatives",
+  "method": "POST",
+  "requestBody": {
+    "page": {
+      "sort": 0,
+      "limit": 1000,
+      "offset": 0
+    }
+  },
+  "file": "official-bdu/negatives-api.json",
+  "downloadedAt": "2026-12-02T21:00:23.398261+00:00",
+  "status": 200,
+  "bytes": 9568,
+  "sha256": "a65f5953ad41ec12f3458dc9560acea485eceae19496578e5603dfe2c3282a62",
+  "contentType": "application/json; charset=UTF-8"
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "117",
+    "url": "https://base.garant.ru/483426443/",
+    "file": "compliance/117.html",
+    "finalUrl": "https://base.garant.ru/483426443/",
+    "downloadedAt": "2026-12-03T13:51:43.544299+00:00",
+    "sha256": "38133268c70328f6bf275cefc1ecc99d235964bf5e8968a4158485e638cdaf12",
+    "bytes": 157190,
+    "lastModified": "Thu, 03 Dec 2026 13:51:34 GMT",
+    "contentType": "text/html; charset=windows-1251",
+    "status": "downloaded"
+  },
+  {
+    "id": "21",
+    "url": "https://base.garant.ru/70380924/",
+    "file": "compliance/21.html",
+    "finalUrl": "https://base.garant.ru/70380924/",
+    "downloadedAt": "2026-12-03T13:51:43.832642+00:00",
+    "sha256": "fcbaeb5a18cac1ca20ddf0fbe91c4d18b72cc8d96206e23dac2d3f0a40cff9c6",
+    "bytes": 253040,
+    "lastModified": "Thu, 03 Dec 2026 13:51:34 GMT",
+    "contentType": "text/html; charset=windows-1251",
+    "status": "downloaded"
+  },
+  {
+    "id": "378",
+    "url": "https://base.garant.ru/70727118/",
+    "file": "compliance/378.html",
+    "finalUrl": "https://base.garant.ru/70727118/",
+    "downloadedAt": "2026-12-03T13:51:43.301863+00:00",
+    "sha256": "6b8602d88fbf663e7c7294acbe0e6c8eb1b0071aa20a48ab5a3f165a0f0a8240",
+    "bytes": 77045,
+    "lastModified": "Thu, 03 Dec 2026 13:51:34 GMT",
+    "contentType": "text/html; charset=windows-1251",
+    "status": "downloaded"
+  },
+  {
+    "id": "235",
+    "url": "https://base.garant.ru/71886248/",
+    "file": "compliance/235.html",
+    "finalUrl": "https://base.garant.ru/71886248/",
+    "downloadedAt": "2026-12-03T13:51:43.219062+00:00",
+    "sha256": "d5908779eaf53332dba26ca51283f7507f91aea3b0c082603a4b98ad8c757611",
+    "bytes": 125406,
+    "lastModified": "Thu, 03 Dec 2026 13:51:34 GMT",
+    "contentType": "text/html; charset=windows-1251",
+    "status": "downloaded"
+  },
+  {
+    "id": "1119",
+    "url": "https://base.garant.ru/70252506/",
+    "file": "compliance/1119.html",
+    "finalUrl": "https://base.garant.ru/70252506/",
+    "downloadedAt": "2026-12-03T13:51:44.011176+00:00",
+    "sha256": "254e327aa93b75a5c08d840ff8ada2dad5b2f6364e54dbaaa709fc7d2cff3bfc",
+    "bytes": 87986,
+    "lastModified": "Thu, 03 Dec 2026 13:51:36 GMT",
+    "contentType": "text/html; charset=windows-1251",
+    "status": "downloaded"
+  },
+  {
+    "id": "77",
+    "url": "https://base.garant.ru/401599204/",
+    "file": "compliance/77.html",
+    "finalUrl": "https://base.garant.ru/401599204/",
+    "downloadedAt": "2026-12-03T13:51:44.144626+00:00",
+    "sha256": "30de45b58328f0342e01e0c90ac9e77068179b5543360de66ad2d2b0268d0f69",
+    "bytes": 199667,
+    "lastModified": "Thu, 03 Dec 2026 13:51:36 GMT",
+    "contentType": "text/html; charset=windows-1251",
+    "status": "downloaded"
+  },
+  {
+    "id": "31",
+    "url": "https://www.herzen.spb.ru/upload/medialibrary/700/pfaziiiychq0n9fowemwkf1givvmf8il/Prikaz-FSTEK-Rossii-ot-14_03_2014-N-31-_red_-ot-23_03_2017_.pdf",
+    "file": "compliance/31.pdf",
+    "finalUrl": "https://www.herzen.spb.ru/upload/medialibrary/700/pfaziiiychq0n9fowemwkf1givvmf8il/Prikaz-FSTEK-Rossii-ot-14_03_2014-N-31-_red_-ot-23_03_2017_.pdf",
+    "downloadedAt": "2026-12-03T13:51:44.506149+00:00",
+    "sha256": "1b9fbacd066ace99b93a9c7a51d14ce125aad218180f854bb9ab96cc42a50148",
+    "bytes": 484463,
+    "lastModified": "Fri, 11 Oct 2024 10:08:57 GMT",
+    "contentType": "application/pdf",
+    "status": "downloaded"
+  }
+]

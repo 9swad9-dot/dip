@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" type="text/css" href="/assets/7ce37bad/listview/styles.css" />
+<script type="text/javascript" src="/js/jquery.min.js"></script>
+<script type="text/javascript" src="/themes/fstec/js/documents/document/index.js"></script>
+<script type="text/javascript" src="/assets/ed4b98fe/jquery.ba-bbq.min.js"></script>
+<title>БДУ - Документы</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name='yandex-verification' content='6e77e36010cdf1ed' />
+    <meta name="base-url" content=""/>
+    <link rel="stylesheet" href="/themes/fstec/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/themes/fstec/css/style.css">
+
+
+    <!--[if lt IE 9]>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <script src="/themes/fstec/js/html5shiv.js"></script>
+        <script src="/themes/fstec/js/respond.min.js"></script>
+    <![endif]-->
+    <style>
+        .preloader {
+            position: fixed;
+            left: 0;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            background-image: radial-gradient(#ffffff, #757575);
+            opacity: 0.6;
+            z-index: 1001;
+        }
+        .preloader__row {
+            position: relative;
+            top: 50%;
+            left: 50%;
+            width: 34px;
+            height: 34px;
+            margin-top: -17px;
+            margin-left: -17px;
+            background-color: #ffffff;
+            background-repeat: no-repeat;
+            background-image: url('/themes/fstec/images/loading.gif');
+            opacity: 1;
+        }
+        .loaded_hiding .preloader {
+            transition: 0.3s opacity;
+            opacity: 0;
+        }
+        .loaded .preloader {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="preloader">
+      <div class="preloader__row">
+        <div class="preloader__item"></div>
+      </div>
+    </div> 
+    <div id="wrap">
+
+    
+        <div class="page-header litegray-gradient">
+            <div class="row inner">
+                <div class="col-md-2 col-lg-2 visible-md visible-lg text-center ">
+                    <a href="http://fstec.ru" target="_blank" rel="noopener noreferrer" title=""><img class="fstec" src="/themes/fstec/css/images/fstec.png" alt='&laquo;ФСТЭК России&raquo;'></a>
+                </div>
+                <div class="col-md-8 col-lg8 text-center">
+                                            <h1>Банк данных угроз безопасности информации</h1>
+                    
+                    <div class="row text-center">
+                        <div class="col-lg-6 text-left visible-md visible-lg">
+                            <h4>Федеральная служба по техническому и экспортному контролю</h4>
+                            <h4><small>ФСТЭК России</small></h4>
+                        </div>
+                        <div class="col-lg-6 text-left visible-md visible-lg">
+                            <h4>Государственный научно-исследовательский испытательный институт проблем технической защиты информации</h4>
+                            <h4><small>ФАУ &laquo;ГНИИИ ПТЗИ ФСТЭК России&raquo;</small></h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-2 col-lg-2 visible-md visible-lg text-center">
+                    <img class="gniii" src="/themes/fstec/css/images/gniii.png" alt='ФАУ &laquo;ГНИИИ ПТЗИ ФСТЭК России&raquo;'>
+                </div>
+            </div>
+        </div>
+                <div class="nav-wrapper">
+            <nav id="top-nav" class="navbar navbar-inverse" role="navigation">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#top-menu">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                </div>
+
+                <div class="collapse navbar-collapse" id="top-menu">
+                                        <ul class="nav navbar-nav" id="menu">
+<li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="/threat">Угрозы <span class="caret"></span></a>
+<ul class="dropdown-menu">
+<li><a href="/threat">Перечень угроз</a></li>
+<li><a href="/threat-section">Новый раздел угроз</a></li>
+<li><a href="/threat/ai">Угрозы ИИ</a></li>
+</ul>
+</li>
+<li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="/vul">Уязвимости <span class="caret"></span></a>
+<ul class="dropdown-menu">
+<li><a href="/vul">Список уязвимостей</a></li>
+<li><a href="/webvulns">Типовые уязвимости веб-приложений</a></li>
+<li><a href="/vul/danger">Наиболее опасные уязвимости</a></li>
+<li><a href="/vul/ai">Уязвимости в ПО для разработки ИИ</a></li>
+<li><a href="/charts">Инфографика</a></li>
+<li><a href="/calc">Калькулятор CVSS V2</a></li>
+<li><a href="/calc3">Калькулятор CVSS V3</a></li>
+<li><a href="/calc31">Калькулятор CVSS V3.1</a></li>
+<li><a href="/calc4">Калькулятор CVSS V4</a></li>
+<li><a href="/scanoval">ScanOVAL</a></li>
+<li><a href="/scanovalforlinux">ScanOVAL для Linux</a></li>
+<li><a href="/software-section/bducpe">Каталог ПО</a></li>
+</ul>
+</li>
+<li title="Результаты тестирования обновлений ПО"><a href="/software-section/updates">Тестирование обновлений</a></li>
+<li class="dropdown active"><a class="dropdown-toggle" data-toggle="dropdown" href="/documents">Документы <span class="caret"></span></a>
+<ul class="dropdown-menu">
+<li><a href="/terms">Термины</a></li>
+<li><a href="/regulations">Регламент включения уязвимостей</a></li>
+<li class="active"><a href="/documents">Все документы</a></li>
+</ul>
+</li>
+<li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="/contacts/sendmail">Обратная связь<span class="caret"></span></a>
+<ul class="dropdown-menu">
+<li><a href="/contacts/sendmail">Написать администратору</a></li>
+<li><a href="/contacts/email">Электронная почта</a></li>
+<li><a href="/contacts/vulreport">Сообщить об уязвимости</a></li>
+<li><a href="/contacts/threatreport">Сообщить об угрозе</a></li>
+</ul>
+</li>
+<li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="/news/summary">Обновления <span class="caret"></span></a>
+<ul class="dropdown-menu">
+<li><a href="/news/summary">Новости сайта</a></li>
+<li><a href="/feed">Список каналов (RSS, Atom)</a></li>
+<li><a target="window" rel="noopener noreferrer" href="https://t.me/bdufstecru">Telegram</a></li>
+<li><a target="window" rel="noopener noreferrer" href="https://max.ru/id3666088317_gos">MAX</a></li>
+</ul>
+</li>
+<li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="/site/partners">Участники <span class="caret"></span></a>
+<ul class="dropdown-menu">
+<li><a href="/partners">Организации</a></li>
+<li><a href="/contacts/vulreport/list">Исследователи</a></li>
+<li><a href="/rating">Рейтинг исследователей</a></li>
+</ul>
+</li>
+<li title="Обучение"><a href="/education">Обучение</a></li>
+<li title="Банк данных угроз АСУ ТП"><a target="_blank" rel="noopener noreferrer" href="https://bduasutp.fstec.ru">БДУ АСУ ТП</a></li>
+<li title="Официальный сайт ФСТЭК России"><a target="_blank" rel="noopener noreferrer" href="http://fstec.ru">ФСТЭК России</a></li>
+</ul>                    
+                                            <div class="row">
+                            <div class="col-xs-12 col-sm-3 col-md-3 pull-right">
+
+                                <form action="/search" class="form-control-static" role="search">
+                                    <div class="input-group">
+                                        <input type="text" class="form-control" placeholder="Поиск" name="q">
+                                        <div class="input-group-btn">
+                                            <button class="btn btn-default" type="submit"><i class="glyphicon glyphicon-search"></i></button>
+                                        </div>
+                                    </div>
+                                </form>
+
+                            </div>
+                        </div>
+                                </nav>
+        </div>
+                <div class="container-fluid">
+
+                            <ol class="breadcrumb">
+<li><a href="/">Главная</a></li><li>Список документов</li></ol><!-- breadcrumbs -->
+                        <div class="row">
+                    <div class="col-sm-12 col-lg-12">
+		
+<form id="section-form" role="form" class="form-horizontal" action="/documents" method="GET">    <div class="form-group row">
+        <div class="col-xs-12 col-sm-4 col-md-4 col-lg-3">
+            <div class="context-search input-group" title="" data-original-title="Поиск по названию документа">
+                <span class="input-group-addon">
+                    <span class="glyphicon glyphicon-search"></span>
+                </span>
+                <input id="doc-search" class="form-control input-sm" type="text" value="" placeholder="Поиск по названию документа" name="search">
+            </div>
+        </div>
+
+        <div class="col-xs-12 col-sm-8 col-md-8 col-lg-9">
+            <label for="section-select" class="control-label hidden-xs col-sm-4 col-md-4 col-lg-2" >Раздел: </label>
+            <div class="col-xs-12 col-sm-8 col-md-8 col-lg-10 nopadding">
+                <select class="form-control input-sm" id="section-select" name="section">
+<option value="1" selected="selected">Документы</option>
+<option value="12">&nbsp;&nbsp;ГОСТ</option>
+<option value="13">&nbsp;&nbsp;&nbsp;&nbsp;Угрозы</option>
+<option value="14">&nbsp;&nbsp;&nbsp;&nbsp;Уязвимости</option>
+<option value="15">&nbsp;&nbsp;Методические документы</option>
+<option value="16">&nbsp;&nbsp;&nbsp;&nbsp;Угрозы БИ</option>
+<option value="18">&nbsp;&nbsp;&nbsp;&nbsp;Уязвимости</option>
+<option value="17">&nbsp;&nbsp;Приказы ФСТЭК России</option>
+</select>            </div>
+        </div>
+    </div>
+</form>
+<div class="row">
+    <div class="col-sm-12">
+        <div id="documents" class="list-view">
+<div class="summary">Элементы 1—9 из 13.</div>
+
+<div class="items">
+
+<blockquote class="document">
+    <dt>
+        <a href="/documents/16">Базовая модель угроз безопасности персональных данных при их обработке в информационных системах персональных данных (выписка)</a>    </dt>
+    <dd>Утверждена Заместителем директора ФСТЭК России 15 февраля 2008 г.
+</dd>
+</blockquote>
+<blockquote class="document">
+    <dt>
+        <a href="/documents/18">Методика оценки угроз безопасности информации</a>    </dt>
+    <dd>Утверждена ФСТЭК России 5 февраля 2021 г.
+</dd>
+</blockquote>
+<blockquote class="document">
+    <dt>
+        <a href="/documents/20">Об утверждении Состава и содержания организационных и технических мер по обеспечению безопасности персональных данных при их обработке в информационных системах персональных данных</a>    </dt>
+    <dd>Приказ № 21 от 18 февраля 2013 г.</dd>
+</blockquote>
+<blockquote class="document">
+    <dt>
+        <a href="/documents/21">Об утверждении Требований о защите информации, не составляющей государственную тайну, содержащейся в государственных информационных системах</a>    </dt>
+    <dd>Приказ № 17 от 11 февраля 2013 г.</dd>
+</blockquote>
+<blockquote class="document">
+    <dt>
+        <a href="/documents/24">Меры защиты информации в государственных информационных системах</a>    </dt>
+    <dd>Утвержден ФСТЭК России 11 февраля 2014 г.</dd>
+</blockquote>
+<blockquote class="document">
+    <dt>
+        <a href="/documents/25">Об утверждении Требований к обеспечению защиты информации в автоматизированных системах управления производственными и технологическими процессами на критически важных объектах, потенциально опасных о...</a>    </dt>
+    <dd>Приказ № 31 от 14 марта 2014 г.</dd>
+</blockquote>
+<blockquote class="document">
+    <dt>
+        <a href="/documents/26">Справочник CVSS</a>    </dt>
+    <dd>Справочные сведения об общей системе оценки уязвимости</dd>
+</blockquote>
+<blockquote class="document">
+    <dt>
+        <a href="/documents/27">ГОСТ Р 56545-2015 Защита информации. Уязвимости информационных систем. Правила описания уязвимостей.</a>    </dt>
+    <dd>Утвержден и введен в действие Приказом Федерального агентства по техническому регулированию и метрологии от 19 августа 2015 г. №1180-ст</dd>
+</blockquote>
+<blockquote class="document">
+    <dt>
+        <a href="/documents/28">ГОСТ Р 56546-2015 Защита информации. Уязвимости информационных систем. Классификация уязвимостей информационных систем.</a>    </dt>
+    <dd>Утвержден и введен в действие Приказом Федерального агентства по техническому регулированию и метрологии от 19 августа 2015 г. №1181-ст</dd>
+</blockquote></div>
+<div class="link-pager"><ul class="pagination pagination-sm" id="yw0"><li class="first disabled"><a href="/documents/document/index"><<</a></li>
+<li class="previous disabled"><a href="/documents/document/index"><</a></li>
+<li class="page active"><a href="/documents/document/index">1</a></li>
+<li class="page"><a href="/documents/document/index/Document_page/2">2</a></li>
+<li class="next"><a href="/documents/document/index/Document_page/2">></a></li>
+<li class="last"><a href="/documents/document/index/Document_page/2">>></a></li></ul></div><div class="keys" style="display:none" title="/documents"><span>16</span><span>18</span><span>20</span><span>21</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span></div>
+</div>    </div>
+</div>    </div><!-- content -->
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="portlet-full summary" id="yw1">
+<div class="portlet-content">
+<p>Угрозы: <span class="badge">248</span> Уязвимости: <span class="badge">101373</span> Последнее обновление: <span class="badge">02.12.2026</span></p>
+</div>
+</div>        		<p class="text-center">&copy; ФАУ &laquo;ГНИИИ ПТЗИ ФСТЭК России&raquo;</p>
+        <div id="counters" class="text-left">
+                            <!-- Yandex.Metrika informer -->
+                <a href="https://metrika.yandex.ru/stat/?id=28243701&amp;from=informer"
+                   target="_blank" rel="nofollow noopener noreferrer"><img src="https://informer.yandex.ru/informer/28243701/3_0_707070FF_505050FF_1_pageviews"
+                                                       style="width:88px; height:31px; border:0;" alt="Яндекс.Метрика" title="Яндекс.Метрика: данные за сегодня (просмотры, визиты и уникальные посетители)" class="ym-advanced-informer" data-cid="28243701" data-lang="ru" /></a>
+                <!-- /Yandex.Metrika informer -->
+
+                <!-- Yandex.Metrika counter -->
+                <script type="text/javascript" >
+                    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+                        m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+                    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+                    ym(28243701, "init", {
+                        clickmap:true,
+                        trackLinks:true,
+                        accurateTrackBounce:true
+                    });
+                </script>
+                <noscript><div><img src="https://mc.yandex.ru/watch/28243701" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+                <!-- /Yandex.Metrika counter -->
+                    </div>
+    </div>
+
+    <script src="/themes/fstec/js/bootstrap.min.js"></script>
+    <script src="/themes/fstec/js/affix.js"></script>
+    <script>
+        $(function(){
+            $('#top-nav').affix({
+                offset: {
+                    top: $('.page-header').outerHeight(true)
+                }
+            });
+        })
+        window.onload = function () {
+        document.body.classList.add('loaded_hiding');
+        window.setTimeout(function () {
+            document.body.classList.add('loaded');
+            document.body.classList.remove('loaded_hiding');
+        }, 500);
+
+        document.getElementsByTagName('body')[0].onclick = function (e) {
+            let target = e && e.target || event.srcElement;
+            if(e.ctrlKey === true || e.shiftKey === true || e.altKey === true)
+                return;
+            if (target.tagName === "A" || target.tagName === "INPUT") {
+                if (target?.classList.contains('dropdown-toggle')
+                    || target?.classList.contains('toggle')
+                    || target?.classList.contains('dropdown')
+                    || target?.hash !== undefined && target?.hash !== ""
+                    || target?.href !== undefined && target?.href.includes('#')
+                    || target?.href !== undefined && target?.href.includes('blob:')
+                    || target?.href !== undefined && target?.href.includes('/site/agreement')
+                    || target?.href !== undefined && target?.href.includes('/bdu_public.key')
+                    || target?.href !== undefined && target?.href.includes('/files/')
+                    || target?.href !== undefined && target?.href.includes('/education')
+                    || target?.href !== undefined && target?.href.includes('/education/')
+                    || target?.href !== undefined && target?.href.includes('/software-section')
+                    || target?.href !== undefined && target?.href.includes('/software-section/')
+                    || target?.href !== undefined && target?.href.includes('/threat-section')
+                    || target?.href !== undefined && target?.href.includes('/threat-section/')
+                    || target?.href !== undefined && target?.href.includes('/mailing-profiles')
+                    || target?.href !== undefined && target?.href.includes('/mailing-profiles/')
+                    || target?.href !== undefined && target?.href === ""
+                    || target?.download !== undefined && target?.download !== ""
+                    || target.tagName === "INPUT" && target.type !== "submit") {
+                    return;
+                }
+                if (target.target !== "_blank" || target.type === "submit") {
+                    $(document).on("ajaxComplete", function (event, xhr, settings) {
+                        document.body.classList.add('loaded_hiding');
+                        window.setTimeout(function () {
+                            document.body.classList.add('loaded');
+                            document.body.classList.remove('loaded_hiding');
+                        }, 500);
+                    });
+                    document.body.classList.remove('loaded');
+                }
+            }
+        }
+    }
+    </script>
+
+
+    <script type="text/javascript" src="/assets/7ce37bad/listview/jquery.yiilistview.js"></script>
+<script type="text/javascript">
+/*<![CDATA[*/
+jQuery(function($) {
+jQuery('#documents').yiiListView({'ajaxUpdate':['documents'],'ajaxVar':'ajax','pagerClass':'link\x2Dpager','loadingClass':'list\x2Dview\x2Dloading','sorterClass':'sorter','enableHistory':false});
+});
+/*]]>*/
+</script>
+</body>
+</html>

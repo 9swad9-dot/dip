@@ -1,0 +1,132 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <SolidColorBrush x:Key="Palette_000000" Color="#E2EDF1"/>
+  <SolidColorBrush x:Key="Palette_13373E" Color="#10232C"/>
+  <SolidColorBrush x:Key="Palette_137B6E" Color="#6BD8C3"/>
+  <SolidColorBrush x:Key="Palette_168B7D" Color="#6BD8C3"/>
+  <SolidColorBrush x:Key="Palette_176A60" Color="#6BD8C3"/>
+  <SolidColorBrush x:Key="Palette_213C43" Color="#E2EDF1"/>
+  <SolidColorBrush x:Key="Palette_247567" Color="#6BD8C3"/>
+  <SolidColorBrush x:Key="Palette_24796A" Color="#6BD8C3"/>
+  <SolidColorBrush x:Key="Palette_249F8F" Color="#188574"/>
+  <SolidColorBrush x:Key="Palette_25474D" Color="#213F4A"/>
+  <SolidColorBrush x:Key="Palette_25816B" Color="#6BD8C3"/>
+  <SolidColorBrush x:Key="Palette_2B5B5D" Color="#29515A"/>
+  <SolidColorBrush x:Key="Palette_305057" Color="#2B454F"/>
+  <SolidColorBrush x:Key="Palette_324C52" Color="#E2EDF1"/>
+  <SolidColorBrush x:Key="Palette_365D58" Color="#BDE4D9"/>
+  <SolidColorBrush x:Key="Palette_3B5359" Color="#D3E2E9"/>
+  <SolidColorBrush x:Key="Palette_3DAB98" Color="#3DAB98"/>
+  <SolidColorBrush x:Key="Palette_5D82BB" Color="#94BDF0"/>
+  <SolidColorBrush x:Key="Palette_5E7C82" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_6C858B" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_6D868C" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_6E969E" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_6EAA9D" Color="#71A89C"/>
+  <SolidColorBrush x:Key="Palette_6F898F" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_71868A" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_72858B" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_73CABB" Color="#73CABB"/>
+  <SolidColorBrush x:Key="Palette_74858B" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_748E95" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_748F94" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_778E93" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_788A90" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_788D93" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_7A8F94" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_7A9095" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_7B8F96" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_7B9097" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_7B9298" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_7B9399" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_7B949B" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_7C9097" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_7C9196" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_7D9298" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_7D949A" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_7D949B" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_7E959B" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_7E969B" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_7F969C" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_80959A" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_80959B" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_80969C" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_81979D" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_81979E" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_82999D" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_82999E" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_83979E" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_83999F" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_84989C" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_84989D" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_879A9E" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_8A795D" Color="#EBC18B"/>
+  <SolidColorBrush x:Key="Palette_8A9CA1" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_8B6843" Color="#EBC18B"/>
+  <SolidColorBrush x:Key="Palette_8B9DA2" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_8EB5BB" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_8F79B6" Color="#BFA8E6"/>
+  <SolidColorBrush x:Key="Palette_91A1A5" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_91A1A7" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_93A3A8" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_967748" Color="#EBC18B"/>
+  <SolidColorBrush x:Key="Palette_98723D" Color="#EBC18B"/>
+  <SolidColorBrush x:Key="Palette_99D4CA" Color="#397263"/>
+  <SolidColorBrush x:Key="Palette_9A8B67" Color="#EBC18B"/>
+  <SolidColorBrush x:Key="Palette_9F793C" Color="#EBC18B"/>
+  <SolidColorBrush x:Key="Palette_A0B1B6" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_A16D31" Color="#EBC18B"/>
+  <SolidColorBrush x:Key="Palette_A8BFC4" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_A8C5BE" Color="#456773"/>
+  <SolidColorBrush x:Key="Palette_AB6D24" Color="#EBC18B"/>
+  <SolidColorBrush x:Key="Palette_B6CCD1" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_B7655F" Color="#F0A294"/>
+  <SolidColorBrush x:Key="Palette_B7CEC9" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="Palette_C56252" Color="#F0A294"/>
+  <SolidColorBrush x:Key="Palette_C8DCD7" Color="#35505D"/>
+  <SolidColorBrush x:Key="Palette_C9685A" Color="#F0A294"/>
+  <SolidColorBrush x:Key="Palette_D6E4E6" Color="#354C57"/>
+  <SolidColorBrush x:Key="Palette_D99940" Color="#D99940"/>
+  <SolidColorBrush x:Key="Palette_D9EEE8" Color="#2A5148"/>
+  <SolidColorBrush x:Key="Palette_DCE5E7" Color="#35505D"/>
+  <SolidColorBrush x:Key="Palette_DDEEE9" Color="#24483F"/>
+  <SolidColorBrush x:Key="Palette_DEF0E9" Color="#203E38"/>
+  <SolidColorBrush x:Key="Palette_DFE7E9" Color="#35505D"/>
+  <SolidColorBrush x:Key="Palette_E38E74" Color="#E38E74"/>
+  <SolidColorBrush x:Key="Palette_E3EAEC" Color="#2A424E"/>
+  <SolidColorBrush x:Key="Palette_E6F3EF" Color="#203E38"/>
+  <SolidColorBrush x:Key="Palette_E6F4ED" Color="#203E38"/>
+  <SolidColorBrush x:Key="Palette_E7B45A" Color="#E7B45A"/>
+  <SolidColorBrush x:Key="Palette_E7F4EE" Color="#203E38"/>
+  <SolidColorBrush x:Key="Palette_E8EFF0" Color="#2A424E"/>
+  <SolidColorBrush x:Key="Palette_E9F1F1" Color="#25423F"/>
+  <SolidColorBrush x:Key="Palette_E9F5F0" Color="#25423F"/>
+  <SolidColorBrush x:Key="Palette_EAF1FB" Color="#263A4F"/>
+  <SolidColorBrush x:Key="Palette_EDF2F3" Color="#2A424E"/>
+  <SolidColorBrush x:Key="Palette_EEF1F2" Color="#2A3943"/>
+  <SolidColorBrush x:Key="Palette_EEF2F2" Color="#101B24"/>
+  <SolidColorBrush x:Key="Palette_EEF3F3" Color="#354C57"/>
+  <SolidColorBrush x:Key="Palette_EFF3F4" Color="#2A424E"/>
+  <SolidColorBrush x:Key="Palette_F3F6F7" Color="#101C24"/>
+  <SolidColorBrush x:Key="Palette_F4F7F8" Color="#1D303A"/>
+  <SolidColorBrush x:Key="Palette_F4F9F8" Color="#203640"/>
+  <SolidColorBrush x:Key="Palette_F7F9FA" Color="#1D303A"/>
+  <SolidColorBrush x:Key="Palette_FFF1D8" Color="#45371F"/>
+  <SolidColorBrush x:Key="Palette_FFFFFF" Color="#182831"/>
+  <SolidColorBrush x:Key="OnAccent" Color="#FFFFFF"/>
+  <SolidColorBrush x:Key="AccentFill" Color="#14796D"/>
+  <SolidColorBrush x:Key="{x:Static SystemColors.WindowBrushKey}" Color="#182831"/>
+  <SolidColorBrush x:Key="{x:Static SystemColors.WindowTextBrushKey}" Color="#E2EDF1"/>
+  <SolidColorBrush x:Key="{x:Static SystemColors.ControlBrushKey}" Color="#1D303A"/>
+  <SolidColorBrush x:Key="{x:Static SystemColors.ControlTextBrushKey}" Color="#E2EDF1"/>
+  <SolidColorBrush x:Key="{x:Static SystemColors.ControlDarkBrushKey}" Color="#35505D"/>
+  <SolidColorBrush x:Key="{x:Static SystemColors.ControlLightBrushKey}" Color="#1D303A"/>
+  <SolidColorBrush x:Key="{x:Static SystemColors.ControlLightLightBrushKey}" Color="#182831"/>
+  <SolidColorBrush x:Key="{x:Static SystemColors.ControlDarkDarkBrushKey}" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="{x:Static SystemColors.HighlightBrushKey}" Color="#2A5148"/>
+  <SolidColorBrush x:Key="{x:Static SystemColors.HighlightTextBrushKey}" Color="#E2EDF1"/>
+  <SolidColorBrush x:Key="{x:Static SystemColors.GrayTextBrushKey}" Color="#A5BAC5"/>
+  <SolidColorBrush x:Key="{x:Static SystemColors.InfoBrushKey}" Color="#1D303A"/>
+  <SolidColorBrush x:Key="{x:Static SystemColors.InfoTextBrushKey}" Color="#E2EDF1"/>
+  <SolidColorBrush x:Key="{x:Static SystemColors.InactiveSelectionHighlightBrushKey}" Color="#203E38"/>
+  <SolidColorBrush x:Key="{x:Static SystemColors.InactiveSelectionHighlightTextBrushKey}" Color="#E2EDF1"/>
+</ResourceDictionary>

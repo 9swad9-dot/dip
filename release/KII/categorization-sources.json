@@ -1,0 +1,69 @@
+{
+  "CheckedOn": "2026-12-05",
+  "ProcedureVersion": "2026.12.05",
+  "LegalBasis": [
+    "187-ФЗ, изменения №58-ФЗ от 07.04.2025: ст.2, 6, 7",
+    "ПП №127, редакция №1762 от 07.11.2025: пп.3, 5, 6, 6¹, 10, 11, 14¹–14², 17–22"
+  ],
+  "Sources": [
+    {
+      "id": "pp1762",
+      "file": "categorization/1762.html",
+      "url": "https://meganorm.ru/mega_doc/dop1/1/postanovlenie_pravitelstva_rf_ot_08_02_2018_N_127_red_ot_07/0/postanovlenie_pravitelstva_rf_ot_07_11_2025_N_1762_o.html",
+      "finalUrl": "https://meganorm.ru/mega_doc/dop1/1/postanovlenie_pravitelstva_rf_ot_08_02_2018_N_127_red_ot_07/0/postanovlenie_pravitelstva_rf_ot_07_11_2025_N_1762_o.html",
+      "downloadedAt": "2026-12-04T23:55:04.536051+00:00",
+      "sha256": "d3aff3e3c28ceea3e55a83df14f2123dc4a7000e8e24ce0dbb4082bd13f1b5cb",
+      "bytes": 95320,
+      "lastModified": "Sat, 24 Jan 2026 18:20:51 GMT",
+      "contentType": "text/html",
+      "status": "downloaded"
+    },
+    {
+      "id": "fz58-current",
+      "file": "categorization/58-current.html",
+      "url": "https://www.kontur-extern.ru/info/normativ/document/1/507363-federalnyy-zakon-ot-07-04-2025-n-58-fz",
+      "finalUrl": "https://www.kontur-extern.ru/info/normativ/document/1/507363-federalnyy-zakon-ot-07-04-2025-n-58-fz",
+      "downloadedAt": "2026-12-04T23:55:04.601389+00:00",
+      "sha256": "bc829f298a0fbde401b0d7dc2ae9a974e83dc71da405284b239c8f418260c77b",
+      "bytes": 81487,
+      "lastModified": null,
+      "contentType": "text/html; charset=utf-8",
+      "status": "downloaded"
+    },
+    {
+      "id": "calendar2026",
+      "file": "categorization/calendar-2026.html",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_515170/",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_515170/",
+      "downloadedAt": "2026-12-04T23:55:04.530786+00:00",
+      "sha256": "a2b6d309726ca836d2cec85964228d22998348894bd8889b176b3bd0cc4f01ec",
+      "bytes": 34332,
+      "lastModified": null,
+      "contentType": "text/html; charset=UTF-8",
+      "status": "downloaded"
+    },
+    {
+      "id": "calendar2027",
+      "file": "categorization/calendar-2027.html",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_544706/",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_544706/",
+      "downloadedAt": "2026-12-04T23:55:04.757340+00:00",
+      "sha256": "54d5a4f6ea5f65af8af33a5ef8b94db2020e4f2ebc864080e0dd914825db8b05",
+      "bytes": 33145,
+      "lastModified": null,
+      "contentType": "text/html; charset=UTF-8",
+      "status": "downloaded"
+    }
+  ],
+  "SourceNature": "Сверка правовых текстов по публикациям правовых систем. Официальный PDF №58-ФЗ с cert.gov.ru не загружен из-за ошибки проверки цепочки сертификатов; проверка TLS не отключалась.",
+  "IncludedCalendarYears": [
+    2026,
+    2027
+  ],
+  "CalendarBasis": [
+    "ст.112 ТК РФ",
+    "ПП №1466 от 24.09.2025",
+    "ПП №1187 от 17.09.2026"
+  ],
+  "CalendarScope": "Федеральная пятидневная неделя; региональные и специальные режимы — ручная дата с обоснованием. Другие годы не рассчитываются без календаря."
+}

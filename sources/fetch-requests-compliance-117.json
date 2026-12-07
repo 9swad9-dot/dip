@@ -1,0 +1,21 @@
+[
+  {
+    "id": "117-full",
+    "url": "https://legalacts.ru/doc/prikaz-fstek-rossii-ot-11042025-n-117-ob-utverzhdenii/",
+    "file": "compliance/117-full.html",
+    "finalUrl": "https://legalacts.ru/doc/prikaz-fstek-rossii-ot-11042025-n-117-ob-utverzhdenii/",
+    "downloadedAt": "2026-12-03T14:06:01.522521+00:00",
+    "sha256": "28d64f6045b2baa257d09e0ed2cc07e159ed5eb8e9fc065fca1f015d9f821409",
+    "bytes": 222907,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "id": "117-current-pdf",
+    "url": "https://sli.komi.com/files/info_bezop/treb_zash_info_gis_n117.pdf",
+    "file": "compliance/117-current-pdf.pdf",
+    "status": "failed",
+    "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+  }
+]

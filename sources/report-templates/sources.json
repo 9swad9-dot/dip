@@ -1,0 +1,22 @@
+{
+  "Form236Edition": "11.07.2025",
+  "AmendmentOfficialPublication": "https://publication.pravo.gov.ru/document/0001202508210016",
+  "FormRows": 34,
+  "MethodThreatModel": "05.02.2021, appendix 3",
+  "Sources": [
+    {
+      "File": "236-2025.html",
+      "Url": "https://meganorm.ru/mega_doc/dop1/1/postanovlenie_pravitelstva_rf_ot_08_02_2018_N_127_red_ot_07/0/prikaz_fstek_rossii_ot_22_12_2017_N_236_red_ot_11_07_2025_ob.html",
+      "Nature": "LegalReproduction",
+      "Sha256": "e83918628126251ab4ffe2a627cca27c46240162bffabd49d75fb97f3368f14d",
+      "Retrieved": "2026-12-03"
+    },
+    {
+      "File": "threat-method-2021.html",
+      "Url": "https://legalacts.ru/doc/metodicheskii-dokument-metodika-otsenki-ugroz-bezopasnosti-informatsii-utv-fstek/",
+      "Nature": "LegalReproduction",
+      "Sha256": "eccec8a3cecaa4e989bdf3bbbeb2cade30c58e10c344e814787ea50e447f3d8b",
+      "Retrieved": "2026-12-03"
+    }
+  ]
+}

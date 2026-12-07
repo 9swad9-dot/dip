@@ -1,0 +1,62 @@
+[
+  {
+    "id": "321",
+    "url": "https://base.garant.ru/414837703/",
+    "file": "compliance/321.html",
+    "finalUrl": "https://base.garant.ru/414837703/",
+    "downloadedAt": "2026-12-03T13:55:49.403142+00:00",
+    "sha256": "bce599d27c55911f492771416e8da77c9d9d299b4aa4efe7ac3dd90c06148696",
+    "bytes": 106650,
+    "lastModified": "Thu, 03 Dec 2026 13:55:41 GMT",
+    "contentType": "text/html; charset=windows-1251",
+    "status": "downloaded"
+  },
+  {
+    "id": "297",
+    "url": "https://base.garant.ru/414787845/",
+    "file": "compliance/297.html",
+    "finalUrl": "https://base.garant.ru/414787845/",
+    "downloadedAt": "2026-12-03T13:55:48.170437+00:00",
+    "sha256": "0b1ad37bee1d936b9ffd4bbf2ea8bbc1356bedf6454b8bb3281e064d1aaaec05",
+    "bytes": 89733,
+    "lastModified": "Thu, 03 Dec 2026 13:55:41 GMT",
+    "contentType": "text/html; charset=windows-1251",
+    "status": "downloaded"
+  },
+  {
+    "id": "548",
+    "url": "https://base.garant.ru/413395826/",
+    "file": "compliance/548.html",
+    "finalUrl": "https://base.garant.ru/413395826/",
+    "downloadedAt": "2026-12-03T13:55:49.254966+00:00",
+    "sha256": "5e1966dd2bfb54090ac820318cf9ca9ecb299f81897960b73a855ccc6caf7f91",
+    "bytes": 93731,
+    "lastModified": "Thu, 03 Dec 2026 13:55:41 GMT",
+    "contentType": "text/html; charset=windows-1251",
+    "status": "downloaded"
+  },
+  {
+    "id": "547",
+    "url": "https://legalacts.ru/doc/prikaz-fsb-rossii-ot-25122025-n-547-ob-utverzhdenii/",
+    "file": "compliance/547.html",
+    "finalUrl": "https://legalacts.ru/doc/prikaz-fsb-rossii-ot-25122025-n-547-ob-utverzhdenii/",
+    "downloadedAt": "2026-12-03T13:55:48.439927+00:00",
+    "sha256": "cdbca4c5ea16e742620757b371fd868baad5d33a61aeeaafa37e556031b2cf5f",
+    "bytes": 90830,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "id": "553",
+    "url": "https://base.garant.ru/413395816/",
+    "file": "compliance/553.html",
+    "finalUrl": "https://base.garant.ru/413395816/",
+    "downloadedAt": "2026-12-03T13:55:49.453767+00:00",
+    "sha256": "dc2779986a0842b7aa48e7593d97c14e581115623880c4271448626b41d029c2",
+    "bytes": 80665,
+    "lastModified": "Thu, 03 Dec 2026 13:55:41 GMT",
+    "contentType": "text/html; charset=windows-1251",
+    "status": "downloaded"
+  }
+]

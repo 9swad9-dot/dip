@@ -1,0 +1,910 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta name="viewport" content="width=device-width" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="URL" content="https://bolid.ru/projects/iso-orion/safety-and-security/access-control/" />
+<meta http-equiv="content-language" content="ru" />
+<meta name="google-translate-customization" content="2e787200cff31dff-f1329575ec6da87d-gec604740527cf6ab-8" />
+<title>Контроль и управление доступом</title>
+<meta name="Keywords" content="Контроль и управление доступом" />
+<meta name="description" content="Типовые структурные решения СКУД." />
+<link rel="stylesheet" type="text/css" href="/bld/min/?f=bld/css/style.css&26083114" />
+<link rel="stylesheet" type="text/css" href="/bld/min/?f=bld/css/jquery.lightbox-0.5.css" />
+<link rel="stylesheet" type="text/css" href="/bld/lightbox2/css/lightbox.min.css" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="shortcut icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico" />
+<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+<link rel="apple-touch-icon-precomposed" sizes="144x144" href="/apple-touch-icon-144x144-precomposed.png" />
+<link rel="apple-touch-icon-precomposed" sizes="114x114" href="/apple-touch-icon-114x114-precomposed.png" />
+<link rel="apple-touch-icon-precomposed" sizes="72x72" href="/apple-touch-icon-72x72-precomposed.png" />
+<link rel="apple-touch-icon-precomposed" sizes="57x57" href="/apple-touch-icon-precomposed.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="apple-touch-icon" sizes="152x152" href="/apple-touch-icon-152x152.png" />
+<script type="text/javascript" src="/bld/js/jquery-1.7.2.min.js"></script>
+<script type="text/javascript" src="/bld/js/jquery.lightbox-0.5.min.js"></script>
+<script type="text/javascript" src="/bld/lightbox2/js/lightbox.min.js"></script>
+<script type="text/javascript" src="/bld/js/custom.js?26120213"></script>
+<script type="text/javascript" src="/bld/min/?f=bld/js/jquery.base64.js"></script>
+<!--[if IE]>
+<script type="text/javascript" src="/bld/js/cufon-yui.js"></script>
+<script type="text/javascript" src="/bld/js/OfficinaSansC_400.font.js"></script>
+<script type="text/javascript">
+	Cufon.replace(".head_menu_link");
+	Cufon.replace(".baner_text");
+	Cufon.replace("h2");
+</script>
+<style type="text/css">
+.gead_menu li a.head_menu_link {font-size:17px}
+</style>
+<![endif]-->
+<script src="//code.jivo.ru/widget/Yy2ZdrsuYm" async></script>
+</head>
+<body class="tpl-body-sub-9090">
+<div class="head">
+	<div class="head_content head_content_inner">
+    	<div class="head_top">
+
+<!-- noindex -->
+			<ul class="head_navi">
+				<li class="menu_border_none"><a>Где вы?</a>
+					<div class="head_navi_podmenu country">
+						<div class="head_navi_podmenu_pointer"></div>
+						<div class="float_left">
+							<div class="podmenu_header">Россия</div>
+                            <ul>
+                                <li><a href="/where/russia/center/">Центральный округ</a></li>
+                                <li><a href="/where/russia/south/">Южный округ</a></li>
+                                <li><a href="/where/russia/northwest/">Северо-Западный округ</a></li>
+                                <li><a href="/where/russia/far-east/">Дальневосточный округ</a></li>
+                                <li><a href="/where/russia/siberian/">Сибирский округ</a></li>
+                                <li><a href="/where/russia/ural/">Уральский округ</a></li>
+                                <li><a href="/where/russia/privolzhsky/">Приволжский округ</a></li>
+                                <li><a href="/where/russia/north-caucasus/">Северо-Кавказский округ</a></li>
+                            </ul>
+                        </div>
+                        <div class="float_left">
+                            <div class="podmenu_header">Страны ближнего зарубежья</div>
+                            <ul>
+                                <li><a href="/where/other-country/azerbaijan/">Азербайджан</a></li>
+                                <li><a href="/where/other-country/armenia/">Армения</a></li>
+                                <li><a href="/where/other-country/belarus/">Беларусь</a></li>
+                                <li><a href="/where/other-country/georgia/">Грузия</a></li>
+                                <li><a href="/where/other-country/kazakhstan/">Казахстан</a></li>
+                                <li><a href="/where/other-country/moldova/">Молдова</a></li>
+                                <li><a href="/where/other-country/mongolia/">Монголия</a></li>
+                                <li><a href="/where/other-country/tadjikistan/">Таджикистан</a></li>
+                                <li><a href="/where/other-country/uzbekistan/">Узбекистан</a></li>
+                            </ul>
+                     	</div>
+                    </div>
+              </li>
+              <li><a>Кто вы?</a>
+                	<div class="head_navi_podmenu">
+                    	<div class="head_navi_podmenu_pointer"></div>
+                        <div class="podmenu_header">Специализация компании</div>
+                        <ul>
+                            <li><a href="/who/project/">Проектная компания</a></li>
+                            <li><a href="/who/montaj/">Монтажная компания</a></li>
+                            <li><a href="/who/service/">Обслуживающая компания</a></li>
+                            <li><a href="/who/trade/">Торговая компания</a></li>
+                            <li><a href="/who/ohrana/">Пультовая охрана</a></li>
+                        </ul>
+                        <div class="podmenu_header">Пользователь</div>
+                        <ul>
+                            <li><a href="/who/user/">Конечный потребитель</a></li>
+                        </ul>
+                	</div>
+              </li>
+              <li><a>Я хочу...</a>
+                	<div class="head_navi_podmenu">
+                    	<div class="head_navi_podmenu_pointer"></div>
+                        <div class="podmenu_header">Выберите</div>
+                        <ul>
+                            <li><a href="/sale/price/">Скачать прайс-лист</a></li>
+                            <li><a href="/support/download/">Скачать ПО, схемы, сертификаты...</a></li>
+                            <li><a href="/support/remont/">Сдать изделия в ремонт</a></li>
+                            <li><a href="/support/feedback/">Обратиться в техподдержку</a></li>
+                            <li><a href="https://partners.bolid.ru/forum/">Обсудить на форуме</a></li>
+                            <li><a href="/support/study/">Пройти обучение</a></li>
+                            <li><a href="/subscribe/">Подписаться на новости</a></li>
+                            <li><a href="/projects/assemblyorg/">Найти подрядчика</a></li>
+                        </ul>
+                        <div class="podmenu_header">Поработать</div>
+                        <ul>
+                            <li><a href="/about/vacancy/">Устроиться к вам на работу</a></li>
+                        </ul>
+                        <div class="podmenu_header">Отзывы</div>
+                        <ul>
+                            <li><a href="/feedback/?subject=thanks">Поблагодарить</a></li>
+                            <li><a href="/feedback/?subject=complaint">Пожаловаться</a></li>
+                            <li><a href="/feedback/?subject=suggestion">Предложить идею!</a></li>
+                        </ul>
+					</div>
+				</li>
+			</ul><!-- /noindex -->
+            <div class="head_search"> 
+            	<input name="" type="image" class="head_search_button" src="/bld/images/head_search_button.png" title="Найти" />
+           	  	<input name="" type="text" class="head_search_text" value="Поиск по сайту" onfocus="if (this.value=='Поиск по сайту') this.value='' " onblur="if (this.value==''){this.value='Поиск по сайту'}" />
+            </div>
+            <div class="head_phone">
+            	<a href="mailto:info@bolid.ru" class="link_email"><img src="/bld/images/px.gif" alt="" title="Написать нам" /></a><a href="tel:+74957757155" class="link_phone">+7 (495) 775-71-55</a>
+            </div>
+            <div class="fixed_button">
+                <div class="fixed_button_center">
+        	        <div class="button_right_grey">
+                        <a class="button_style_grey" href="https://partners.bolid.ru" >
+                            <span>партнерский раздел</span>
+                        </a>
+                    </div>
+        	        <div class="button_right_green">
+                        <div class="button_style_green">
+                            <span>основной сайт</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="head_bottom">
+            	<a href="/" class="head_logo"><img src="/bld/images/logo.png " alt="" title="на главную страницу" />
+</a>
+        
+            <!-- noindex --><ul class='gead_menu gead_menu_width1'><li class='menu_border_none'><a href='/about/' class='head_menu_link'><span>О компании</span></a><div class='head_podmenu'>
+	<div class='head_podmenu_left'>
+		<ul class='head_podmenu_link'>
+			<li class='active'><a href='/about/'>О компании</a></li>
+			<li class='active'><a href='/about/contacts/'>Контакты</a></li>
+			<li class='active'><a href='/about/news/'>Новости</a></li>
+			<li class='active'><a href='/about/events/'>Календарь событий</a></li>
+			<li class='active'><a href='/about/vacancy/'>Карьера, вакансии</a></li>
+			<li class='active'><a href='/about/awards/'>Награды</a></li>
+			<li class='active'><a href='/about/history/'>История и факты</a></li>
+			<li class='active'><a href='/about/factory/'>Производство</a></li>
+			<li class='active'><a href='/about/branding/'>Товарные знаки</a></li>
+		</ul>
+	</div>
+</div></li><li><a href='/production/' class='head_menu_link'><span>Продукция</span></a><div class='head_podmenu'>
+	<div class='head_podmenu_left'>
+		<ul class='head_podmenu_link'>
+		    <li class='active'><a href='/production/guide/'>Алфавитный указатель</a></li>
+			<li class='active'>
+				<a href="/production/fire-detection-alarm-sys/">Пожарная сигнализация (СПС)</a>
+			</li>
+			<li class='active'>
+				<a href="/production/voice-alarm-systems/">Оповещение о пожаре (СОУЭ)</a>
+			</li>
+			<li class='active'>
+				<a href="/production/fire-extinguishing-systems/">Установки пожаротушения (АУП)</a>
+			</li>
+			<li class='active'>
+				<a href="/production/smoke-control-system/">Противодымная вентиляция (СПДВ)</a>
+			</li>
+			<li class='active'>
+				<a href="/production/ex-hazardous-area-fes-eq/">СПА для взрывоопасных зон</a>
+			</li>
+			<li class='active'>
+				<a href="/production/safe-security-system/">Охранная сигнализация (СОС)</a>
+			</li>
+			<li class='active'>
+				<a href="/production/terrorist-threat-pava/">Оповещение при УСТА </a>
+			</li>
+			<li class='active'>
+				<a href="/production/access-control-system/">Контроль и управление доступом (СКУД)</a>
+			</li>
+		</ul>
+	</div>
+	<div class='head_podmenu_right'>
+		<ul class='head_podmenu_link'>
+			<li class='active'><a href='/production/urv1c/'>СКУД и УРВ для 1С:Предприятие 8</a>
+			<li class='active'><a href='/production/cctv/'>Видеонаблюдение</a>
+			<li class='active'>
+				<a href="/production/networked-security-systems/">Средства централизованной охраны </a>
+			</li>
+			<li class='active'>
+				<a href="/production/antares-wireless-system/">Беспроводная сигнализация Антарес</a>
+			</li>
+			<li class='active'>
+				<a href="/production/process-signalling/">Технологическая сигнализация (ТС)</a>
+			</li>
+			<li class='active'>
+				<a href="/production/sss-com-channel-equipment/">Каналообразующее оборудование</a>
+			</li>
+			<li class='active'>
+				<a href="/production/amrs/">Контроль и учёт энергоресурсов (АСКУЭ)</a>
+			</li>
+			<li class='active'>
+				<a href="/production/building-auto-facilities/">Средства автоматизации и диспетчеризации</a>
+			</li>
+			<li class='active'><a href='/production/reserve/'>Резервированные источники питания (РИП)</a>
+			<li class='active'><a href='/production/archive/'>Снято с производства</a></li>
+		</ul>
+	</div>
+</div></li><li class='active'><a href='/projects/' class='head_menu_link'><span>Проекты и решения</span></a><div class='head_podmenu'>
+	<div class='head_podmenu_left'>
+		<ul class='head_podmenu_link'>
+			<li class='active'><a href='/projects/iso-orion/'>ИСО Орион</a>
+				<ul>
+					<li><a href='/projects/iso-orion/fire-automatic/'>Системы пожарной автоматики</a></li>
+					<li><a href='/projects/iso-orion/safety-and-security/'>Системы охраны и безопасности</a></li>
+<!--					<li><a href='/projects/iso-orion/ps/'>Пожарная сигнализация</a></li>
+					<li><a href='/projects/iso-orion/evacuation/'>Оповещение и управление эвакуацией</a></li>
+					<li><a href='/projects/iso-orion/automatic/'>Автоматика пожаротушения</a></li>
+					<li><a href='/projects/iso-orion/automatic-smoke/'>Автоматика противодымной вентиляции</a></li>
+					<li><a href='/projects/iso-orion/os/'>Охранная сигнализация</a></li>
+					<li><a href='/projects/iso-orion/access-control/'>Контроль и управление доступом</a></li>
+					<li><a href='/projects/iso-orion/video/'>Видеонаблюдение</a></li>
+					<li><a href='/projects/iso-orion/communication-channels/'>Организация каналов связи</a></li> -->
+				</ul>
+			</li>
+			<li class='active'><a href='/projects/automation-and-dispatching/'>Автоматизация и диспетчеризация</a>
+				<ul>
+					<li><a href='/projects/automation-and-dispatching/m3000-insat/'>Диспетчеризации на базе "М3000-Т Инсат"</a></li> 
+					<li><a href='/projects/automation-and-dispatching/fans/'>Вытяжные установки и вентиляторы</a></li>
+					<li><a href='/projects/automation-and-dispatching/drainage/'>Дренажно-канализационная система</a></li>
+					<li><a href='/projects/automation-and-dispatching/water-clean/'>Водоподготовка и водоочистка</a></li>
+					<li><a href='/projects/automation-and-dispatching/hot-water/'>Отопление и горячее водоснабжение</a></li>
+					<li><a href='/projects/automation-and-dispatching/ventilation/'>Вентиляция и центральное кондиционирование</a></li>
+					<li><a href='/projects/automation-and-dispatching/lighting/'>Управление освещением</a></li>
+<!--					<li><a href='/projects/automation-and-dispatching/voltages-currents/'>Мониторинг питающих напряжений и токов</a></li> -->
+					<li class='menu_link_all'><a href='/projects/automation-and-dispatching/'>Все разделы</a></li>
+				</ul>
+			</li>
+		</ul>
+	</div>
+	<div class='head_podmenu_right'>
+		<ul class='head_podmenu_link'>
+			<li class='active'><a href='/projects/centralized-security/'>Централизованная пультовая охрана</a><br /></li>
+			<li class='active'><a href='/projects/resource/'>АСКУЭ Ресурс</a><br /><br /></li>
+        
+			<li class='active'><a href='/projects/assemblyorg/'>Проектно-монтажные организации</a></li>
+			<li class='active'><a href='/projects/projectsview/'>Внедренные проекты</a>
+                <ul>
+                    <li><a href='/projects/projectsview/projectsinmap/'>Объекты на карте</a></li>
+                </ul>
+            </li>
+			<li class='active'><a href='/projects/bolidcad/'>Автоматизация проектирования BolidCAD</a>
+		</ul>
+	</div>
+</div></li><li class='menu_level2 menu_border_none2'><a href='/support/' class='head_menu_link'><span>Поддержка</span></a><div class='head_podmenu'>
+	<div class='head_podmenu_left'>
+		<ul class='head_podmenu_link'>
+			<li class='active'><a href='/support/feedback/'>Обратиться в техподдержку</a></li>
+			<li class='active'><a href='/support/faq/'>Часто задаваемые вопросы (FAQ)</a></li>
+			<li class='active'><a href='https://partners.bolid.ru/forum/'>Форум</a></li>
+			<li class='active'><a href='/support/study/'>Обучение</a>
+				<ul>
+					<li><a href='/support/study/seminars/'>Семинары Болид</a></li>
+					<li><a href='/support/study/online-workshops/'>Онлайн-практикумы Болид</a></li>
+					<li><a href='/support/study/seminars-spb/'>Семинары и курсы авторизованных учебных центров</a></li>
+					<li><a href='/support/study/webinars/'>Видеоматериалы и записи вебинаров</a></li>
+				</ul>
+			</li>
+			<li class='active'><a href='/support/remont/'>Информация по ремонту изделий</a></li>
+			<!--<li class='active'><a href='/support/ftp/'>Работа с FTP-сервером</a></li>-->
+			<li class='active'><a href='/support/mobile-catalogue/'>Мобильный каталог продукции</a>
+                <ul>
+                <!--<li style="padding:0"><a href="https://play.google.com/store/apps/details?id=com.bolid.bolidproductcatalogue" target="_blank" title="Мобильный каталог продукции Болид в Google Play"><img alt="Загрузите на Google Play" src="/bld/images/googleplay188.png" style="padding:10px 0 0 0" /></a></li>-->
+                <li style="padding:0"><a href="https://www.rustore.ru/catalog/app/com.bolid.bolidproductcatalogue" target="_blank" title="Мобильный каталог продукции Болид в RuStore"><img alt="Загрузите в RuStore" src="/bld/images/rustore.svg" style="padding:10px 0 0 0; width:189px" /></a></li>
+                <li style="padding:0"><a href="https://appgallery.huawei.com/#/app/C108465987" target="_blank" title="Мобильный каталог продукции Болид в AppGallery"><img alt="Загрузите в AppGallery" src="/bld/images/app gallery.svg" style="padding:10px 0 0 0; width:189px" /></a></li>
+                <li style="padding:0"><a href="https://itunes.apple.com/us/app/bolid-katalog-produkcii/id1183327483?l=ru&ls=1&mt=8" target="_blank" title="Мобильный каталог продукции Болид в App Store"><img alt="Загрузите в App Store" src="/bld/images/appstore188.png" style="padding:10px 0 0 0" /></a></li>
+                </ul>
+            </li>
+		</ul>
+	</div>
+	<div class='head_podmenu_right'>
+		<ul class='head_podmenu_link'>
+			<li class='active'><a href='/support/download/'>Скачать</a>
+				<ul>
+					<li><a href='/support/download/?groupsID=2'>Сертификаты</a></li>
+					<li><a href='/support/download/?groupsID=3'>Дистрибутивы</a></li>
+					<li><a href='/support/download/?groupsID=5'>Прошивки</a></li>
+					<li><a href='/support/download/?groupsID=4'>Документация</a></li>
+					<li><a href='/support/download/?groupsID=9'>Схемы и настройки</a></li>
+					<li><a href='/support/download/?groupsID=11'>BIM-модели</a></li>
+					<li><a href='/support/download/?groupsID=10'>English versions</a></li>
+				</ul>
+            </li>
+			<li class='active'><a href='/support/catalogs/'>Каталоги и буклеты</a></li>
+			<li class='active'><a href='/support/articles/'>Статьи и презентации</a></li>
+			<li class='active'><a href='/support/typical-projects/'>Типовые проекты</a>
+			<li class='active'><a href='/support/standarts/'>Нормативная документация</a>
+				<ul>
+					<li><a href='/support/standarts/norm-doc-fire/'>Для противопожарных систем</a></li>
+					<li><a href='/support/standarts/norm-doc-protect/'>Для охранных систем</a></li>
+					<li><a href='/support/standarts/norm-doc-disp/'>Для информационных и инженерных систем</a></li>
+					<li><a href='/support/standarts/norm-doc/'>Общая документация</a></li>
+					<li><a href='/support/standarts/explosion-proof/'>Для взрывозащищенных систем</a></li>
+				</ul>
+			</li>
+		</ul>
+	</div>
+</div></li><li class='menu_level2'><a href='/sale/' class='head_menu_link'><span>Где купить</span></a><div class='head_podmenu'>
+	<div class='head_podmenu_left'>
+		<ul class='head_podmenu_link'>
+			<li class='active'><a href='/sale/dilers/'>Дилеры и представители</a></li>
+			<li class='active'><a href='https://shop.bolid.ru'>Интернет-магазин</a></li>
+		</ul>
+	</div>
+</div></li><li class='menu_level2'><a href='/about/contacts/' class='head_menu_link'><span>Контакты</span></a></li></ul><!-- /noindex -->                    </div>
+    </div>
+</div>
+<div class="crubs_bg"><div class="crubs"><a href="#" class="open_left_menu"><img src="/bld/images/menu_icon.png" alt="" title="меню" /></a><a href="/" class="home"><img src="/bld/images/home_icon.png" alt="" title="на главную страницу" /></a><a href="/projects/">Проекты и решения</a><a href="/projects/iso-orion/">ИСО Орион</a><a href="/projects/iso-orion/safety-and-security/">Системы охраны и безопасности</a><span><span>Контроль и управление доступом</span></span></div></div><div class="content_inner">
+    <div class='cont_inner_left'>
+	<!-- noindex --><div class='menu_left_box'><div class='menu_left_header'><h2>Проекты и решения</h2></div><ul class='menu_left'><li class='active'><a href='/projects/iso-orion/'>ИСО Орион</a><ul style='display: block;'><li><a href='/projects/iso-orion/fire-automatic/'>Системы пожарной автоматики</a></li><li class='active'><a href='/projects/iso-orion/safety-and-security/'>Системы охраны и безопасности</a><ul style='display: block;'><li><a href='/projects/iso-orion/safety-and-security/os/'>Охранная сигнализация</a></li><li><a href='/projects/iso-orion/safety-and-security/antiterror/'>СОУЭ &quot;Антитеррор&quot;</a></li><li class='active'><a href='/projects/iso-orion/safety-and-security/access-control/' class='m_link_3'>Контроль и управление доступом</a></li><li><a href='/projects/iso-orion/safety-and-security/video/'>Видеонаблюдение</a></li><li><a href='/projects/iso-orion/safety-and-security/communication-channels/'>Каналы связи</a></li></ul></li></ul></li><li><a href='/projects/automation-and-dispatching/'>Автоматизация и диспетчеризация</a></li><li><a href='/projects/centralized-security/'>Централизованная пультовая охрана</a></li><li><a href='/projects/resource/'>АСКУЭ Ресурс</a></li><li><a href='/projects/assemblyorg/'>Проектно-монтажные организации</a></li><li><a href='/projects/projectsview/'>Внедренные проекты</a></li><li><a href='/projects/bolidcad/'>Автоматизация проектирования BolidCAD</a></li></ul></div><!-- /noindex -->    	<div class="baner_box"><a href="https://bolid.ru/about/news/2026/04/16/news_1813.html" title="Радиоканал BOLID - основа успешных проектов"><img src="/files/483/653/Konkurs_radiokanal.jpg" alt="Радиоканал BOLID - основа успешных проектов" /></a></div>
+<div class="baner_box"><a href="https://bolid.ru/about/news/2026/07/06/news_1842.html" title="Как проектировать СОУЭ по-новому: ключевые изменения в СП 3, СП 484 и СП 6" target="_blank"><img src="/files/483/653/vebinar_SOUE_po_SP.jpg" alt="Как проектировать СОУЭ по-новому: ключевые изменения в СП 3, СП 484 и СП 6" /></a></div>
+<div class="baner_box"><a href="https://bolid.ru/about/news/2025/09/16/news_1773.html" title="Рекомендации по построению систем пожарной автоматики в соответствии с СП 484.1311500.2020 изм.1"><img src="/files/483/653/sp484_1.jpg" alt="Рекомендации по построению систем пожарной автоматики в соответствии с СП 484.1311500.2020 изм.1" /></a></div>
+<div class="baner_box"><a href="https://bolid.ru/projects/bolidcad/" title="Автоматизация проектирования BolidCAD"><img src="/files/483/653/Bcad.png" alt="Автоматизация проектирования BolidCAD" /></a></div>
+<div class="baner_box"><a href="https://bolid.ru/download/reestr_minpromtorg.pdf" title="Оборудование Болид в Едином реестре российской радиоэлектронной продукции"><img src="/files/483/653/rosreestr.png" alt="Оборудование Болид в Едином реестре российской радиоэлектронной продукции" /></a></div>
+    	</div>
+<!-- сontent -->
+    <div class="cont_inner_right">
+    	<h1>Контроль и управление доступом</h1>
+                        		<script type='text/javascript'>
+$(document).ready(function() {
+    var url = window.location.href;
+    var fragment = url.split('#');
+    if (fragment.length > 1){
+        if ($.inArray(fragment[1], ['tproj', 'art', 'buklet', 'objects']) >= 0 || fragment[1].search(/^descr\d\d?$/) == 0){
+            if ($('#'+fragment[1]).length > 0){
+                $('.tabs_button li').eq($('#'+fragment[1]).index('.tabs_content')).children('a').trigger('click');
+            }
+        }
+    }
+    $('body,html').animate({scrollTop:0},800);
+    
+    if ($('a[name=' + fragment[1] + ']').length > 0){
+        const pblock = $('a[name=' + fragment[1] + ']').parent(".invisible").prev();
+        if (pblock.hasClass('open_next_div')){
+            pblock.trigger('click');
+        }
+        $("body,html").animate({"scrollTop": $('a[name=' + fragment[1] + ']').offset().top},1000);
+    }
+});
+</script><div class="html_content"><p><img alt="Контроль и управление доступом" src="/pictures/ktr_skud.jpg" align="right" title="Контроль и управление доступом" /></p>
+<p>Система контроля и управления доступом (СКУД) &mdash; это совокупность программных и технических средств, а также организационно-методических мероприятий, с помощью которых решается задача контроля и управления посещением охраняемого объекта.</p>
+
+<p>Современные системы контроля доступа призваны решать <strong>три основные задачи</strong>:</p>
+
+<ul>
+	<li><strong>Организация контроля перемещения персонала.</strong><br />
+	Правильная организация труда. Каждому пользователю достаточно выдать один ключ (&ldquo;Touch Memory&rdquo; или карту &laquo;Proximity&raquo;) для его идентификации системой охраны объекта. Исключение возможности праздного шатания сотрудников.</li>
+	<li><strong>Организация учета.</strong><br />
+	Создание системы учета рабочего времени (на основе анализа времени прихода/ухода сотрудника с территории предприятия или рабочего места). Контроль места нахождения сотрудника на объекте с точностью до зоны доступа.</li>
+	<li><strong>Организация охраны предприятия.</strong><br />
+	Интеграция СКД с системой охранно-пожарной сигнализации для комплексного решения задач безопасности. Обеспечение реакции охранной составляющей системы на попытки несанкционированного доступа, взлома дверей и т.д. Возможность автоматической постановки/снятия с охраны помещений по факту прохода в зону доступа сотрудника. Предоставление свободного доступа в случае возникновения пожара.</li>
+</ul></div><br /><br /><div class="clear"></div>    <div class="tabs_box" data-specs="5">
+        <ul class="tabs_button">
+            <li class="active"><a href="#">Описание</a></li><li><a href="#">Типовые проекты</a></li><li><a href="#">Статьи</a></li><li><a href="#">Буклеты</a></li>        </ul>
+        <div class="tabs_content active" id="descr0" data-r="1">
+            <div><a href="#" class="open_next_div h4"><b>Термины и определения</b></a>
+ <div class="invisible">
+
+<ul>
+	<li><strong>Контроллер доступа</strong> – это устройство, предназначенное для управления доступом через контролируемые точки доступа путём анализа считанных с помощью считывателей идентификаторов пользователей (проверки прав). Контроллеры доступа могут сами принимать решения предоставлять или не предоставлять доступ в случае, если идентификаторы пользователей хранятся в памяти контроллера (в таком случае говорят, что используется локальный доступ). Также идентификаторы пользователей могут быть записаны только в сетевом контроллере (в базе данных программного обеспечения). В этом случае контроллер доступа выполняет функции ретранслятора – отправляет код сетевому контроллеру и получает от него решение о предоставлении или не предоставлении доступа (в таком случае говорят о централизованном доступе). Контроллеры доступа управляют преграждающими устройствами с помощью контактов реле;
+</li>
+	<li><strong>Идентификаторы</strong> – уникальные  признаки  пользователей  СКУД. Идентификатором  может  быть электронный ключ Touch Memory, бесконтактная Proxy-карта, радио-брелок, PIN-код, биометрические данные (отпечаток пальца, ладони, рисунок радужной оболочки или сетчатки глаза, геометрические характеристики лица и т.п.). В СКУД каждому идентификатору присваиваются определённые полномочия, в соответствие с которыми контроллерами доступа разрешается или запрещается проход;
+</li>
+	<li><strong>Считыватели</strong> –устройства, предназначенные для считывания кода идентификатора пользователя и передачи его контроллеру доступа;</li>
+	<li><strong>Точка доступа </strong>– логический объект СКУД, фактически представляет собой физическую преграду, оборудованную контроллером доступа и считывателем. Точкой доступа может являться дверь, калитка, турникет, шлагбаум, шлюз, и т.п. Точки доступа, могут работать в двух режимах: с контролем и без контроля направления прохода. Точки доступа с контролем направления прохода могут быть как двунаправленными (оборудованными двумя считывателями), так и однонаправленными (с одним считывателем, без возможности прохода в обратном направлении). Выход через точки доступа без контроля направления прохода чаще всего осуществляется по кнопке.
+</li>
+	<li><strong>Зона доступа</strong> – логический объект СКУД. Зоны доступа – это участки, на которые разбита территория охраняемого предприятия. На границах зон доступа всегда располагаются точки доступа с направлением прохода. Зоны доступа настраиваются для точек доступа в случае, если в системе используются такие функции, как расчёт рабочего времени и запрет повторного прохода (правило antipassback);
+</li>
+	<li><strong>Уровень доступа</strong> –  индивидуальные права доступа, которые определяют правила прохода через точки и присутствия в зонах доступа, назначенные идентификатору пользователя. На основе этих прав контроллеры доступа (или сетевые контроллеры) принимают решение о предоставлении или не предоставлении доступа;</li>
+	<li><strong>Окна времени</strong> – совокупность временных интервалов, в течение которых разрешён проход. Временные интервалы могут устанавливаться для каждой точки или зоны доступа индивидуально; </li>
+	<li><strong>Программное обеспечение</strong> –  компонент системы контроля и управления доступом. С помощью программного обеспечения производится конфигурирование контроллеров СКУД, в том числе и прописывание в них идентификаторов пользователей, уровней доступа и окон времени. Также программное обеспечение используется для реализации таких дополнительных  функций, как ретрансляция событий о проходах для реализации запрета повторного прохода, мониторинг в режиме реального времени за сотрудниками и посетителями охраняемого объекта, протоколирование (и накопление в базе данных системы) событий СКУД,  учёт отработанного времени сотрудниками объекта, построение различных отчётов по событиям СКУД. 
+</li>
+</ul>
+</div><br />
+<a href="#" class="open_next_div h4"><b>Типовые режимы работы СКУД</b></a>
+ <div class="invisible">
+
+<p><b>Стандартный режим прохода.</b>У каждой точки доступа на предприятии, подлежащей контролю, устанавливается контроллер доступа и считывающие устройства. Для того чтобы сотрудники имели возможность прохода через точки доступа, каждому из них выдаётся уникальный идентификатор пользователя, также в качестве идентификатора может выступать биометрическая информация. Идентификатор заранее заносится в память контроллеров доступа или сетевого контроллера, где ему назначаются уровни доступа. Если система управляется программным обеспечением (АРМ), то обычно в базу данных АРМа также заносится часть персональных данных сотрудника. При предъявлении идентификатора прибор или сетевой контроллер принимают решение о предоставлении или непредоставлении доступа сотруднику. Все факты проходов через точки доступа, а также связанные с ними события сохраняются в памяти контроллеров доступа, а также предаются на ПК и заносятся в базу данных АРМа. Впоследствии на основе этих событий можно получить разнообразные отчёты, рассчитывать отработанное сотрудниками время и т. п.
+</p>
+
+<p><b>Запрет повторного прохода</b> (правило <b>antipassback</b>) используется для того, чтобы одним идентификатором нельзя было воспользоваться повторно для входа в какую-либо зону доступа, предварительно не выйдя из неё. Реакция контроллера доступа на нарушение правила antipassback зависит от установленного режима antipassback для уровня доступа рассматриваемого идентификатора. Может использоваться один из следующих режимов:
+</p>
+
+<ul>
+	<li>Строгий — система запрещает повторный проход в зону доступа вплоть до выхода;</li>
+	<li>Временной — в течение указанного времени система запрещает повторный проход в зону доступа вплоть до выхода;</li>
+	<li>Мягкий — система не запретит доступ, но в журнале событий будет зафиксирован факт нарушения правила antipassback.</li>
+</ul>
+
+<p>Правило запрета повторного прохода может использоваться только для дверей с контролем направления прохода. Поддерживается только контроллером «С2000-2».</p>
+<p><b>Доступ по правилу двух (или более) лиц. </b>Для контроля доступа  в  зоны  доступа  с  повышенными  требованиями безопасности может использоваться режим прохода по «правилу двух (трёх) лиц», имеющих согласованные уровни доступа. При поднесении первого идентификатора контроллер доступа переходит в режим ожидания второго идентификатора. Если предъявленный после этого ключ имеет несогласованный уровень доступа, то контроллер запретит проход. Если же уровень доступа будет согласованный, доступ будет предоставлен (в случае использования доступа по правилу трёх лиц эта процедура повторится и для третьего ключа). Такой режим прохода является параметром доступа для идентификатора и настраивается независимо для каждого направления прохода (для каждого считывателя) в уровне доступа. Данная функция поддерживается только контроллером «С2000-2».
+</p>
+
+<p><b>Доступ с подтверждением.</b> Если предполагается вход в охраняемую зону доступа не всех лиц, участвующих в процедуре доступа по правилу двух (трёх) лиц» (например, сотрудник охраны подтверждает доступ другого служащего), то для уровня доступа таких лиц устанавливается режим прохода «Подтверждающий». Самостоятельный доступ по ключу с таким режимом прохода невозможен, а при проходе по правилу двух (трёх) лиц по такому ключу не сформируются сообщения «Доступ предоставлен» и «Проход». Данная функция поддерживается только контроллером «С2000-2». В приборах «С2000-2», начиная с версии 2.0х, также поддерживается возможность организации подтверждения не только дополнительным идентификатором, но и специальной кнопкой. Начиная с версии 2.50, в подтверждение, запрет и разрешение доступа может быть получено по интерфейсу RS-485 (например, от системы распознавания лиц). Необходимость подтверждения можно отключать при нарушении связи с ПО.
+</p>
+
+<p><b>Двойная идентификация.</b>Каждый из считывателей контроллера может работать в режиме, когда для идентификации требуется предъявление двух идентификаторов (например, Proxy-карта и PIN-код). Данный режим может быть включен независимо для каждого считывателя. При двойной идентификации процедура предоставления доступа начинается с предоставления основного кода (первого идентификатора). Если ключ опознан и нет нарушений режима доступа, контроллер переходит в режим ожидания дополнительного кода. Если будет предъявлен дополнительный код, то процедура идентификации считается успешно завершённой. В качестве считывателей для этого режима доступа рекомендуем использовать «Proxy-KeyAH», «Proxy-KeyAV», «ProxyKey-4E» (для карт EM-Marine), «Proxy-KeyMH», «Proxy-KeyMV», «ProxyKey-4M» (для карт Mifare).
+Также прибор может быть временно переведен в режим «Открытого» или «Закрытого» доступа.
+
+
+</p>
+<p><b>Доступ под принуждением. </b>Существует возможность предупредить охрану объекта о том, что доступ или управление взятием/снятием осуществляется под принуждением. Для этого пользователь вместо обычного идентификатора предъявляет на считывателе «Код принуждения». При этом формируется тревожное сообщение, но в остальном использование такого идентификатора не отличается от обычного. Существуют два способа предъявления «Кода принуждения». При первом способе пользователю вместо одного идентификатора выдаются два. В обычном режиме используется первый идентификатор, а под принуждением – второй. Если используется двойная идентификация, то можно использовать второй способ предъявить «Код принуждения». Для этого основному коду пользователя помимо обычного дополнительного кода добавляется еще второй специальный «Дополнительный код принуждения». Чаще всего при двойной идентификации в качестве дополнительного кода ключа используется PIN-код. Поэтому пользователю достаточно иметь единственный основной идентификатор и помнить два PIN-кода – обычный и код принуждения.
+
+</p>
+<p><b>Закрытый режим доступа. </b>В этом случае запрещены все виды доступа через управляемую точку. Прибор может быть переведен в этот режим централизованной командой по RS-485 интерфейсу, по факту предъявления ключа, имеющего тип «Закрывающий», либо при взятии под охрану блокирующих доступ ШС. Режим может быть использован для временного блокирования службой безопасности доступа в определенные помещения объекта.
+
+
+</p>
+
+<p><b>Открытый режим доступа. </b>Через  управляемую точку производится свободный проход без предъявления идентификаторов. В режиме «Доступ открыт» контроллер выдает открывающее воздействие на соответствующее реле постоянно (реле данного направления либо непрерывно включено, либо непрерывно выключено). Прибор может быть переведен в этот режим централизованной командой по RS-485 интерфейсу, по факту предъявления ключа, имеющего тип «Открывающий». В приборах «С2000-2», начиная с версии 2.0х, введена возможность полноценного открытия свободного доступа при использовании электромеханических защёлок, которые открываются коротким импульсом и переходят в состояние «закрыто» только после открывания и последующего закрывания двери. В этом случае, при включении режима «Доступ открыт», реле будет включаться кратковременно (на тоже время, что и при предоставлении доступа) при каждом закрытии двери и замок будет все время открыт. Также новое исполнение приборов «С2000-2» может быть переведено в режим открытого доступа по внешнему релейному сигналу, фиксируемому ШС прибора. 
+
+
+</p>
+
+<p>В приборе «С2000-2» и блоке «С2000-4» настраиваются следующие важные параметры:</p>
+
+<ul>
+	<li>Вид интерфейса подключенных считывателей — Touch Memory, Wiegand, Aba Track. Данный параметр отвечает за способ передачи кода считанного идентификатора в контроллер. </li>
+	<li>Датчик прохода — параметр указывает на то, что в контроллере используется датчик прохода. Основное назначение датчика - формирование сообщения «Проход» при срабатывании этой цепи после предоставления доступа. Наличие события «Проход» необходимо для реализации функции antipassback и для корректной работы функции «Учет рабочего времени» в АРМ;
+</li>
+	<li>Контроль блокировки двери — при открывании двери при проходе на время, превышающее «Тайм-аут блокировки»  формируется  тревожное  сообщение «Дверь заблокирована»;
+</li>
+	<li>Контроль взлома — при включении этого параметра при открывании двери без предоставления доступа формируется тревожное сообщение «Дверь взломана»;
+</li>
+	<li>Номер зоны доступа — от 0 до 65535. Номер зоны доступа, вход в которую контролируется данным считывателем  (65535 —  номер  зоны  доступа  не определён — для проходных дверей);
+</li>
+	<li>Выключить  при  открывании  двери —  досрочное прерывание «открывающей» программы реле при открывании двери (реле отключается после срабатывания датчика прохода). Данную функцию целесообразно включать при использовании электромеханических замков (на которые нет смысла подавать питание, когда дверь уже открыли);
+</li>
+	<li>Выключить при закрытии двери —досрочное прерывание «открывающей» программы реле после закрывания двери (реле отключается после восстановления датчика прохода). Целесообразно включать при использовании турникета, когда после проворота турникета можно начинать новую процедуру предоставления доступа. При использовании шлюза данный параметр считается включённым всегда, так как при выходе из шлюза в него нельзя зайти повторно без поднесения идентификатора, а выйти изнутри можно только после нажатия на кнопку выхода;
+</li>
+	<li>Реле  контроллеров  доступа  могут  работать  как на замыкание, так и на размыкание. Тактика работы реле выбирается в зависимости от используемого запорного механизма.</li>
+</ul>
+</div><br />
+
+
+<a href="#" class="open_next_div h4"><b>Типовые структурные решения СКУД</b></a>
+ <div class="invisible">
+
+
+<a href="#" class="open_next_div ul_li">Автономные решения</a>
+ <div class="invisible">
+
+<p>Для организации одной или нескольких автономных точек доступа на объекте в ИСО «Орион» можно применять специализированный контроллер доступа «С2000-2», приёмно-контрольный прибор «С2000-4» с функционалом контроля доступа и биометрические контроллеры доступа «С2000-BIOAccess-MA300», «С2000-BIOAccess-F22»,  «С2000-BIOAccess-SB101TC», «С2000-BioAccess-SF10», «С2000-BioAccess-SF10T», «С2000-BioAccess-SF6P». Контроллер доступа «С2000-2» может применяться для организации двунаправленных и однонаправленных  точек  доступа  с  контролем и без контроля направления прохода. Для точек доступа, организованных с помощью «С2000-2», можно применять правило antipassback, использовать доступ с подтверждением или по правилу двух (или более) лиц. Приёмно-контрольный блок с функционалом контроля доступа «С2000-4» и биометрические контроллеры доступа позволяют организовать однонаправленную точку доступа с контролем  или без контроля направления прохода.
+
+</p>
+</div><br />
+
+<a href="#" class="open_next_div ul_li">Контроллер доступа «С2000-2»</a>
+ <div class="invisible">
+
+<p>Контроллер доступа «С2000-2» имеет возможность работать в нескольких режимах: «две двери на вход», «одна дверь на вход/выход», «турникет», «шлагбаум», «шлюз». В памяти контроллера могут храниться 32768 идентификаторов пользователей; 32768 событий в случае отсутствия связи с сетевым контроллером, 100 временных окон и 100 уровней доступа. Логика работы контроллера зависит от выбранного режима работы. Также у «С2000-2» имеются два шлейфа сигнализации, к которым можно подключить контактные охранные извещатели, сигналы перевода контроллера в режим открытого доступа, сигналы разрешения считывания идентификаторов. В контроллере можно настроить функцию блокировки двери в случае, если какие-либо охранных шлейфов находятся под охраной. Управлять взятием и снятием шлейфов можно с того же считывателя и тем же идентификатором, которым производится управление СКУД. Для обеспечения возможности предоставления доступа широкому кругу лиц, идентификаторы которых затруднительно или невозможно занести в память контроллера (например, их слишком много), при условии, что код всех этих идентификаторов удовлетворяет некоторому известному правилу в «С2000-2» реализованы шаблоны доступа.
+
+
+
+</p>
+
+<h6>Режимы работы «С2000-2»</h6>
+
+<b>Две двери на вход</b>
+
+<p><a href="/pictures/ktr_45_.png" rel="lightbox" title="Режим работы «Две двери на вход»"><img alt="Режим работы «Две двери на вход»" src="/pictures/ktr_45s.png" title="Режим работы «Две двери на вход»" /></a></p>
+
+<p>В этом режиме контроллер управляет доступом через две независимые точки доступа, причем предоставление доступа в одном направлении (вход) требует предъявления идентификаторов, а для предоставления доступа в обратном направлении нажимается кнопка «ВЫХОД».</p>
+<p>Для каждого считывателя можно настроить двойную идентификацию, доступ по правилу двух (или более) лиц, доступ с подтверждением. Оба считывателя в данном режиме работы прибора работают независимо друг от друга. Т.е. при открытии свободного доступа (или, наоборот, закрытии доступа) на одном считывателе, второй будет функционировать в дежурном режиме, пока на него тоже не подадут соответствующую команду. В общем случае, в таком режиме работы для дверей нельзя задействовать правило antipassback (так как двери не являются в этом случае точками доступа с контролем направления прохода). Однако, если кнопка выход для одной из точек доступа использоваться не будет, для нее может быть настроен режим antipassback.
+
+</p>
+
+<b>Одна дверь на вход/выход</b>
+
+<p><a href="/pictures/ktr_46_.png" rel="lightbox" title=" Режим работы «Одна дверь на вход/выход»"><img alt="Режим работы «Одна дверь на вход/выход»" src="/pictures/ktr_46s.png" title="Режим работы «Одна дверь на вход/выход»" /></a></p>
+
+<p>Данный режим предназначен для управления доступом через одну дверь, у которой имеется только одно запорное устройство и которая контролируется одним датчиком прохода (см. рис.). Предоставление доступа в обоих направлениях требует предъявления идентификаторов пользователей. Для предоставления доступа также могут использоваться кнопки выхода (например, для открывания двери с поста охраны). </p>
+
+<p>В этом режиме может использоваться правило antipassback, доступ по правилу двух (или более) лиц, доступ с подтверждением, двойная идентификация. В режиме работы «Одна дверь на вход/выход» при открытии свободного доступа считыватели контроллера работают синхронно — при подаче команды на один считыватель прибора второй считыватель автоматически будет переведён в такой же режим.
+</p>
+<p>Если точка доступа в режиме «Одна дверь на вход/выход» организована на путях эвакуации, то в соответствии с требованиями п.26 Правил противопожарного режима в Российской Федерации замок на двери должен обеспечивать возможность свободного открытия двери без ключа. Для решения этой задачи следует применять устройства дистанционного пуска «УДП-513-3М исп.01» или «УДП-513-3АМ исп.01». Оба УДП имеют НР и НЗ пары сухих контактов для прямого управления замками. При этом «УДП-513-3М исп.01» может дополнительно подключаться в неадресные ШС блоков ИСО «Орион», а «УДП-513-3АМ исп.01» в ДПЛС «С2000-КДЛ» различных исполнений для передачи сигнала о факте срабатывания устройства.
+</p>
+
+
+<b>Турникет</b>
+
+<p>В этом режиме работы контроллер «С2000-2» управляет проходом через электромеханический турникет (см. рис.). Турникеты имеют две цепи управления для каждого направления прохода (обычно эти цепи управления находятся в выносном блоке управления, которым комплектуется турникет). Причём предоставление доступа в каждом из направлений требует предъявления  идентификаторов  пользователей на считывателях, установленных по обе стороны турникета. Для дистанционного предоставления доступа оператором могут использоваться кнопки «Выход». Если необходимо санкционировать доступ и зарегистрировать проход по идентификатору, которому было бы отказано в доступе в нормальном режиме (не активно окно времени, истек срок действия, нарушен antipassback или идентификатор вообще не занесен в память контроллера) к контроллеру может быть подключена дополнительная кнопка «Разрешение». Кнопка «Разрешение» может применяться для всех режимов работы прибора, кроме режима «Шлюз».
+
+</p>
+В режиме «Турникет» может использоваться правило antipassback, двойная идентификация, доступ по правилу двух (или более) лиц, доступ с подтверждением. Оба считывателя в данном режиме работы прибора работают независимо друг от друга. Это означает, что при открытии свободного доступа (или, наоборот, закрытии доступа) на одном считывателе, второй будет функционировать в дежурном режиме, пока на него тоже не подадут соответствующую команду.
+
+</p>
+
+<p><a href="/pictures/ktr_47_.png" rel="lightbox" title="Режим работы «Турникет»"><img alt="Режим работы «Турникет»" src="/pictures/ktr_47s.png" title="Режим работы «Турникет»" /></a></p>
+<b>Турникеты-триподы серии С2000-УТ</b>
+<p>В состав ИСО «Орион» входит собственная линейка «умных» двунаправленных турникетов с функцией «Антипаника», которые включаются в систему «Орион» непосредственно по RS-485 интерфейсу или сети Ethernet. Также возможен автономный режим работы турникетов. Их применение позволяет:</p>
+- Исключить возможность несовместимости считывателей с контролером<br />
+- Исключить ошибки при монтаже<br />
+- Сократить время на монтаж и пусконаладочные работы.<br />
+<p>«С2000-УТ» снабжены считывателями (форматы Em-marin или Mifare) и контроллером доступа «С2000-2». Опционально турникеты укомплектовываются преобразователем интерфейса «С2000-Ethernet» и резервированным источником питания с интерфейсом RS-485 с двумя АКБ 12 В 7 Ач (приобретаются отдельно).</p>
+<img alt="Турникет-трипод «С2000-УТ»" src="/pictures/ktr_turn.png" title="Турникет-трипод «С2000-УТ»" /><br />
+<p><a href="/pictures/ktr_t_tur_1100.png" rel="lightbox" title="Модификации и их отличие"><img alt="Модификации и их отличие" src="/pictures/ktr_t_tur_s.png" title="Аккумуляторы серии Болид"></a></p>
+
+<b>Шлагбаум</b>
+
+<p>В этом режиме контроллер управляет двунаправленным доступом через одну точку доступа с одним преграждающим устройством — шлагбаумом (см. рис.). Первое реле контроллера управляет открытием (подъёмом) шлагбаума, а второе реле управляет закрытием (опусканием) . Обычно реле контроллера подключаются к блоку управления шлагбаумом. Предоставление доступа в обоих направлениях требует предъявления идентификаторов пользователей на считывателях, установленных по обе стороны шлагбаума. Для дистанционного (ручного) управления шлагбаумом могут использоваться кнопки «Въезд» и «Выезд». Датчики проезда автомобиля, помимо регистрации проезда, выполняют функцию защиты от опускания шлагбаума на автомобиль. Пока хотя бы один из датчиков проезда находится в сработавшем состоянии, опускания шлагбаума не будет. По этой причине датчики проезда (обычно используются оптические лучевые датчики) размещаются с обеих сторон шлагбаума с тем расчетом, чтобы любой автомобиль, находящийся под шлагбаумом, приводил к срабатыванию хотя бы одного датчика. Для повышения имитостойкости в шлейфы сигнализации контроллера могут подключаться датчики присутствия автомобиля в зоне считывателя. В этом случае идентификаторы будут восприниматься контроллером только при наличии автомобиля около считывателя. Имеется возможность управления светофорами  посредством  коммутационных  устройств «УК-ВК/06». Для включения/выключения светофоров используются выходы управления светодиодами считывателей. Устройства «УК-ВК/06» могут коммутировать напряжения вплоть до 220 В (переменного тока) и токи до 10А, что позволяет управлять практическими любыми светофорами. 
+</p>
+<p>В режиме работы «Шлагбаум» может использоваться правило antipassback, двойная идентификация, доступ по правилу двух (или более) лиц, доступ с подтверждением. В режиме работы «Шлагбаум» при открытии свободного доступа считыватели контроллера работают синхронно — при подаче команды на один считыватель прибора второй считыватель автоматически будет переведён в такой же режим. При управлении шлагбаумом в качестве идентификаторов можно использовать номера автомобилей, распознанные при помощи специального ПО (подробнее см. раздел «Дополнительные возможности СКУД при использовании ПО» и «Распознавание автомобильных номеров»).
+</p>
+
+<p><a href="/pictures/ktr_48_.png" rel="lightbox" title="Режим работы «Шлагбаум»"><img alt="Режим работы «Шлагбаум»" src="/pictures/ktr_48s.png" title="Режим работы «Шлагбаум»" /></a></p>
+
+<b>Шлюз</b>
+
+<p>В этом режиме контроллер управляет доступом через одну точку доступа, представляющую собой две двери с замкнутым пространством между ними (шлюз), причем обе двери не могут быть открыты одновременно (см. рис.). На входе в шлюз с каждой стороны (вне шлюза) устанавливаются два считывателя. На посту охраны, контролирующем работу шлюза, устанавливается две кнопки «Выход», чтобы охранник мог впустить в шлюз человека без предъявления идентификатора, две кнопки «Подтверждение», чтобы выпустить человека из шлюза, и кнопка «Запрет», для отказа в доступе. Для прохода через первую дверь (вход в шлюз) требуется предъявить идентификатор. Вторая дверь открывается либо автоматически, после закрытия первой двери, либо после нажатия охранником кнопки «Подтверждение» (задается при описании уровня доступа). Если поста охраны не предусмотрено и шлюз функционирует исключительно в автоматическом режиме, то кнопки «Подтверждение» все равно нужно подключить, чтобы у человека была возможность выйти через ту дверь, через которую он зашел, если он передумал или задержался внутри больше отведенного времени. Допустимое время пребывания человека в шлюзе задается параметром «Время на подтверждение доступа». В течение этого времени может быть нажата любая из кнопок «Подтверждение» и откроется соответствующая дверь. Если в течение этого времени не была нажата ни одна из кнопок «Подтверждение», то процедура доступа считается незавершенной, а шлюз свободным. Выпустить человека из шлюза по истечении «Времени на подтверждение доступа» можно только через ту дверь, через которую он зашел, нажав кнопку «Подтверждение» этой двери. С одной стороны, «Время на подтверждение доступа» нужно выбирать достаточным для проведения дополнительной идентификации, с другой стороны, если человек предъявил идентификатор, но не зашел в шлюз, то в течение этого времени не сможет начаться новая процедура доступа. При нажатии на кнопку «ЗАПРЕТ» формируется сообщение «Запрет доступа», никакая дверь не открывается. Выпустить человека из шлюза можно только через ту дверь, через которую он зашел, нажав соответствующую кнопку «ПОДТВЕРЖДЕНИЕ». Если оборудовать шлюз датчиком присутствия и подключить его к входу «BUSY» контроллера, то уже не будет жестких временных рамок – дополнительную идентификацию можно проводить столько, сколько потребуется. Двери обязательно должны быть оборудованы датчиками открывания (параметр «Датчик прохода» считается всегда включенным).  В этом режиме работы может использоваться правило antipassback, двойная идентификация, доступ с подтверждением. В режиме работы «Шлюз» при открытии свободного доступа считыватели контроллера работают синхронно — при подаче команды на один считыватель прибора второй считыватель автоматически будет переведён в такой же режим.
+
+
+
+</p>
+
+<p><a href="/pictures/ktr_49_.png" rel="lightbox" title="Режим работы «Шлюз»"><img alt="Режим работы «Шлюз»" src="/pictures/ktr_49s.png" title="Режим работы «Шлюз»" /></a></p>
+
+<b>Организация сложных точек доступа</b>
+
+<p>При организации сложных точек доступа, если во время доступа через считыватель одного контроллера «С2000-2» вер.2.0х необходимо блокировать доступ через считыватели других таких же контроллеров, их работу можно синхронизировать при помощи сигнала «Busy». В этом случае при предъявлении идентификатора прибор анализирует вход «Busy» и предоставляет доступ, только если вход не активен. С этого момента до регистрации факта прохода контроллер активирует свой выход «Busy», чтобы заблокировать на это время считыватели других контроллеров. Контакт «Busy» является одновременно и входом и выходом прибора. Для синхронизации нескольких «С2000-2» достаточно соединить их контакты «Busy» между собой (а также контакты «GND» если контроллеры питаются от разных источников питания). Кроме того необходимо включить у считывателя параметры «Принимать BUSY» и «Выдавать BUSY», чтобы доступ через данный считыватель блокировался при доступе через считыватели других контроллеров, и наоборот, чтобы при доступе через данный считыватель на время блокировались считыватели других контроллеров. Одновременно сигнал «BUSY» можно использовать для подключения датчика присутствия, если следующую процедуру доступа можно начинать только после освобождения точки доступа.
+</p>
+
+<p><a href="/pictures/ktr_50_.png" rel="lightbox" title="Организация въезда на двухуровневую парковку"><img alt="Организация въезда на двухуровневую парковку" src="/pictures/ktr_50s.png" title="Организация въезда на двухуровневую парковку" /></a></p>
+
+<p>Такая схема может использоваться, например, при оборудовании въезда на двухуровневую парковку (см. рис.). Один прибор управляет шлагбаумом со стороны улицы, а два других управляют шлагбаумами при въезде на первый и второй уровень. Датчики присутствия контролируют наличие автомобиля на пандусе. Чтобы блокировать одновременный въезд автомобиля на пандус с разных уровней необходимо у одного из считывателей каждого контроллера (того, который разрешает въезд на пандус) установить параметры «Выдавать BUSY» и «Принимать BUSY». У тех считывателей, которые контролируют выезд с пандуса, эти параметры должны быть выключены.
+
+</p>
+</div><br />
+
+
+<a href="#" class="open_next_div ul_li">Приёмно-контрольный блок «С2000-4» с функционалом контроля доступа</a>
+ <div class="invisible">
+
+<p>Блок «С2000-4» может управлять доступом через одну точку доступа, причём предоставление доступа в одном направлении требует предъявления идентификаторов пользователей, а для предоставления доступа в обратном направлении нажимается кнопка «Выход» (см. рис.). При использовании функционала контроля доступа в блоке для подключения кнопки выхода и датчика прохода используется первый шлейф, а для управления запорным устройством выделяется первое реле. «С2000-4» имеет функционал блокировки доступа, если на охране находится любой (или все) из шлейфов сигнализации блока. Управлять взятием и снятием шлейфов можно с того же считывателя и тем же идентификатором, которым производится управление СКУД. Так как с помощью блока можно организовать только однонаправленную точку доступа без контроля направления прохода, настроить правило antipassback для неё нельзя. Блок поддерживает режим двойной идентификации пользователей.
+
+</p>
+<p>Блок поддерживает до 4096 идентификаторов пользователей, а буфер событий блока рассчитан на 4088 событий. В памяти может храниться до 16 окон времени.
+
+</p>
+
+<p><a href="/pictures/ktr_51_.png" rel="lightbox" title="«С2000-4» с функционалом контроля доступа"><img alt="«С2000-4» с функционалом контроля доступа" src="/pictures/ktr_51s.png" title="«С2000-4» с функционалом контроля доступа" /></a></p>
+</div><br />
+
+
+
+<a href="#" class="open_next_div ul_li">Считыватели бесконтактные с функцией «антиклон»</a>
+ <div class="invisible">
+
+
+<p>При использовании в качестве идентификаторов недорогих proximity-карт (стандарта EM-Marine) или ключей Touch Memory служба безопасности или эксплуатации объекта может столкнуться с фактами клонирования (копирования) идентификаторов пользователями. Надежной защитой от копирования карт станет применение специализированных считывателей с функцией «антиклон» «Proxy-5MSG», «Proxy-5MSB», «Proxy-6EHM-B», «Proxy-6EHM-G», «Proxy-6EHM-W» и карт стандарта MIFARE (MIFARER Classic 1K (S50), MIFARER Classic 4K (S70), MIFARER Plus S 2K, MIFARER Plus S 4K, MIFARER Plus SE 1K, MIFARER Plus X 2K, MIFARER Plus X 4K).
+</p>
+<p>В считывателях реализованы три варианта работы с защищенными секторами карт MIFARE:</p>
+<p>В первом варианте при идентификации пользователя будет использоваться заводской уникальный номер карты, но считыватель будет передавать его только в случае успешной авторизации. Авторизация осуществляется по секретному слову, записанному в защищенной области памяти карты, которое проверяет считыватель.
+
+</p>
+<p>Во втором варианте в качестве идентификатора будет использоваться не заводской код карты, а код, хранящийся в ее защищенной области памяти. Этот код записывается на карту непосредственно на объекте.
+
+</p>
+<p>Третий вариант аналогичен второму. Отличие заключается в том, что код карты, хранящийся в защищенной области памяти, дополнительно шифруется. Этот вариант рекомендуется применять с менее защищенными картами стандарта MIFARER Classic.
+</p>
+<p>Выбор режима работы считывателей и настройка параметров работы с защищенными секторами осуществляется с помощью мастер-карты. Для создания мастер-карт и пользовательских карт «Proxy-5MSG», «Proxy-5MSB» используется считыватель «Proxy-5MS-USB» и бесплатное ПО «SecurityCoder».</p>
+<p>Для создания мастер-карт и пользовательских карт «Proxy-6EHM-B», «Proxy-6EHM-G», «Proxy-6EHM-W»  используется считыватель «Proxy-6-USB» и бесплатное ПО «UProgProxy-6».</p>
+
+<p>Считыватели совместимы со всеми приборами ИСО «Орион».</p>
+
+</div><br />
+
+<a href="#" class="open_next_div ul_li">Биометрические контроллеры доступа</a>
+ <div class="invisible">
+
+
+<p>Так же как блок «С2000-4», контроллеры «С2000-BIOAccess-MA300», «С2000-BIOAccess-F22», «С2000-BIOAccess-SB101TC», «С2000-BioAccess-SF10», «С2000-BioAccess-SF10T», «С2000-BioAccess-SF6P» могут управлять доступом через одну точку доступа, причём предоставление доступа в одном направлении требует предъявления идентификаторов пользователей, а для предоставления доступа в обратном направлении нажимается кнопка «Выход» (см. рис.).</p>
+<p><a href="/pictures/ktr_52_.png" rel="lightbox" title="Биометрическая СКУД"><img alt="Биометрическая СКУД" src="/pictures/ktr_52s.png" title="Биометрическая СКУД" /></a></p>
+<p>В качестве основных идентификаторов пользователей при работе с «С2000-BIOAccess-MA300», «С2000-BIOAccess-F22» используются опечатки пальцев.
+</p>
+<p>Контроллеры «С2000- BIOAccess-SB101TC», «С2000-BioAccess-SF10», «С2000-BioAccess-SF10T», «С2000-BioAccess-SF6P» оборудованы камерами для идентификации по геометрическим характеристикам лица.
+«С2000- BIOAccess-SB101TC» и «С2000-BioAccess-SF6P», целесообразно применять для внутриофисных дверей. «С2000-BioAccess-SF10», «С2000-BioAccess-SF10T» рассчитаны на сверхбыструю идентификацию потока людей на расстоянии до 3 м. Поэтому их имеет смысл применять на проходных. «С2000-BioAccess- SF10», «С2000-BioAccess-SF10T» и «С2000-BioAccess-SF6P» имеют возможность опознавать человека в медицинской маске и запрещать доступ при ее отсутствии. «С2000-BioAccess-SF10T» измеряет температуру проходящего сотрудника при помощи встроенного инфракрасного термометра с возможностью блокировки доступа в случае ее повышения.</p>
+<p>«С2000-BioAccess-SF10T» может применяться  в автономном режиме для открытия калитки или турникета без функционала идентификации исключительно для контроля температуры и наличия защитной маски.
+</p>
+
+<p>Большинство контроллеров имеют возможность идентифицировать сотрудников альтернативными способами:
+</p>
+<ul><li>Proximity-карты: «С2000-BIOAccess-MA300», «С2000-BIOAccess-F22», «С2000-BIOAccess-SB101TC»,
+«С2000-BioAccess-SF10T», «С2000-BioAccess-SF6P»;
+
+</li>
+<li>Пин-коды: «С2000-BIOAccess-F22», «С2000-BIOAccess-SB101TC», «С2000-BioAccess-SF10», «С2000-BioAccess-SF10T», «С2000-BioAccess-SF6P»;
+</li>
+<li>«С2000-BIOAccess-SB101TC», «С2000-BioAccess-SF10T», 
+«С2000-BioAccess-SF6P» дополнительно имеют встроенный считыватель отпечатков пальцев;
+</li>
+<li>Камеры «С2000-BioAccess-SF6P» также могут идентифицировать человека по рисунку вен ладони.
+</li>
+<li>Контроллеры «С2000-BIOAccess-SF10T», «С2000-BIOAccess-SF10», «С2000-BIOAccess-SF6P» могут распознавать идентификаторы для посетителей в виде QR-кодов, распечатанные на одноразовых бумажных пропусках или отображаемые на экранах смартфонов. QR-коды формируются в «Администраторе базы данных Орион Про».
+</li>
+</ul>
+<p>Доступ всеми контроллерами может предоставляться по комбинации любых идентификаторов (биометрия, proximity- карточка, пароль).
+</p>
+<p>Контроллеры соединяются с системой по сети Ethernet (TCP/IP). Так как с помощью одного прибора можно организовать только однонаправленную точку доступа, настроить правило antipassback’a для неё нельзя.
+</p>
+<p>Размер памяти контроллеров:</p>
+<p><img alt="Размер памяти контроллеров" src="/pictures/ktr_t3.png" title="Размер памяти контроллеров" /></p>
+
+
+
+</div><br />
+
+<a href="#" class="open_next_div ul_li">Подключение алкотестеров к биометрическим контроллерам</a>
+ <div class="invisible">
+<p>Контроллер «С2000-BIOAccess-SF6P» позволяет организовать дополнительную проверку состояния проходящего сотрудника при помощи бесконтактного алкометра «Алкобарьер» производства компании «Алкотектор». Алкометр устанавливается рядом с контроллером доступа и подключается к нему по интерфейсу Wiegand при помощи модуля сопряжения «ВС-01». После успешной идентификации сотрудника на экране «С2000-BIOAccess-SF6P» выводится сообщение о необходимости пройти тестирование на алкоголь. Пользователь системы производит выдох в бесконтактный мундштук-воронку «Алкобарьера», который передает количественное значение концентрации алкоголя (мг/л) в «С2000-BIOAccess-SF6P». Контроллер доступа сравнивает полученное значение с заданным при настройке порогом и в случае его превышения запрещает доступ. Необходимость проходить алкотестирование настраивается с точностью до сотрудника.</p>
+<p><a href="/pictures/ktr_56a_1100.png" rel="lightbox" title="Подключение алкотестеров к биометрическим контроллерам"><img alt="Подключение алкотестеров к биометрическим контроллерам" src="/pictures/ktr_56a.png" title="Подключение алкотестеров к биометрическим контроллерам" /></a></p>
+
+</div><br />
+
+<a href="#" class="open_next_div ul_li">Использование контроллеров в качестве биометрических считывателей</a>
+ <div class="invisible">
+<p>Контроллер «С2000-BIOAccess-SF6P» может быть использован в качестве считывателя, подключаемого по интерфейсу Wiegand к «С2000-2». Такой вариант применения даст возможность использовать биометрическую идентификацию совместно со всеми функциями контроллеров «С2000-2»: для организации двунаправленных точек доступа (двери с контролем направления прохода, турникеты, шлагбаумы, шлюзы), точек доступа с необходимостью реализации правил Antipassback, доступа по двум/трем лицам или с подтверждением.</p>
+<p>В случае удачной идентификации «С2000-BIOAccess-SF6P» передает «С2000-2» уникальный для каждого сотрудника код. «С2000-2» принимает решение о предоставлении доступа, отрабатывает необходимые алгоритмы и передает биометрическому контроллеру сигналы для индикации факта предоставления или запрета доступа при помощи «УК-ВК исп.06» (по аналогии с управлением светофором).</p>
+<p><a href="/pictures/ktr_57a_1100.png" rel="lightbox" title="Подключение алкотестеров к биометрическим контроллерам"><img alt="Подключение алкотестеров к биометрическим контроллерам" src="/pictures/ktr_57a.png" title="Подключение алкотестеров к биометрическим контроллерам" /></a></p>
+
+</div><br />
+
+
+<a href="#" class="open_next_div ul_li">Автономные контроллеры - cчитыватели бесконтактные клавиатурные «Proxy-KeyAV», «Proxy-KeyAH», «Proxy-KeyMV», «Proxy-KeyMH»</a>
+ <div class="invisible">
+
+
+<p>На базе считывателей бесконтактных клавиатурных «Proxy-Key» различных модификаций можно реализовать максимально бюджетное решение по управлению доступом через одну точку (см. рис.). Причём предоставление доступа в одном направлении требует предъявления идентификаторов пользователей, а для предоставления доступа в обратном направлении нажимается кнопка «Выход». В качестве идентификаторов пользователей используются proximity-карты или пароли.</p>
+
+<p>Изделия не соединяются с системой по информационным интерфейсам и работают только в автономном режиме.
+</p>
+<p>Контроллеры поддерживают до 1000 кодов ключей или паролей, а также функционал двойной идентификации.</p>
+
+<p><a href="/pictures/ktr_53_.png" rel="lightbox" title="«Proxy-KeyAV/AH», «Proxy-KeyMV/MH»"><img alt="«Proxy-KeyAV/AH», «Proxy-KeyMV/MH»" src="/pictures/ktr_53s.png" title="«Proxy-KeyAV/AH», «Proxy-KeyMV/MH»" /></a></p>
+</div><br />
+
+<a href="#" class="open_next_div ul_li">Сетевые решения</a>
+ <div class="invisible">
+
+<p>Объединение нескольких контроллеров доступа линией RS-485 интерфейса в единую систему может дать СКУД следующие преимущества и новые функции.</p>
+
+<p><strong>Сетевой и зональный antipassback</strong></p>
+
+<p>При наличии сетевого контроллера (пульта «С2000М»/«С2000М исп.02», АРМа или преобразователей «С2000-Ethernet» вер.3.10 и выше в режиме с сохранением событий) сообщения о проходах через точки доступа будут автоматически ретранслироваться всем контроллерам доступа. Таким образом, правило antipassback будет срабатывать для всех точек доступа, впускающих идентификатор в рассматриваемую зону доступа. Описанный режим работы системы называется «Сетевым antipassback».
+</p>
+<p>Правило antipassback можно сделать более строгим, если установить в уровне доступа параметр «Зональный antipassback» («Контроль маршрута»). В этом случае учитываются проходы в любую зону доступа, и если предпринимается попытка прохода через один из считывателей контроллера доступа, то для выполнения правила antipassback требуется, чтобы последний зарегистрированный проход был в ту зону, где расположен данный считыватель. То есть возможно проходить из зоны в зону только по порядку — 0, 1, 2 и в обратной очерёдности.
+</p>
+
+<p><strong>Интеграция с системами СПА и ОС</strong></p>
+
+<p>Для разблокировки путей эвакуации при пожаре прибор «С2000-2» и блок «С2000-4» могут быть переведены в режим открытого доступа централизованными командами по RS-485 интерфейсу, поступающими от пультов «С2000М»/«С2000М исп.02».  Обобщенные сигналы разблокировки дверей можно получать от релейных блоков СПА при помощи выделенных для этих целей ШС «С2000-4» или «С2000-2» или других блоков. По факту нарушения ШС пульты «С2000М»/«С2000М исп.02» будут активировать сценарии, разблокирующие необходимые двери.</p>
+<p>Считыватели СКД можно задействовать для удаленного централизованного взятия/снятия шлейфов сигнализации других приборов. При этом одни и те же идентификатор и считыватель могут быть использованы как для локального управления доступом, так и для централизованного управления системой ОПС.</p>
+<p>Блоки индикации «С2000-БИ» и «С2000-БКИ» позволяют отображать состояние точек доступа и считывателей, контролируемых «С2000-2» и «С2000-4»: «Принуждение», «Дверь взломана», «Дверь заблокирована», «Дверь открыта», «Дверь закрыта», «Доступ открыт», «Доступ закрыт», «Доступ в норме».</p>
+<p>Пульт «С2000М»/«С2000М исп.02» может управлять выходами БПК и релейных блоков, относящихся к ОПС, по факту взлома, блокировки, открытия и закрытия дверей, а также открытия свободного доступа и его блокировке.
+
+</p>
+</div><br />
+</div><br />
+
+
+<a href="#" class="open_next_div h4"><strong>Централизованное конфигурирование. Сбор и обработка событий</strong></a>
+ <div class="invisible">
+
+<p>Зачастую даже на малых объектах с несколькими точками  доступа  возникает  необходимость  добавления новых или редактирования полномочий уже существующих идентификаторов одновременно во многих контроллерах доступа. Наиболее удобно выполнять эти манипуляции централизованно, когда требуется лишь один раз провести процедуру добавления/редактирования, а после чего записать новые данные во все приборы. Кроме того, востребованным является функционал построения отчётов по событиям СКУД, расчёт отработанного времени. Для этих целей применяется программное обеспечение (АРМ).
+
+</p>
+
+<p><a href="/pictures/ktr_54_.png" rel="lightbox" title="Сетевая СКУД с использованием программного обеспечения"><img alt="Сетевая СКУД с использованием программного обеспечения" src="/pictures/ktr_54s.png" title=" Сетевая СКУД с использованием программного обеспечения" /></a></p>
+</div><br />
+
+<a href="#" class="open_next_div h4"><b>Дополнительные возможности СКУД при использовании программного обеспечения</b></a>
+ <div class="invisible">
+
+<p>В ИСО «Орион» для работы со СКУД используется программное обеспечение: UProg, BAProg, АРМ «Орион Про» (см. рис.).
+</p>
+<p>Программное обеспечение UProg позволяет бесплатно осуществлять настройку конфигурационных параметров контроллеров  доступа  «С2000-2» и блока «С2000-4», а именно:
+</p>
+
+<ul>
+	<li>режим работы, двойную идентификацию, доступ по правилу двух (трёх) лиц, номер контролируемой зоны доступа, вид интерфейса подключенных считывателей, включать/выключать использование датчика прохода, контроль блокировки, таймаут блокировки и т. д.;
+</li>
+	<li>запись и редактирование в памяти контроллеров уровней доступа, окон времени и идентификаторов пользователей.
+</li>
+</ul>
+
+<p>Программное обеспечение BAProg позволяет бесплатно осуществлять настройку аналогичных конфигурационных параметров биометрических контроллеров доступа «С2000-BIOAccess-MA300», «С2000-BIOAccess-F22», «С2000-BioAccess-SF6P», «С2000-BIOAccess-SB101TC», «С2000-BIOAccess-MA300», «С2000-BIOAccess-F22», «С2000-BIOAccess-SB101TC», «С2000-BioAccess-SF10», «С2000-BioAccess-SF10T».
+</p>
+
+
+<p>При использовании UProg и BAProg нет возможности конфигурировать несколько приборов одновременно. Таким образом, эти программы применяются только при первичной настройке приборов. При последующей эксплуатации системы UProg и BAProg целесообразно использовать только для малых систем (не более 5 приборов).
+
+
+</p>
+
+<p>Программное обеспечение АРМ «Орион Про» позволяет реализовать следующее:
+</p>
+
+<ul>
+	<li>накопление событий СКУД в базе данных (проходы через точки доступа; блокировки и разблокировки точек доступа; несанкционированные попытки прохода и т.п.);
+
+</li>
+	<li>создание  базы  данных  для  охраняемого  объекта — добавление в неё логических объектов СКУД (точек и зон доступа). А также расстановка их на графических планах помещений для реализации возможности централизованного предоставления доступа и мониторинга состояния этих объектов;
+
+</li>
+	<li>формирование  базы  данных  пользователей — занесение реквизитов сотрудников и посетителей с  указанием для каждого человека всех необходимых атрибутов (ФИО,  информация о принадлежности к фирме, подразделению, рабочий и домашний адрес и телефон и т. п.), а также задание прав доступа (полномочий прохода через точки доступа, нахождения в зоне доступа). ПО «Сканер» позволяет автоматизировать занесение личных данных сотрудников и посетителей в БД путем распознавания документов (паспортов, водительских прав и т.п.);
+
+</li>
+	<li>формирование базы данных для учёта рабочего времени — создание графиков работы, а также правил расчёта для различных сотрудников;
+</li>
+	<li>опрос и управление подключенными к ПК контроллерами, а также интеграцию с системами хранения ключей, мелких предметов и электронными сейфами (ПО «Электронный сейф»);
+</li>
+	<li>групповое конфигурирование контроллеров доступа — централизованную запись в память приборов окон времени, уровней доступа, идентификаторов пользователей;
+
+</li>
+	<li>работу сетевого antipassback;</li>
+	<li>настройку и работу зонального antipassback;</li>
+	<li>отображение  на  графических  планах  помещений состояния объектов СКУД;</li>
+	<li>отображение информации о месте нахождения сотрудника с точностью до зоны доступа;</li>
+	<li>отображение   камер   охранного   телевидения, а также управление состоянием этих камер;</li>
+	<li>запись видео по команде дежурного офицера, при тревоге детектора движения или по сценарию управления (например, по событию предоставления доступа или попытки осуществления несанкционированного прохода);
+</li>
+<li>использование модуля распознавания лиц позволит автоматизировать идентификацию сотрудников камерами «Видеосистемы Орион Про», выдавать сообщения в случае нахождения сотрудника в «черном» или «белом» списках, а также реализовать поиск лиц в архиве;</li>
+<li>благодаря интеграции в видеосистему «Орион Про» модуля распознавания автомобильных номеров, появляется возможность использования системы видеонаблюдения не только для фото и видеоверификации, но и в качестве дополнительного средства идентификации в СКУД: предоставление доступа через шлагбаумы по факту успешного распознавания автомобильного номера (система «Авто Орион Про»). Подробнее см. раздел «Система видеонаблюдения. Распознавание автомобильных номеров».</li>
+</ul>
+
+<p>Стоит отметить, что физически приборы соединяются с тем компьютером системы, на котором установлена «Оперативная задача Орион Про». При организации распределенных систем удаленные объекты могут подключаться к единой «Оперативной задаче» по локальной сети при помощи преобразователей «С2000-Ethernet». Начиная с вер.3.10 преобразователи «С2000-Ethernet» в системах с antipassback сами реализуют ретрансляцию сообщений о проходах между сегментами системами, что повышает скорость и надежность работы. Также возможна установка «Оперативных задач» непосредственно на удаленных объектах. Второй вариант будет требовать больших материальных затрат, однако, он будет более предпочтительным, если на удаленных объектах требуется организовывать фотоверификацию (эта функция будет доступна даже в случае аварии канала связи между объектами).
+
+</p>
+
+<p><a href="/pictures/ktr_55_.png" rel="lightbox" title="Системы контроля доступа с программным обеспечением"><img alt="Системы контроля доступа с программным обеспечением" src="/pictures/ktr_55s.png" title="Системы контроля доступа с программным обеспечением" /></a></p>
+
+<p>К одной оперативной задаче рекомендуется подключать не более 500 приборов «С2000-2».</p>
+<p>Для занесения идентификаторов пользователей в БД АРМ «Орион Про» можно применять USB-считыватели: «Proxy-USB-MA» (для карт EM-Marin, HID и Mifare), «Proxy-5MS-USB» (для реализации функции «антиклон») и «С2000-BioAccess-ZK4500».</p>
+
+<p>Программные модули можно устанавливать на компьютеры произвольно - каждый модуль на отдельном компьютере, комбинация каких-либо модулей на компьютере, либо установка всех модулей на один компьютер. На структурной схеме ИСО «Орион» приведено количество рабочих мест, которые могут быть задействованы в системе.
+</p>
+<p>Компания «Болид» осуществляет поставку готовых серверов и удаленных рабочих мест с предустановленным ПО АРМ «Орион Про» для СКУД. Характеристики серверов и ПК подобраны для оптимальной работы с различными конфигурациями системы. После сборки все сервера проходят нагрузочное тестирование. На сервера устанавливаются модули: «Сервер», «Оперативная задача» исп.127 или 512, «Администратор базы данных», «Генератор отчетов» и «Учет рабочего времени». В зависимости от количества подключаемых устройств и типа корпуса сервера имеют следующие обозначения: 
+
+</p>
+
+
+<img alt="Обозначени серверов" src="/pictures/ktr_obozn.png" title="Обозначение серверов" />
+<p>ПК для удаленных рабочих мест называются «УРМ – Орион исп.01». На них предустанавливаются: «Монитор», «Администратор базы данных», «Генератор отчетов» и «Учет рабочего времени». Актуальная линейка поставляемых готовых серверов и УРМ представлена на сайте bolid.ru
+</p>
+</p>
+</div><br />
+
+<a href="#" class="open_next_div h4"><b>Интеграция биометрических СКУД с ЕБС</b></a>
+ <div class="invisible">
+<p>При  необходимости осуществления идентификации пользователей СКУД, в которой  используется распознавание лиц, через «Единую биометрическую систему» на  объекте необходимо применять контроллеры «С2000-BioAccess-SF50» и АРМ «Орион  Про».<br />
+  АРМ «Орион  Про» интегрирован со следующими операторами КБС: Ovision и Recfaces. Для  возможности идентификации через КБС/ЕБС пользователь СКУД должен  зарегистрироваться в ЕБС (например, при помощи официального мобильного  приложения «Госуслуги Биометрия») и дать согласие на обработку своих  биометрических персональных данных в СКУД на конкретном объекте. Индивидуальная  ссылка на подтверждение согласия будет сформирована при добавлении пользователя  в БД АРМ «Орион Про». После получения согласия пользователя в соответсвующий  КБС будет передан его идентификатор в АРМ «Орион Про».<br />
+  При попытке  пройти через точку доступа контроллер «С2000-BioAccess-SF50» сформирует и  передаст фотографию пользователя в АРМ «Орион Про», а АРМ «Орион Про» отправит  ее в КБС. КБС произведет идентификацию и в случае ее успеха вернет в АРМ «Орион  Про» идентификатор пользователя, который будет направлен в контроллер для  завершения процесса предоставления доступа. «С2000-BioAccess-SF50»  проанализирует уровень доступа полученного идентификатора (окно времени,  необходимость предъявления дополнительного идентификатора: proximity-карты, пин-кода или отпечатка пальца)  и примет решение о предоставлении доступа. Событие о факте предоставления или  непредоставления доступа будет передано в АРМ «Орион Про», а контроллер  произведет управление замком при помощи собственного реле.<br />
+  «С2000-BioAccess-SF50» позволяет управлять  однонаправленной точкой доступа аналогично другим контроллерам серии  «С2000-BioAccess». В его памяти могут храниться: 50000 кодов карт, 30000  отпечатков пальцев и 1000000 событий. Если не используется интеграция с КБС, то  также локально можно хранить до 50000 шаблонов лиц пользователей.</p>
+
+<p><a href="/pictures/ktr_55_1.png" rel="lightbox" title="Работа биометрической СКУД с КБС/ЕБС"><img alt="Работа биометрической СКУД с КБС/ЕБС" src="/pictures/ktr_55s_1.png" title="Работа биометрической СКУД с КБС/ЕБС" /></a></p>
+</div><br />
+
+<a href="#" class="open_next_div h4"><b>Электропитание СКУД</b></a>
+ <div class="invisible">
+
+<p>Контроллер «С2000-2», предназначенный  для системы контроля и управления доступом в ИСО «Орион», питается от низковольтного источника электропитания (ИЭ) напряжением от 10,2 до 15 В, биометрические контроллеры «С2000-BIOAccess-MA300», «С2000-BIOAccess-F22»,  «С2000-BIOAccess-SB101TC», «С2000-BioAccess-SF10», «С2000- BioAccess-SF10T», «С2000-BioAccess-SF6P» от ИЭ напряжением от 9,6 до 14,4 В, а блок «С2000-4», поддерживающий функции СКУД, имеет диапазон напряжения питания от 10,2 до 28,4 В, что позволяет соответственно применять источники с номинальным выходным напряжением 12 В или 24 В (Рисунок 47 - Рисунок 51). Особое место в СКУД может занимать персональный компьютер с АРМ дежурного оператора или администратора. Он, как правило, питается от сети переменного тока и его электроснабжение обеспечивается источниками типа UPS.
+
+</p>
+<p>Для обеспечения непрерывного выполнения задач СКУД целесообразно  реализовать систему резервированного электропитания  посредством  встроенных в РИП, или внешних низковольтных  аккумуляторов. Действующий нормативный документ - ГОСТ Р 51241-2008 «Средства и системы контроля и управления доступом» рекомендует в ИЭ иметь индикацию разряда батареи ниже допустимого предела. При этом для автономных систем СКУД индикация разряда может быть световой или звуковой, а для сетевых систем сигнал разряда батарей может передаваться на пульт оператора. Распределенное размещение оборудования по большому объекту, которое легко реализуется в ИСО «Орион» за счет применения линий связи интерфейса RS-485, требует обеспечения питания приборов СКУД (контроллеров, электромагнитных  замков и электро- механических защелок) в местах их установки. В зависимости от размера объекта может потребоваться от одного ИЭ до нескольких десятков. Имеется широкая номенклатура рекомендуемых для СКУД источников питания (см. рис.).</p>
+<p>В небольших системах можно применить РИП-12 исп.11 (РИП-12-1/7П2) (выходной ток 1 А, световая индикация наличия, заряда и разряда аккумулятора). Для систем со значительным током потребления используются:
+
+</p>
+<ul>
+<li> РИП-12 исп.02, РИП-12исп.04 с выходным током 2А.</li>
+<li> РИП-12 исп.01 с выходным током 3А.</li>
+</ul>
+<p>Для сетевых систем, с передачей сообщений о состоянии электропитания  на операторский пульт,  можно использовать  любой РИП, имеющий релейные выходы,  или РИП с интерфейсом RS-485.
+
+</p>
+<p>Для прибора «С2000-2» и блока «С2000-4» следует учитывать следующие рекомендации.  Электромагнитный замок (защелка) может питаться от того же источника питания, что и контроллер, либо от отдельного источника питания. При питании от одного источника цепи питания контроллера и питания замка должны быть выполнены различными парами проводов, которые объединяются только на клеммах источника питания. Если считыватели имеют ток потребления более 100 мА или они удалены от контроллера на большое расстояние (100 м и более), то для питания считывателя необходимо использовать отдельную пару проводов, идущую непосредственно на источник питания. Если считыватель питается от отдельного источника питания, то контакт «GND» (минусовая цепь питания считывателя) должен соединяться с контактом  «GND» (для «С2000-2») или «0В» (для «С2000-4») прибора.
+
+
+</p>
+<p>Для отдельно стоящих контроллеров удобно применять
+«РИП-12 исп.20». При номинальном выходном токе источника, равном 1 А, РИП способен длительное время отдавать в нагрузку и до 1,5 А. Особенностью конструкции данного РИП является наличие «двух ярусов»: к задней части корпуса закреплен модуль источника питания, а над ним – благодаря наличию специальных П-образных уголков – размещается и фиксируется винтами выбранный прибор (например, «С2000-2» или «С2000-4»), функциональные возможности которого при этом никак не ограничиваются (Рисунок 56). В нижнюю часть корпуса устанавливается аккумуляторная батарея 12 В, емкостью 7 А.ч. Размещение внутри контроллера доступа позволит сэкономить на монтажных работах и дальнейшем обслуживании.
+
+
+</p>
+<p><img alt="Резервированные источники питания" src="/pictures/ktr_56_.png" title="Резервированные источники питания" /></p>
+<p>В сетевых СКУД так же может потребоваться  надежное  электропитание коммуникаторов, модемов, разветвителей. Для этих целей можно эффективно применить РИП-24 исп.06,  модули преобразователя МП исп.02 и блок защиты коммутационный БЗК (Рисунок 59).  Возможность установки в РИП-24 исп.06 аккумуляторных батарей емкостью 2х40 А.ч позволяет многократно увеличить время  работы  системы при отсутствии сетевого напряжения по сравнению с другими блоками питания. Модуль МП исп.02 преобразует напряжение 24 В до требуемого уровня: 3,3; 5; 7,5; 9; 12 В. БЗК осуществляет защиту каждой шины питания в отдельности, т.е. неисправности в одном из устройств не повлияют на работоспособность остального оборудования.</p>
+<p>При размещении оборудования контроля доступа внутри монтажных устройств (шкафы, боксы) целесообразно использовать источники питания МИП, имеющие корпус на DIN-рейку. Широкая номенклатура МИП - выходной ток от 1 до 10А и выходное напряжение 12В, 24В, 48В, а также возможность резерва (резерв МИП осуществляется от аккумуляторной батареи емкостью от 4 до 12Ач) позволяют использовать данные источники на разнообразных объектах СКУД, где необходимо крепление на DIN-рейку. </p>
+
+<p><a href="/pictures/ktr_57_.png" rel="lightbox" title="Электропитание сетевого каналообразующего оборудования"><img alt="Электропитание сетевого каналообразующего оборудования" src="/pictures/ktr_57s.png" title="Электропитание сетевого каналообразующего оборудования" /></a></p>
+<div class="quote">ВНИМАНИЕ! Для резервированного питания приборов и блоков ИСО «Орион» рекомендуем применять аккумуляторные батареи серии «Болид» тип «С» или тип «М», не требующие замены в течение всего срока эксплуатации оборудования. В случае необходимости экономии средств на этапе монтажа можно использовать более доступные по цене аккумуляторы тип «К» с ограничением срока службы 5 лет.
+<p><a href="/pictures/ktr_t_ab_1100.png" rel="lightbox" title="Аккумуляторы серии Болид"><img alt="Аккумуляторы серии Болид" src="/pictures/ktr_t_ab.png" title="Аккумуляторы серии Болид" /></a></p></div>
+</div><br /></div>
+        </div><div class="tabs_content" id="tproj" data-r="1">
+    		<div class="loading"></div>
+        </div><div class="tabs_content" id="art" data-r="1">
+    		<div class="loading"></div>
+        </div><div class="tabs_content" id="buklet" data-r="1">
+    		<div class="loading"></div>
+        </div>    </div>
+    </div>
+    <div class="clear"></div>
+</div>
+<!-- /сontent -->
+<div class="footer_bottom"><div class="footer_bottom_cont">
+    <div class="footer_button_map"><a class="style_button_2" href="#"><em class="ico_map"></em>Карта сайта</a></div>
+    <div class="sayt_map" style="display:none"></div>
+    </div>
+    <div class="footer">
+        <div class="footer_content footer_content_inner">
+            <div class="footer_copyright">
+                <p><a href="/copyright/" title="Условия использования материалов сайта">Условия использования<br />материалов сайта</a></p>                <p><a href="/privacy/" title="Политика конфиденциальности">Политика конфиденциальности</a></p>
+                <p>Нашли ошибку?<br />Выделите её и нажмите Ctrl + Enter.</p>
+            </div>
+            <div class="footer_services">
+              
+              <div class="footer_phone">
+                  <a href="tel:+74957757155">+7 (495) <span>775-71-55</span></a>
+              </div>
+              
+              <ul class="footer_counter">
+                                    <li><!-- Yandex.Metrika informer -->
+<a href="https://metrika.yandex.ru/stat/?id=5118757&amp;from=informer"
+target="_blank" rel="nofollow"><img src="https://informer.yandex.ru/informer/5118757/3_0_FFFFFFFF_FFFFFFFF_0_pageviews"
+style="width:88px; height:31px; border:0;" alt="Яндекс.Метрика" title="Яндекс.Метрика: данные за сегодня (просмотры, визиты и уникальные посетители)" class="ym-advanced-informer" data-cid="5118757" data-lang="ru" /></a>
+<!-- /Yandex.Metrika informer -->
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(5118757, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true
+   });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/5118757" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter --></li>
+                  <li><!--LiveInternet counter--><script type="text/javascript"><!--
+document.write('<a href="https://www.liveinternet.ru/click" '+
+'target=_blank><img src="https://counter.yadro.ru/hit?t16.2;r'+
+escape(document.referrer)+((typeof(screen)=='undefined')?'':
+';s'+screen.width+'*'+screen.height+'*'+(screen.colorDepth?
+screen.colorDepth:screen.pixelDepth))+';u'+escape(document.URL)+
+';'+Math.random()+
+'" alt="" title="LiveInternet: показано число просмотров за 24 часа, посетителей за 24 часа и за сегодн\я" '+
+'border=0 width=88 height=31></a>')//--></script><!--/LiveInternet--></li>
+                                </ul>
+              
+              <div class="clear" style="height:16px"></div>
+
+			  <div id="google_translate_element" class="google_translate_element"></div><script type="text/javascript">
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({pageLanguage: 'ru', layout: google.translate.TranslateElement.InlineLayout.SIMPLE}, 'google_translate_element');
+}
+</script><script type="text/javascript" src="//translate.google.ru/translate_a/element.js?cb=googleTranslateElementInit"></script>
+              
+              <ul class="ico_service_footer">
+                <li><a href="https://yandex.ru/maps/org/nvp_bolid/159144256499/?ll=37.787929%2C55.907475&z=17" target="_blank"><img src="/bld/images/yakart.svg" height="25" alt=""></a></li>
+                <li><a href="https://vk.com/video/@public_nvp_bolid" target="_blank"><img src="/bld/images/vk_video.svg" height="25" alt=""></a></li>
+                <li><a href="https://rutube.ru/channel/38926600/" target="_blank"><img src="/bld/images/rutube.svg" height="25" alt=""></a></li>
+                <li><a href="https://dzen.ru/nvpbolid" target="_blank"><img src="/bld/images/dzen.svg" height="25" alt=""></a></li>
+                <li><a href="https://max.ru/id5018000402_biz" target="_blank"><img src="/bld/images/max.svg" height="25" alt=""></a></li>
+                <li><a href="https://vk.com/public_nvp_bolid" target="_blank"><img src="/bld/images/vk.svg" height="25" alt=""></a></li>
+                <li><a href="https://t.me/bolid_nvp" target="_blank"><img src="/bld/images/tg.svg" height="25" alt=""></a></li>
+                <li><a href="https://hh.ru/employer/160436" target="_blank"><img src="/bld/images/min-hh-red_25х25.png" alt=""></a></li>
+              </ul>
+              
+			</div>
+			<div class="footer_contacts">
+                <p>Общие вопросы<br />
+                <a href="mailto:info@bolid.ru">info@bolid.ru</a></p>
+                <p>Отдел продаж<br />
+                <a href="mailto:sales@bolid.ru">sales@bolid.ru</a></p>
+                <p>Тех. поддержка<br />
+                <a href="mailto:support@bolid.ru">support@bolid.ru</a></p>
+                <p class="footer_link_adres"><a href="/about/contacts/">Адреса офисов</a></p>
+            </div>
+            <div class="clear"></div>
+        </div>
+    </div>
+</div>
+<!-- generation time: 0,071356058120728 sec. -->
+</body>
+</html>

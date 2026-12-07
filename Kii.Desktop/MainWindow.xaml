@@ -1,0 +1,35 @@
+<Window x:Class="Kii.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="КИИ" Width="1480" Height="920" MinWidth="1120" MinHeight="720" WindowStartupLocation="CenterScreen">
+  <Grid>
+    <Grid.ColumnDefinitions><ColumnDefinition x:Name="SidebarColumn" Width="244"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+    <Border Background="{DynamicResource Palette_13373E}">
+      <DockPanel>
+        <StackPanel DockPanel.Dock="Top" x:Name="SidebarHeader" Margin="16,22,16,14">
+          <DockPanel>
+            <Button x:Name="ToggleSidebar" DockPanel.Dock="Right" Content="‹" Width="30" MinHeight="36" Padding="4" Margin="6,0,0,0" FontSize="22" Background="Transparent" Foreground="{DynamicResource Palette_B6CCD1}" BorderThickness="0" ToolTip="Свернуть меню"/>
+            <StackPanel x:Name="SidebarLogo" Orientation="Horizontal"><Border Width="36" Height="38" Background="{DynamicResource Palette_249F8F}" CornerRadius="9" Margin="0,0,12,0"><TextBlock Text="К" FontSize="25" Foreground="{DynamicResource OnAccent}" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/></Border><TextBlock Text="КИИ" FontSize="17" Foreground="{DynamicResource OnAccent}" FontWeight="SemiBold" VerticalAlignment="Center"/></StackPanel>
+          </DockPanel>
+          <Border Height="1" Background="{DynamicResource Palette_305057}" Margin="0,20,0,0"/>
+        </StackPanel>
+        <StackPanel DockPanel.Dock="Bottom" Margin="0,8,0,14">
+          <Border Height="1" Background="{DynamicResource Palette_305057}" Margin="25,0,18,8"/>
+          <StackPanel x:Name="FooterNavigation"/>
+        </StackPanel>
+        <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"><StackPanel x:Name="Navigation"/></ScrollViewer>
+      </DockPanel>
+    </Border>
+    <Grid Grid.Column="1">
+      <Grid.RowDefinitions><RowDefinition Height="72"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+      <Border Background="{DynamicResource Palette_FFFFFF}" BorderBrush="{DynamicResource Palette_E3EAEC}" BorderThickness="0,0,0,1" Padding="28,0">
+        <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="360"/></Grid.ColumnDefinitions>
+          <TextBlock x:Name="Breadcrumb" Text="Обзор" Foreground="{DynamicResource Palette_788D93}" FontSize="12" VerticalAlignment="Center"/>
+          <StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="12,0,0,0"><TextBlock Text="Организация" FontSize="10" Foreground="{DynamicResource Palette_788D93}" Margin="0,0,0,3"/><DockPanel><Button x:Name="AddOrganization" DockPanel.Dock="Right" Content="＋" Width="36" Padding="6" Margin="7,0,0,0" ToolTip="Добавить организацию"/><ComboBox x:Name="OrganizationSelector" DisplayMemberPath="Name" SelectedValuePath="Id"/></DockPanel></StackPanel>
+        </Grid>
+      </Border>
+      <Grid Grid.Row="1" x:Name="PageHost" Margin="28,25,22,18"/>
+      <Border Grid.Row="2" Background="{DynamicResource Palette_FFFFFF}" BorderBrush="{DynamicResource Palette_E3EAEC}" BorderThickness="0,1,0,0" Padding="28,0" MinHeight="33">
+        <Border.Style><Style TargetType="Border"><Style.Triggers><DataTrigger Binding="{Binding Text, ElementName=StatusText}" Value=""><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></Border.Style>
+        <TextBlock x:Name="StatusText" Text="" FontSize="10" Foreground="{DynamicResource Palette_6D868C}" VerticalAlignment="Center"/>
+      </Border>
+    </Grid>
+  </Grid>
+</Window>

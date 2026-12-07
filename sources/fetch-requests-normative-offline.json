@@ -1,0 +1,33 @@
+[
+  {
+    "id": "tk112-full",
+    "file": "normative-extra/tk112.html",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_34683/98ef2900507766e70ff29c0b9d8e2353ea80a1cf/",
+    "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_34683/98ef2900507766e70ff29c0b9d8e2353ea80a1cf/",
+    "downloadedAt": "2026-12-07T00:03:01.721643+00:00",
+    "sha256": "4efbdd63dd3250fa68db9fb806b0de98d2c121dd02a5854325b0f36fb7adbd38",
+    "bytes": 76321,
+    "lastModified": null,
+    "contentType": "text/html; charset=UTF-8",
+    "status": "downloaded"
+  },
+  {
+    "id": "order247-pdf",
+    "file": "normative-extra/247.pdf",
+    "url": "https://publication.pravo.gov.ru/file/pdf?eoNumber=0001202508210016",
+    "status": "failed",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>"
+  },
+  {
+    "id": "order247-html",
+    "file": "normative-extra/247.html",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_512768/",
+    "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_512768/",
+    "downloadedAt": "2026-12-07T00:03:01.686725+00:00",
+    "sha256": "2ed132a1db1d7d63c591cdb3895fbfd63b88ffd15059474619b5a6a343d717ef",
+    "bytes": 29863,
+    "lastModified": null,
+    "contentType": "text/html; charset=UTF-8",
+    "status": "downloaded"
+  }
+]

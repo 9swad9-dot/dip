@@ -1,0 +1,67 @@
+{
+  "Version": "2026.12.03.2",
+  "Sha256": "510be985061e10715dd9f273e9a131bc6959f674f63c72295b4308891008b05a",
+  "Counts": {
+    "Мера защиты": 152,
+    "Нормативный документ": 26,
+    "Показатель": 30,
+    "Угроза УБИ": 248,
+    "Мера БДУ": 507,
+    "Компонент": 104,
+    "Способ реализации": 214,
+    "Объект воздействия": 12,
+    "Угроза": 11,
+    "Нарушитель": 4,
+    "Последствие": 52
+  },
+  "Sources": 86,
+  "UnresolvedLinks": [],
+  "OfficialBDU": {
+    "LeafCounts": {
+      "Объект воздействия": 12,
+      "Угроза": 11,
+      "Нарушитель": 4,
+      "Мера БДУ": 338,
+      "Способ реализации": 188,
+      "Компонент": 84,
+      "Последствие": 52
+    },
+    "HierarchyNodes": 215,
+    "NullReferences": [
+      {
+        "source": "ЗИС.2.1",
+        "field": "thr_types",
+        "value": {
+          "id": null,
+          "name": null
+        }
+      },
+      {
+        "source": "ЗИС.2.2",
+        "field": "thr_types",
+        "value": {
+          "id": null,
+          "name": null
+        }
+      },
+      {
+        "source": "ЗИС.31.1",
+        "field": "thr_types",
+        "value": {
+          "id": null,
+          "name": null
+        }
+      },
+      {
+        "source": "ЗНИ.5.1",
+        "field": "thr_types",
+        "value": {
+          "id": null,
+          "name": null
+        }
+      }
+    ],
+    "HierarchyNameConflicts": [],
+    "OfficialSources": 58
+  }
+}

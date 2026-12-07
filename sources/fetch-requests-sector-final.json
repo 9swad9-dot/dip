@@ -1,0 +1,19 @@
+[
+  {
+    "url": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-246-07032026/",
+    "file": "sector/246.html",
+    "status": "failed",
+    "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+  },
+  {
+    "url": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-356-31032026/",
+    "file": "sector/356.html",
+    "finalUrl": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-356-31032026/",
+    "downloadedAt": "2026-12-06T00:37:32.277505+00:00",
+    "sha256": "30d5df3520863742c5576736de694b8264ecb4b72c9beb22b89142e32c5a2891",
+    "bytes": 97326,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  }
+]

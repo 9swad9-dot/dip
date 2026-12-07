@@ -1,0 +1,2809 @@
+<!DOCTYPE html>
+<html class="no-js" lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Сертификаты</title>
+    <link rel="apple-touch-icon" href="/bitrix/templates/artfactor/apple-touch-icon.png">
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="/bitrix/templates/artfactor/normalize.css" />
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600,600italic,700,700italic&amp;subset=latin,cyrillic-ext' rel='stylesheet' type='text/css'>
+    <link href='https://fonts.googleapis.com/css?family=Roboto+Condensed&subset=latin,cyrillic-ext' rel='stylesheet' type='text/css'>
+    <link rel="stylesheet" type="text/css" href="/bitrix/templates/artfactor/js/magnific-popup/magnific-popup.css" />
+    <link rel="stylesheet" type="text/css" href="/bitrix/templates/artfactor/css/chartist.min.css" />
+    <script src="/bitrix/templates/artfactor/js/vendor/jquery-3.7.1.min.js"></script>
+<!-- 	<script src="https://code.jquery.com/jquery-migrate-1.4.1.min.js"></script> -->
+    <script src="/bitrix/templates/artfactor/js/jquery-ui.min.js"></script>
+<!--    <script-->
+<!--            src="https://code.jquery.com/jquery-2.2.4.min.js"-->
+<!--            integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44="-->
+<!--            crossorigin="anonymous"></script>-->
+<!--    <script-->
+<!--            src="https://code.jquery.com/ui/1.12.0/jquery-ui.min.js"-->
+<!--            integrity="sha256-eGE6blurk5sHj+rmkfsGYeKyZx3M4bG+ZlFyA7Kns7E="-->
+<!--            crossorigin="anonymous"></script>-->
+	<link href="/bitrix/css/main/bootstrap.css?1596477732141508" type="text/css"  rel="stylesheet" />
+
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="robots" content="index, follow" />
+<link href="/bitrix/css/arturgolubev.cookiealert/style.min.css?17583930304696" type="text/css" rel="stylesheet"/>
+<link href="/about/styles.css?16010267609590" type="text/css" rel="stylesheet"/>
+<link href="/bitrix/templates/artfactor/components/bitrix/menu/af_horizontal_multilevel/style.css?17506867397519" type="text/css" rel="stylesheet" data-template-style="true"/>
+<link href="/bitrix/templates/artfactor/components/bitrix/search.form/af_search/style.css?15968959594520" type="text/css" rel="stylesheet" data-template-style="true"/>
+<link href="/bitrix/templates/artfactor/components/bitrix/menu/af_left/style.css?178956863614216" type="text/css" rel="stylesheet" data-template-style="true"/>
+<link href="/bitrix/templates/artfactor/components/bitrix/menu/af_sections/style.css?17793871945712" type="text/css" rel="stylesheet" data-template-style="true"/>
+<link href="/bitrix/templates/artfactor/components/bitrix/menu/af_bottom_multilevel/style.css?16950553753136" type="text/css" rel="stylesheet" data-template-style="true"/>
+<link href="/bitrix/templates/artfactor/components/bitrix/menu/af_bottom/style.css?15966104101147" type="text/css" rel="stylesheet" data-template-style="true"/>
+<link href="/bitrix/templates/artfactor/components/bitrix/system.auth.authorize/popup/style.css?15966086272615" type="text/css" rel="stylesheet" data-template-style="true"/>
+<link href="/bitrix/templates/artfactor/styles.css?179457147844152" type="text/css" rel="stylesheet" data-template-style="true"/>
+<link href="/bitrix/templates/artfactor/template_styles.css?1795184185197005" type="text/css" rel="stylesheet" data-template-style="true"/>
+<script src="/bitrix/js/arturgolubev.cookiealert/script.min.js?17583930302759"></script>
+        <style data-skip-moving="true">
+            .tanais-yandexcaptcha {
+                display: block;
+                min-height: 102px;
+            }
+
+            .tanais-yandexcaptcha[style*="height: 0px"] {
+                height: auto !important;
+                min-height: 102px !important
+            }
+        </style>
+        <script
+            src="https://smartcaptcha.yandexcloud.net/captcha.js?render=onload&onload=onloadTanaisYandexCaptchaInitialization"
+            defer></script>
+        <script type="text/javascript">
+            window.tanaisYandexCaptchaOptions = window.tanaisYandexCaptchaOptions || {
+                sitekey: "ysc1_m9lDwcyab6hLUx6aEQVCSjGkN4UxRlMsN1WmuCiK5afe8e29",
+                hl: "ru",
+                test: false,
+                invisible: false,
+                shieldPosition: "bottom-right",
+                hideShield: false,
+            };
+
+            var tanaisYandexCaptchaOptions = window.tanaisYandexCaptchaOptions;
+
+            if (!window.tanaisYandexCaptchaHandlersBound) {
+                window.tanaisYandexCaptchaHandlersBound = true;
+
+                BX.ready(function () {
+                    BX.addCustomEvent("onAjaxSuccess", function () {
+                        onloadTanaisYandexCaptchaInitialization();
+                        if (tanaisYandexCaptchaOptions.invisible) {
+                            attachTanaisYandexCaptchaInvisibleExecutor();
+                        }
+                    });
+                });
+
+                $(() => {
+                    if (tanaisYandexCaptchaOptions.invisible) {
+                        attachTanaisYandexCaptchaInvisibleExecutor();
+                    }
+                });
+            }
+
+            // ������������� ������� �������� ����� � ������� ������������ ������������ ��� ��������� ������.
+            function attachTanaisYandexCaptchaInvisibleExecutor() {
+                let forms = $("form:has(.tanais-yandexcaptcha)");
+                forms.each(function () {
+                    // ������ ������� ������ �� ��� ������, ��� ��� ��� �������.
+                    // ������ �� ������������� ������ ������� ��� ������ ��������� ���� �� �������� � AJAX_MODE = Y.
+                    if ($(this).attr("data-added-submit-event-handler") !== "Y") {
+                        $(this).find('[type="submit"]').on("click", function (e) {
+                            let captchaToken = $(this).closest("form").find('.tanais-yandexcaptcha [name="smart-token"]');
+
+                            // ��� ������� �������� �����, ������������ ��� �� ������������� (������� ������� ������),
+                            // � ���������� �������� �������� �����, � ���������� ���������� �����������.
+                            if (captchaToken.val() === "") {
+                                e.preventDefault();
+                            }
+
+                            // ������ ����������� ������ ��� ���������� ����� (�� �������������� �������).
+                            let widgetId = $(this).closest("form").attr("data-yandex-captcha-id");
+                            if (widgetId) {
+                                window.smartCaptcha.execute(widgetId);
+                            }
+                        });
+
+                        $(this).attr("data-added-submit-event-handler", "Y");
+                    }
+                });
+            }
+
+            // ������������ ������ �� ���� ������ ���������� ��������� ��� yandex captcha (.tanais-yandexcaptcha).
+            function onloadTanaisYandexCaptchaInitialization() {
+                if (window.smartCaptcha) {
+                    let forms = $("form:has(.tanais-yandexcaptcha:not([data-testid]))");
+                    forms.each(function () {
+                        const captchaContainer = $(this).find(".tanais-yandexcaptcha");
+                        let options = tanaisYandexCaptchaOptions;
+
+                        // �������������� �������� ����� ����� ����������� ������������ ��� ��������� ������
+                        // ����������� ���������� ����� ������� �������� �����
+                        if (options.invisible) {
+                            options.callback = () => {
+                                BX.ready(() => {
+                                    $(this).find('[type="submit"]').trigger("click");
+                                });
+                            }
+                        }
+
+                        let widgetId = window.smartCaptcha.render(captchaContainer.get(0), options);
+
+                        // �.�. �������� �� �������� ����� ���� ���������,
+                        // ���������� ��������� ������������� ������� ��� ����������� ����������� (������� �����������, ������ � �.�.)
+                        $(this).attr("data-yandex-captcha-id", widgetId);
+                    });
+                }
+            }
+        </script>
+        
+
+
+
+<script src="/bitrix/templates/artfactor/components/bitrix/menu/af_horizontal_multilevel/script.js?1596477703470"></script>
+<script src="/bitrix/templates/artfactor/components/bitrix/menu/af_bottom_multilevel/script.js?1589042015470"></script>
+
+	
+    <script src="/bitrix/templates/artfactor/js/vendor/modernizr.js"></script>
+    <script src="/bitrix/templates/artfactor/js/chartist.min.js"></script>
+    
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(90900221, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+   });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/90900221" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+</head>
+<body 		class="
+						">
+
+<div id="panel"></div>
+    <header>
+        <div class="header-wrapper-adaptive">
+            <div class="container-adaptive">
+                <div class="wrapper clearfix nav-adaptive clearfix-none">
+
+                    <div class="hamburger-menu-mob">
+                        <svg id="reorder-option" xmlns="http://www.w3.org/2000/svg" width="21.858" height="18.216" viewBox="0 0 21.858 18.216">
+                            <g id="Group_93" data-name="Group 93" transform="translate(0 0)">
+                                <path id="Path_50" data-name="Path 50" d="M20.948,328.9H.911a.876.876,0,0,0-.641.271.875.875,0,0,0-.27.64v1.822a.875.875,0,0,0,.27.64.876.876,0,0,0,.641.27H20.948a.923.923,0,0,0,.911-.911v-1.822a.923.923,0,0,0-.911-.911Z" transform="translate(0 -314.325)" fill="#2496e2"/>
+                                <path id="Path_51" data-name="Path 51" d="M21.588,36.812a.875.875,0,0,0-.64-.27H.911a.875.875,0,0,0-.641.27.875.875,0,0,0-.27.64v1.822a.875.875,0,0,0,.27.64.875.875,0,0,0,.641.27H20.948a.923.923,0,0,0,.911-.911V37.453A.875.875,0,0,0,21.588,36.812Z" transform="translate(0 -36.542)" fill="#a9b3c9"/>
+                                <path id="Path_52" data-name="Path 52" d="M20.948,182.72H.911a.875.875,0,0,0-.641.27.875.875,0,0,0-.27.64v1.822a.875.875,0,0,0,.27.64.876.876,0,0,0,.641.271H20.948a.923.923,0,0,0,.911-.911v-1.822a.923.923,0,0,0-.911-.911Z" transform="translate(0 -175.434)" fill="#e4ad32"/>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <a id="logo" class="nav__logo" href="/" title="На главную страницу">
+                        <img src="/bitrix/templates/artfactor/imgs/Logo_new.svg" alt="Dallas Lock - система защиты информации от несанкционированного доступа">
+                    </a>
+
+                    <div class="nav-adaptive-list">
+                        <a class="nav__logo mobile" href="/" title="На главную страницу">
+                            <img src="/bitrix/templates/artfactor/imgs/Logo_new.svg" alt="Dallas Lock - система защиты информации от несанкционированного доступа">
+                        </a>
+
+                        <div class="nav-adaptive-container">
+                            
+<ul id="af_horizontal_multilevel_menu">
+	
+						<li class="parent"><a href="/about/" class="root-item"><div>Компания</div></a>
+                <div>
+					<div class="ololo"></div>
+					<ul class="container-adaptive">
+						
+	
+	
+	
+										<li><a href="/about/"><div>Компания</div></a></li>
+					
+	
+	
+	
+										<li><a href="/about/history.php"><div>История компании</div></a></li>
+					
+	
+	
+	
+										<li><a href="/about/litsenzii/"><div>Лицензии</div></a></li>
+					
+	
+	
+	
+										<li class="item-selected"><a href="/about/sertifikaty/"><div>Cертификаты</div></a></li>
+					
+	
+	
+	
+										<li><a href="/about/news/?Y=2026"><div>Новости</div></a></li>
+					
+	
+	
+	
+										<li><a href="/about/management/"><div>Руководство</div></a></li>
+					
+	
+	
+	
+										<li><a href="/about/partnery/"><div>Партнеры</div></a></li>
+					
+	
+	
+	
+										<li><a href="/bugbounty/"><div>BugBounty</div></a></li>
+					
+	
+	
+	
+										<li><a href="/about/confident/"><div>Политика конфиденциальности</div></a></li>
+					
+	
+	
+			</ul></div></li>	
+						<li class="parent"><a href="/products/produktovaya-lineyka/" class="root-item"><div>Продукты</div></a>
+                <div>
+					<div class="ololo"></div>
+					<ul class="container-adaptive">
+						
+	
+	
+	
+										<li><a href="/products/szi-dallas-lock-8-0/"><div>СЗИ Dallas Lock 8.0</div></a></li>
+					
+	
+	
+	
+										<li><a href="/products/szi-nsd-dallas-lock-linux/"><div>СЗИ Dallas Lock Linux</div></a></li>
+					
+	
+	
+	
+										<li><a href="/products/sdz-dallas-lock/"><div>СДЗ Dallas Lock</div></a></li>
+					
+	
+	
+	
+										<li><a href="/products/szi-vi-dallas-lock/"><div>СЗИ ВИ Dallas Lock</div></a></li>
+					
+	
+	
+	
+										<li><a href="/products/waf-dallas-lock/"><div>WAF DALLAS LOCK</div></a></li>
+					
+	
+	
+	
+										<li><a href="/products/nac-dallas-lock/"><div>NAC DALLAS LOCK</div></a></li>
+					
+	
+	
+	
+										<li><a href="/products/edinyy-tsentr-upravleniya/"><div>ЕЦУ Dallas Lock</div></a></li>
+					
+	
+	
+	
+										<li><a href="/products/faq/"><div>FAQ</div></a></li>
+					
+	
+	
+			</ul></div></li>	
+						<li class="parent"><a href="/resheniya/" class="root-item"><div>Решения</div></a>
+                <div>
+					<div class="ololo"></div>
+					<ul class="container-adaptive">
+						
+	
+	
+	
+										<li><a href="/resheniya/identifikatsiya-i-autentifikatsiya/"><div>Идентификация и аутентификация</div></a></li>
+					
+	
+	
+	
+										<li><a href="/resheniya/obespechenie-tselostnosti-informatsii/"><div>Контроль целостности средств&nbsp;ВТ</div></a></li>
+					
+	
+	
+	
+										<li><a href="/resheniya/upravlenie-dostupom/"><div>Управление доступом</div></a></li>
+					
+	
+	
+	
+										<li><a href="/resheniya/obespechenie-doverennoy-zagruzki/"><div>Обеспечение доверенной загрузки</div></a></li>
+					
+	
+	
+	
+										<li><a href="/resheniya/zashchita-ot-utechek-informatsii/"><div>Защита от утечек информации</div></a></li>
+					
+	
+	
+	
+										<li><a href="/resheniya/upravlenie-sobytiyami/"><div>Управление событиями</div></a></li>
+					
+	
+	
+	
+										<li><a href="/resheniya/obespechenie-dostupnosti-informatsii/"><div>Обеспечение доступности информации</div></a></li>
+					
+	
+	
+	
+										<li><a href="/resheniya/garantirovannoe-unichtozhenie-informatsii/"><div>Гарантированное уничтожение информации</div></a></li>
+					
+	
+	
+	
+										<li><a href="/resheniya/zashchita-virtualnoy-sredy/"><div>Защита виртуальной среды</div></a></li>
+					
+	
+	
+	
+										<li><a href="/resheniya/zashchita-mobilnoy-sredy/"><div>Защита мобильной среды</div></a></li>
+					
+	
+	
+	
+										<li><a href="/resheniya/zashchita-semnykh-nakopiteley/"><div>Защита съемных накопителей</div></a></li>
+					
+	
+	
+	
+										<li><a href="/resheniya/mezhsetevoe-ekranirovanie/"><div>Межсетевое экранирование</div></a></li>
+					
+	
+	
+	
+										<li><a href="/resheniya/obnaruzhenie-i-predotvraschenie-vtorzhenii/"><div>Обнаружение и предотвращение вторжений</div></a></li>
+					
+	
+	
+			</ul></div></li>	
+						<li class="parent"><a href="/services/" class="root-item"><div>Услуги</div></a>
+                <div>
+					<div class="ololo"></div>
+					<ul class="container-adaptive">
+						
+	
+	
+	
+										<li><a href="/services/tekhnicheskoe-soprovozhdenie/"><div>Техническое сопровождение</div></a></li>
+					
+	
+	
+	
+										<li><a href="/services/vnedrenie/"><div>Внедрение</div></a></li>
+					
+	
+	
+	
+										<li><a href="/services/obuchenie/"><div>Сертификация специалистов</div></a></li>
+					
+	
+	
+			</ul></div></li>	
+										<li><a href="/zakazchiki/" class="root-item"><div>Заказчики</div></a></li>
+					
+	
+	
+	
+						<li class="parent"><a href="/kupit/" class="root-item"><div>Купить</div></a>
+                <div>
+					<div class="ololo"></div>
+					<ul class="container-adaptive">
+						
+	
+	
+	
+										<li><a href="/kupit/"><div>Поиск партнера</div></a></li>
+					
+	
+	
+	
+										<li><a href="/kalkulyator/"><div>Калькулятор стоимости</div></a></li>
+					
+	
+	
+			</ul></div></li>	
+						<li class="parent"><a href="/contacts/" class="root-item"><div>Контакты</div></a>
+                <div>
+					<div class="ololo"></div>
+					<ul class="container-adaptive">
+						
+	
+	
+	
+										<li><a href="/contacts/index.php"><div>Контактная информация</div></a></li>
+					
+	
+	
+	
+										<li><a href="/contacts/feedback.php"><div>Задать вопрос</div></a></li>
+					
+	
+	
+	
+										<li><a href="/contacts/support.php"><div>Техническая поддержка</div></a></li>
+					
+	
+	
+	
+										<li><a href="/contacts/presskit/"><div>ПРЕСС-КИТ</div></a></li>
+					
+	
+	
+
+	</ul></div></li>
+</ul>
+<div class="menu-clear-left"></div>
+                        </div>
+
+                        <div class="nav-buttons">
+                            <div class="nav-buttons__item">
+                                <div class="search-btn">
+                                    <svg id="search" xmlns="http://www.w3.org/2000/svg" width="18.067" height="18.066" viewBox="0 0 18.067 18.066">
+                                        <path id="Path_18" data-name="Path 18" d="M17.665,15.7l-3.724-3.724a7.436,7.436,0,0,0,1.346-4.332,7.508,7.508,0,0,0-.6-2.97A7.486,7.486,0,0,0,10.613.606a7.618,7.618,0,0,0-5.939,0A7.485,7.485,0,0,0,.6,4.677a7.618,7.618,0,0,0,0,5.939,7.487,7.487,0,0,0,4.072,4.072,7.512,7.512,0,0,0,2.969.6,7.436,7.436,0,0,0,4.332-1.346L15.7,17.657a1.29,1.29,0,0,0,.977.413,1.39,1.39,0,0,0,.988-2.367Zm-6.585-4.62a4.684,4.684,0,0,1-3.436,1.428,4.685,4.685,0,0,1-3.436-1.428A4.684,4.684,0,0,1,2.78,7.647,4.684,4.684,0,0,1,4.207,4.21,4.684,4.684,0,0,1,7.644,2.782,4.685,4.685,0,0,1,11.08,4.21a4.684,4.684,0,0,1,1.428,3.436A4.684,4.684,0,0,1,11.08,11.083Z" transform="translate(0 -0.003)" fill="#08376d"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="nav-buttons__item">
+                                <div class="login-btn">
+                                                                            <a class="fancybox" href="#af_authorize">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="15.171" height="18.543" viewBox="0 0 15.171 18.543">
+                                                <g id="security" transform="translate(-36.548)">
+                                                    <path id="Path_122" data-name="Path 122" d="M51.35,8.8a1.219,1.219,0,0,0-.9-.369h-.421V5.9a5.677,5.677,0,0,0-1.738-4.161,5.85,5.85,0,0,0-8.323,0A5.677,5.677,0,0,0,38.234,5.9V8.428h-.421a1.259,1.259,0,0,0-1.264,1.264v7.586a1.259,1.259,0,0,0,1.264,1.264H50.455a1.259,1.259,0,0,0,1.264-1.264V9.693A1.218,1.218,0,0,0,51.35,8.8ZM47.5,8.428H40.762V5.9a3.248,3.248,0,0,1,.988-2.384,3.37,3.37,0,0,1,4.767,0A3.248,3.248,0,0,1,47.5,5.9Z" transform="translate(0)" fill="#08376d"/>
+                                                </g>
+                                            </svg>
+                                        </a>
+                                                                    </div>
+                            </div>
+                        </div>
+                        <div class="nav-search">
+                            <div class="search-form">
+<form action="/search/index.php">
+		<div class="input-search input-search-adaptive">
+				<input class="search-text"	type="text" name="q" value="" size="15" maxlength="50" placeholder="Поиск" />			<input class="search-butt" name="s" type="submit" value="" />
+			<span class="close-btn">&times;</span>
+	</div>
+	
+</form>
+</div>                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="menu-adaptive-dropdown">
+                <div class="container-adaptive">
+                    <ul class="">
+                        <li><a href="/products/produktovaya-lineyka/" class="menu-adaptive__link">Продуктовая линейка</a></li>
+                        <li><a href="/products/szi-dallas-lock-8-0/" class="menu-adaptive__link">СЗИ Dallas Lock</a></li>
+                        <li><a href="/products/szi-nsd-dallas-lock-linux/" class="menu-adaptive__link">СЗИ НСД Dallas Lock Linux</a></li>
+                        <li><a href="/products/sdz-dallas-lock/" class="menu-adaptive__link">СДЗ Dallas Lock</a></li>
+                        <li><a href="/products/szi-vi-dallas-lock/" class="menu-adaptive__link">СЗИ ВИ Dallas Lock</a></li>
+                        <li><a href="/products/waf-dallas-lock/" class="menu-adaptive__link">WAF Dallas Lock</a></li>
+                        <li><a href="/products/edinyy-tsentr-upravleniya/" class="menu-adaptive__link">ЕЦУ Dallas Lock</a></li>
+						<li><a href="/contacts/index.php" class="menu-adaptive__link">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="header-divider-adaptive">
+            <div class="header-divider__line header-divider__line-blue"></div>
+            <div class="header-divider__line header-divider__line-orange"></div>
+            <div class="header-divider__line header-divider__line-navy"></div>
+            <div class="header-divider__line header-divider__line-yellow"></div>
+        </div>
+
+    </header>
+    <div>
+					<div id="h1_box" >
+				<h1>Сертификаты</h1>
+			</div>
+		        <div id="content" class="clearfix">
+
+		
+		         	<aside >
+
+            
+            
+
+<ul id="af_left">
+<li id="item2" style=" " ><a  href="/products/produktovaya-lineyka/" style="color:#ffffff;" data-her="1" data-color-bg="color:rgba(255, 255, 255, 0.2);"><img src="/upload/uf/250/2500efca7c701518b1705ba9e10e6415.svg" />Продуктовая линейка</a><li id="item3" style=" " class="parent"><a style="color:#ffffff;" data-color-bg="color:rgba(255, 255, 255, 0.2);" class="parent" href="/products/szi-dallas-lock-8-0/">
+			<img src="/upload/uf/88e/88e6ec322bcfecf345f269fa8bcb5b5d.svg" /><span class="menu-link__text">СЗИ Dallas Lock 8.0</span></a><span></span><ul><li id="item" style=" " class="parent"><a style="color:#5c3d0d;" data-color-bg="f9b000" class="parent" href="/products/szi-dallas-lock-8-0/szi-ot-nsd-dallas-lock-8-0-k/">
+			<img src="" /><span class="menu-link__text">СЗИ Dallas Lock 8.0‑K</span></a><span class="second_span"></span><ul><li id="item42" style=" " ><a  href="/products/skn-dallas-lock/?ver=k" style="color:#5c3d0d;" data-her="1" data-color-bg="f9b000"><img src="" />СКН Dallas Lock</a><li id="item40" style=" " ><a  href="/products/me-dallas-lock/?ver=k" style="color:#5c3d0d;" data-her="1" data-color-bg="f9b000"><img src="" />МЭ Dallas Lock</a><li id="item41" style=" " ><a  href="/products/sistema-obnaruzheniya-i-predotvrashcheniya-vtorzheniy/?ver=k" style="color:#5c3d0d;" data-her="1" data-color-bg="f9b000"><img src="" />СОВ Dallas Lock</a><li id="item76" style=" " ><a  href="/products/sredstvo-obnaruzheniya-i-reagirovaniya/?ver=k" style="color:#5c3d0d;" data-her="1" data-color-bg="f9b000"><img src="" />СОР Dallas Lock</a><li id="item51" style=" " ><a  href="/products/rk-dallas-lock/?ver=k" style="color:#5c3d0d;" data-her="1" data-color-bg="f9b000"><img src="" />РК Dallas Lock</a></ul><li id="item" style=" " class="parent"><a style="color:#5c3d0d;" data-color-bg="f9b000" class="parent" href="/products/szi-dallas-lock-8-0/szi-ot-nsd-dallas-lock-8-0-s/">
+			<img src="" /><span class="menu-link__text">СЗИ Dallas Lock 8.0‑С</span></a><span class="second_span"></span><ul><li id="item42" style=" " ><a  href="/products/skn-dallas-lock/" style="color:#5c3d0d;" data-her="1" data-color-bg="f9b000"><img src="" />СКН Dallas Lock</a><li id="item40" style=" " ><a  href="/products/me-dallas-lock/" style="color:#5c3d0d;" data-her="1" data-color-bg="f9b000"><img src="" />МЭ Dallas Lock</a><li id="item41" style=" " ><a  href="/products/sistema-obnaruzheniya-i-predotvrashcheniya-vtorzheniy/" style="color:#5c3d0d;" data-her="1" data-color-bg="f9b000"><img src="" />СОВ Dallas Lock</a><li id="item76" style=" " ><a  href="/products/sredstvo-obnaruzheniya-i-reagirovaniya/" style="color:#5c3d0d;" data-her="1" data-color-bg="f9b000"><img src="" />СОР Dallas Lock</a><li id="item51" style=" " ><a  href="/products/rk-dallas-lock/" style="color:#5c3d0d;" data-her="1" data-color-bg="f9b000"><img src="" />РК Dallas Lock</a></ul><li id="item" style=" " ><a  href="/products/szi-dallas-lock-8-0/predydushchie-versii/" style="color:#5c3d0d;" data-her="1" data-color-bg="f9b000"><img src="" />Предыдущие версии</a></ul><li id="item4" style=" " class="parent"><a style="color:#ffffff;" data-color-bg="color:rgba(255, 255, 255, 0.2);" class="parent" href="/products/szi-nsd-dallas-lock-linux/">
+			<img src="/upload/uf/e7d/e7d7ad901b516da74807564ed2f38e41.svg" /><span class="menu-link__text">СЗИ Dallas Lock Linux</span></a><span></span><ul><li id="item" style=" " ><a  href="" style="color:#ffffff;" data-her="1" data-color-bg="color:rgba(255, 255, 255, 0.2);"><img src="" /></a><li id="item67" style=" " ><a  href="/products/skn-dallas-lock-linux/" style="color:#ffffff;" data-her="1" data-color-bg="color:rgba(255, 255, 255, 0.2);"><img src="" />СКН Dallas Lock Linux</a><li id="item68" style=" " ><a  href="/products/me-dallas-lock-linux/" style="color:#ffffff;" data-her="1" data-color-bg="color:rgba(255, 255, 255, 0.2);"><img src="" />МЭ Dallas Lock Linux</a><li id="item69" style=" " ><a  href="/products/sistema-obnaruzheniya-i-predotvrashcheniya-vtorzheniy-linux/" style="color:#ffffff;" data-her="1" data-color-bg="color:rgba(255, 255, 255, 0.2);"><img src="" />СОВ Dallas Lock Linux</a><li id="item77" style=" " ><a  href="/products/sredstvo-obnaruzheniya-i-reagirovaniya-lnux/" style="color:#ffffff;" data-her="1" data-color-bg="color:rgba(255, 255, 255, 0.2);"><img src="" />СОР Dallas Lock Linux</a></ul><li id="item5" style=" " class="parent"><a style="color:#ffffff;" data-color-bg="color:rgba(255, 255, 255, 0.2);" class="parent" href="/products/sdz-dallas-lock/">
+			<img src="/upload/uf/1a0/1a095247763e922895ebc4419c127b96.svg" /><span class="menu-link__text">СДЗ Dallas Lock</span></a><span></span><ul><li id="item" style=" " ><a  href="/products/sdz-dallas-lock/sdz-pr-dallas-lock/" style="color:#ffffff;" data-her="1" data-color-bg="color:rgba(255, 255, 255, 0.2);"><img src="" />СДЗ ПР Dallas Lock</a><li id="item" style=" " ><a  href="/products/sdz-dallas-lock/sdz-ub-dallas-lock/" style="color:#ffffff;" data-her="1" data-color-bg="color:rgba(255, 255, 255, 0.2);"><img src="" />СДЗ УБ Dallas Lock</a></ul><li id="item6" style=" " ><a  href="/products/szi-vi-dallas-lock/" style="color:#ffffff;" data-her="1" data-color-bg="color:rgba(255, 255, 255, 0.2);"><img src="/upload/uf/e9f/e9f3c179904f3daee40e0dedab15e9c7.svg" />СЗИ ВИ Dallas Lock</a><li id="item63" style=" " ><a  href="/products/waf-dallas-lock/" style="color:#ffffff;" data-her="1" data-color-bg="color:rgba(255, 255, 255, 0.2);"><img src="/upload/uf/fd5/h6lfm3rnw300bak90r6hbpxaknlxmv56.svg" />WAF Dallas Lock</a><li id="item79" style=" " ><a  href="/products/nac-dallas-lock/" style="color:#ffffff;" data-her="1" data-color-bg="color:rgba(255, 255, 255, 0.2);"><img src="/upload/uf/3c7/s2kt9jue5x62ophaogagf0q4427u9tqa.svg" />NAC Dallas Lock</a><li id="item78" style=" " class="parent"><a style="color:#ffffff;" data-color-bg="color:rgba(255, 255, 255, 0.2);" class="parent" href="/products/edinyy-tsentr-upravleniya/">
+			<img src="/upload/uf/4fb/0doknq6duo69y4gzimvfo84a94xo1dz1.svg" /><span class="menu-link__text">ЕЦУ Dallas Lock</span></a><span></span><ul><li id="item" style=" " ><a  href="/products/server-bezopasnosti/" style="color:#ffffff;" data-her="1" data-color-bg="color:rgba(255, 255, 255, 0.2);"><img src="" />Предыдущие версии</a></ul></ul>
+
+																																																																																																				            			</aside>
+     	            <div class="container-adaptive">
+                <section class="clearfix">
+											<ul id="af_breadcrumb"><li><a href="/" title="Главная">Главная</a></li><li><a href="/about/" title="Компания">Компания</a></li><li><span>Сертификаты</span></li></ul>										<article>
+            
+                        <!-- #WORKAREA# -->
+
+<!--							<script>-->
+<!--                  $(document).ready(function(){-->
+<!--                      $(".nav-hamburger-container").click(function(){-->
+<!--                          $(this).toggleClass("is-active");-->
+<!--                          $(".nav-items-wrapper").slideToggle();-->
+<!--                      });-->
+<!---->
+<!--                      var link = $("#af_horizontal_multilevel_menu > li.parent > a");-->
+<!--                      $(link).click(function (e) {-->
+<!--                          e.preventDefault();-->
+<!--                      });-->
+<!---->
+<!--                      $("#af_horizontal_multilevel_menu > li").click(function(){-->
+<!--                          $(this).find(".mob-dropdown").toggleClass("is-active");-->
+<!--                      });-->
+<!--                  })-->
+<!--							</script>-->
+
+<div id="accordion" class="sertif">
+	<div class="accordionButton table">
+		<div class="row">
+			<div style="float:left" class="col">
+				<div class="icon">
+				</div>
+			</div>
+			<div style="float:left" class="col title1">
+ <span>Сертификаты Федеральной службы по техническому и экспортному контролю<br>
+				 (ФСТЭК России)</span> <span class="closeCross"></span>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+	</div>
+	<div class="accordionContent table">
+		<div class="row">
+			 			<div class="fstek-note clear">
+				 Документы в хорошем качестве доступны из Личного кабинета пользователя после авторизации. <br>
+ <a href="#af_authorize" class="fancybox"> Войти в личный кабинет</a> или <a href="/reg/"> зарегистрироваться </a>.
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/cp/dokumentatsiya/sertifikaty/images/sert-4863-WAF-blur.png" width="300" height="500"><img width="150" src="/cp/dokumentatsiya/sertifikaty/images/sert-4863-WAF-blur.png" height="210"> </a>
+				<p>
+ <b>WAF Dallas Lock</b><br>
+					 Сертификат ФСТЭК России<br>
+					 № 4863 от 8 октября 2024 г. на соответствие по 4 классу защиты МЭ, 4 классу защиты СОВ уровня сети и 4 уровню доверия.
+				</p>
+			</div>
+			 			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			 			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/4b1/sert-szivi-3837-blur.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/4b1/sert-szivi-3837-blur.jpg" height="210"> </a>
+				<p>
+ <b>СЗИ ВИ Dallas Lock</b><br>
+					 Сертификат ФСТЭК России<br>
+					 № 3837 от 18 декабря 2017 г. на соответствие 5 классу защищенности от НСД и 4 уровню доверия.<br>
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/sert-sdz-pr-blured.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/sert-sdz-pr-blured.jpg" height="210"></a>
+				<p>
+ <b>СДЗ ПР Dallas Lock</b><br>
+					 Сертификат ФСТЭК России<br>
+					 № 3666 от 25 ноября 2016 г. на соответствие требованиям к СДЗ по 2 классу защиты в соответствии с профилем защиты ИТ.СДЗ.ПР2.ПЗ и 2 уровню контроля отсутствия НДВ.
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/sert-sdz-ub-4786-blured.png" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/sert-sdz-ub-4786-blured.png" height="210"></a>
+				<p>
+ <b>СДЗ УБ Dallas Lock</b><br>
+					 Сертификат ФСТЭК России<br>
+					 № 4786 от 13 марта 2024 г. на соответствие требованиям к СДЗ по 2 уровню доверия, профилю защиты средства доверенной загрузки уровня базовой системы ввода-вывода второго класса защиты ИТ.СДЗ.УБ2.ПЗ.
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/sert-3594-dll-blur-2025.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/sert-3594-dll-blur-2025.jpg" height="210"></a>
+				<p>
+ <b>СЗИ НСД Dallas Lock Linux</b><br>
+					 Сертификат ФСТЭК России<br>
+					 № 3594 от 4 июля 2016 г.&nbsp;на соответствие&nbsp;5 классу защищенности СВТ от НСД, классу защиты МЭ ИТ.МЭ.В4.П3, классу защиты СКН ИТ.СКН.П4.ПЗ, классу защиты СОВ ИТ.СОВ.У4.ПЗ, 4 уровню доверия.
+				</p>
+			</div>
+			 			<div class="clear">
+			</div>
+		</div>
+		<div class="clear">
+		</div>
+		<div class="row">
+			 			<div class="col">
+ <a class="fancybox" rel="group" href="/cp/dokumentatsiya/sertifikaty/images/sert-2945-DL8.0-C-blur.png" width="300" height="500"><img width="150" src="/cp/dokumentatsiya/sertifikaty/images/sert-2945-DL8.0-C-blur.png" height="210"></a>
+				<p>
+ <b>СЗИ Dallas Lock 8.0-С</b><br>
+					 Сертификат ФСТЭК России<br>
+					 № 2945 от 16 августа 2013 г. на соответствие 2 уровню доверия, 3 классу защищенности от НСД, классу защиты МЭ ИТ.МЭ.В4.П3, классу защиты СОВ ИТ.СОВ.У4.ПЗ, классу защиты СКН ИТ.СКН.П2.ПЗ и&nbsp;СКН ИТ.СКН.Н4.ПЗ.
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/cp/dokumentatsiya/sertifikaty/images/sert-2720-DL8.0-K-blur.png" width="300" height="500"><img width="150" src="/cp/dokumentatsiya/sertifikaty/images/sert-2720-DL8.0-K-blur.png" height="210"></a>
+				<p>
+ <b>СЗИ Dallas Lock 8.0-K</b><br>
+					 Сертификат ФСТЭК России<br>
+					 № 2720 от 25 сентября 2012 г. на соответствие 4 уровню доверия, 5 классу защищенности от НСД, классу защиты МЭ ИТ.МЭ.В4.П3, классу защиты СОВ ИТ.СОВ.У4.ПЗ, классу защиты СКН ИТ.СКН.П4.ПЗ, ИТ.СКН.Н4.ПЗ.
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/sert fstec DL7.7.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/sert fstec DL7.7.jpg" height="210"> </a>
+				<p>
+ <b>СЗИ Dallas Lock 7.7</b><br>
+					 Сертификат ФСТЭК России<br>
+					 № 2209 от 19 ноября 2010 г. на соответствие 2 уровню контроля отсутствия НДВ и 3 классу защищенности от НСД. <br>
+ <span style="color: #ff0000;">Cрок действия истек.&nbsp;Продление не планируется.</span>
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/sert fstec DL7.5.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/sert fstec DL7.5.jpg" height="210"> </a>
+				<p>
+ <b>СЗИ Dallas Lock 7.5</b><br>
+					 Сертификат ФСТЭК России<br>
+					 № 1685 от 18 сентября 2008 г. на соответствие 2 уровню контроля отсутствия НДВ и 3 классу защищенности от НСД. <br>
+ <span style="color: #ff0000;">Cрок действия истек.&nbsp;Продление не планируется.</span>
+				</p>
+			</div>
+			 			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			 			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/sert fstec DL7.0.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/sert fstec DL7.0.jpg" height="210"> </a>
+				<p>
+ <b>СЗИ Dallas Lock 7.0</b><br>
+					 Сертификат ФСТЭК России № 896 от 6 мая 2004 г. на соответствие 3 уровню контроля отсутствия НДВ и 4 классу защищенности от НСД. <span style="color: #ff0000;">Cрок действия истек.&nbsp;Продление не планируется.</span>
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/sert fstec DL6.0.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/sert fstec DL6.0.jpg" height="210"> </a>
+				<p>
+ <b>СЗИ Dallas Lock 6.0</b><br>
+					 Сертификат ФСТЭК России № 762 от 21 июня 2003 г. на соответствие 3 уровню контроля отсутствия НДВ и 4 классу защищенности от НСД. <span style="color: #ff0000;">Cрок действия истек.&nbsp;Продление не планируется.</span>
+				</p>
+			</div>
+			 			<div class="clear">
+			</div>
+		</div>
+		<div class="clear">
+		</div>
+	</div>
+	<div class="accordionButton table">
+		<div class="row">
+			<div style="float:left" class="col">
+				<div class="icon3">
+				</div>
+			</div>
+			<div style="float:left" class="col title6">
+ <span>Сертификаты Министерства обороны Российской Федерации <br>
+				 (Минобороны России)</span> <span class="closeCross"></span>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+	</div>
+	<div class="accordionContent table">
+		<div class="row">
+			 			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/Boxes.png" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/Boxes.png" height="210"> </a>
+				<p>
+ <b>СДЗ Dallas Lock</b><br>
+					 Сертификат Минобороны России<br>
+					 № 7392 от 28 марта 2025 г. на соответствие профилю защиты ИТ.СДЗ.ПР2.ПЗ, по 2 классу защиты СДЗ, 2 уровню контроля отсутствия НДВ, РДВ, КИКТ.</p></div><div class="col"><p><br>
+				</p>
+			</div>
+			 			<div class="clear">
+			</div>
+		</div>
+		<div class="clear">
+		</div>
+	</div>
+	<div class="accordionButton table">
+		<div class="row">
+			<div style="float:left" class="col">
+				<div class="icon4">
+				</div>
+			</div>
+			<div style="float:left" class="col title5">
+				 Сертификаты системы менеджмента качества
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+	</div>
+	<div class="accordionContent table">
+		<div class="row">
+
+<div class="col">
+	<a class="fancybox" rel="group" href="/upload/medialibrary/certif/sert-27001-2021.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/sert-27001-2021.jpg" height="210"></a>
+				   <p>
+	<b>Сертификат системы менеджмента качества</b><br>
+						ГОСТ Р ИСО/МЭК 27001-2021
+				   </p>
+			   </div>
+
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/certificate-249-9001-confident-1.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/certificate-249-9001-confident-1.jpg" height="210"></a>
+				<p>
+ <b>Сертификат системы менеджмента качества</b><br>
+					 ISO 9001:2015 (ГОСТ Р ИСО 9001-2015)
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/certificate-249-9001-confident-2.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/certificate-249-9001-confident-2.jpg" height="210"></a>
+				<p>
+ <b>Приложение к сертификату системы менеджмента качества</b><br>
+					 ISO 9001:2015 (ГОСТ Р ИСО 9001-2015)
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/certificate-250-gost-rv-confident.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/certificate-250-gost-rv-confident.jpg" height="210"></a>
+				<p>
+ <b>Сертификат системы менеджмента качества</b><br>
+					 СДС.ФР.СМ.00250.23 (ГОСТ РВ 0015-002-2020)
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+	</div>
+	<div class="accordionButton table">
+		<div class="row">
+			<div style="float:left" class="col">
+				<div class="icon5">
+				</div>
+			</div>
+			<div style="float:left" class="col title6" id="sert-compatibility">
+				 Сертификаты совместимости<span class="closeCross"></span>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+	</div>
+	<div class="accordionContent table">
+<div class="row">
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/sert_SZI-NSD-DL-8.0_SearchInform.png" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SZI-NSD-DL-8.0_SearchInform.png" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 СЗИ НСД Dallas Lock 8.0 — <br>
+			 SearchInform
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_SZI-VI-Dallas-Lock_zVirt.png" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SZI-VI-Dallas-Lock_zVirt.png" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СЗИ ВИ Dallas Lock — <br>
+						zVirt
+	</p>
+</div>
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_SZI-VI-Dallas-Lock_zVirt-SE.png" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SZI-VI-Dallas-Lock_zVirt-SE.png" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СЗИ ВИ Dallas Lock — <br>
+						zVirt SE
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_SZI-NSD-DLL_OS-Alt-SP.png" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SZI-NSD-DLL_OS-Alt-SP.png" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СЗИ НСД Dallas Lock Linux — <br>
+						операционная система Альт СП
+	</p>
+</div>
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/sert_Astra-Linux-Special-Edition-10015-01-1.8_Dallas-Lock-Linux-6.13.150.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_Astra-Linux-Special-Edition-10015-01-1.8_Dallas-Lock-Linux-6.13.150.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 Dallas Lock Linux 6.13.150 — <br>
+			 Astra Linux Special Edition РУСБ.10015-01 (очередное обновление 1.8)
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sdz-uub-depo-2026.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sdz-uub-depo-2026.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ УБ Dallas Lock — <br>
+						«ДЕПО Электроникс»
+	</p>
+</div>
+
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_SDZ-PR-DL_centr-otkr-razrabotok.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SDZ-PR-DL_centr-otkr-razrabotok.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						ООО «Центр открытых разработок»
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_WAF-DL_AMUR.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_WAF-DL_AMUR.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						WAF Dallas Lock — <br>
+						«AMUR»
+	</p>
+</div>
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/sert_Astra-Special-Edition_Dallas Lock Linux-6.13.150.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_Astra-Special-Edition_Dallas Lock Linux-6.13.150.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 Astra Special Edition РУСБ.10015-01 (очередное обновление 1.7) — <br>
+			 Dallas Lock Linux - 6.13.150
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_sdz-pr-dl_ipc2u.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_sdz-pr-dl_ipc2u.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						ООО «АйПиСи2Ю»
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/ecu-DallasLock_RuSIEM-4.4.0.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/ecu-DallasLock_RuSIEM-4.4.0.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						ЕЦУ Dallas Lock — <br>
+						RuSIEM 4.4.0
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-DLLinux-6.13.150astra.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-DLLinux-6.13.150astra.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						Операционная система специального назначения Astra Linux Special Edition РУСБ.10015-01 (очередное обновление 1.8)  — <br>
+						Dallas Lock Linux 6.13.150 (без использования модуля защиты информации от НСД)
+	</p>
+</div>
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/sert_sdz-pr-dl_revotech.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_sdz-pr-dl_revotech.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 СДЗ ПР Dallas Lock — <br>
+			 ООО «Ревотех»
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-sdz-pr-dl_ooo-nil-ap.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-sdz-pr-dl_ooo-nil-ap.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						ООО «НИЛ АП»
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-sdz-ub-dl_ooo-nil-ap.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-sdz-ub-dl_ooo-nil-ap.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ УБ Dallas Lock — <br>
+						ООО «НИЛ АП»
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-sdz-pr_RTSoft.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-sdz-pr_RTSoft.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						ООО «РТСофт-ВС»
+	</p>
+</div>
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/sert-sdz-ub_RTSoft.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-sdz-ub_RTSoft.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 СДЗ УБ Dallas Lock — <br>
+			 ООО «РТСофт-ВС»
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/SDZ-PR-DallasLock_YADRO.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/SDZ-PR-DallasLock_YADRO.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						«YADRO»
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/SDZ-UB-DallasLock_YADRO.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/SDZ-UB-DallasLock_YADRO.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ УБ Dallas Lock — <br>
+						«YADRO»
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_SDZ-UB-DL_DEPO-Electronics.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SDZ-UB-DL_DEPO-Electronics.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ УБ Dallas Lock — <br>
+						ДЕПО Электроникс
+	</p>
+</div>
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/sert_SDZ-PR-DL_DEPO-Electronics.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SDZ-PR-DL_DEPO-Electronics.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 СДЗ ПР Dallas Lock — <br>
+			 ДЕПО Электроникс
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_WAF-Dallas-Lock_servery-DEPO.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_WAF-Dallas-Lock_servery-DEPO.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						WAF Dallas Lock — <br>
+						Серверы ДЕПО
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_SZI-VI-DallasLock_SpaceVM.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SZI-VI-DallasLock_SpaceVM.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СЗИ ВИ Dallas Lock — <br>
+						Облачная платформа SpaceVM
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/R-Vision-SIEM_SZI-VI-DallasLock.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/R-Vision-SIEM_SZI-VI-DallasLock.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						R-Vision SIEM — <br>
+						СЗИ ВИ Dallas Lock
+	</p>
+</div>
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/sert_SDZ-UB-DL_FEM.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SDZ-UB-DL_FEM.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 СДЗ УБ Dallas Lock — <br>
+			 ФЭМ
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_SDZ-PR-DL_FEM.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SDZ-PR-DL_FEM.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						ФЭМ
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/ECU-Dallas-Lock_MaxPatrol-SIEM.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/ECU-Dallas-Lock_MaxPatrol-SIEM.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						ЕЦУ Dallas Lock — <br>
+						MaxPatrol SIEM
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/SZI-NSD-Dallas-Lock-8.0_MaxPatrol-SIEM.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/SZI-NSD-Dallas-Lock-8.0_MaxPatrol-SIEM.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СЗИ НСД Dallas Lock 8.0 — <br>
+						MaxPatrol SIEM
+	</p>
+</div>
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/sert_sdz-pr_DEPO_22.08.25.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_sdz-pr_DEPO_22.08.25.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 СДЗ ПР Dallas Lock — <br>
+			 Рабочие станции DEPO 
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-ECU-DL_Savrus.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-ECU-DL_Savrus.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						ЕЦУ Dallas Lock — <br>
+						Саврус
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-SZI-NSD-DL_Savrus.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-SZI-NSD-DL_Savrus.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СЗИ НСД Dallas Lock — <br>
+						Саврус
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-kaspersky-DL-8.0-ecu.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-kaspersky-DL-8.0-ecu.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						Kaspersky Unifed Monitoring and Analysis Platform — <br>
+						Dallas Lock 8.0, ЕЦУ Dallas Lock
+	</p>
+</div>
+
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sdz-ub-IPC2U.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sdz-ub-IPC2U.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ УБ Dallas Lock — <br>
+						IPC2U
+	</p>
+</div>
+</div>
+
+<div class="row">
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-ecu-jatoba.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-ecu-jatoba.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						ЕЦУ Dallas Lock — <br>
+						СУБД Jatoba
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_SDZ-PR-DL_Delta-Solutions.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SDZ-PR-DL_Delta-Solutions.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						Delta Solutions
+	</p>
+</div>
+
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-SDZ-PR-DL_servery-DEPO.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-SDZ-PR-DL_servery-DEPO.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						Серверы DEPO
+	</p>
+</div>
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/Sert_szi-vi-dl_os-red-os-8.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/Sert_szi-vi-dl_os-red-os-8.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 СЗИ ВИ Dallas Lock — <br>
+			 операционная система РЕД ОС версии 8
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/SDZ-PR-DL_Aqarius.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/SDZ-PR-DL_Aqarius.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						Аквариус
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/SDZ-UB-DL_Aqarius.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/SDZ-UB-DL_Aqarius.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ УБ Dallas Lock — <br>
+						Аквариус
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-szi-DL-Linux_OS-Alt.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-szi-DL-Linux_OS-Alt.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СЗИ Dallas Lock Linux — <br>
+						Операционная система Альт СП
+	</p>
+</div>
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/SZI_NSD_Dallas_Lock_Linux_Red_OS_8с.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/SZI_NSD_Dallas_Lock_Linux_Red_OS_8с.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 СЗИ Dallas Lock Linux — <br>
+			 операционная система РЕД ОС версии 8 (сертифицированная редакция)
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-SDZ-PR-DL_IRU.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-SDZ-PR-DL_IRU.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						IRU
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_SDZ-PR-DL_AMUR.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SDZ-PR-DL_AMUR.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						«AMUR»
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_OS-Astra-Linux-Special-Edition-1.8_Dallas-Lock-Linux–5.8.306.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_OS-Astra-Linux-Special-Edition-1.8_Dallas-Lock-Linux–5.8.306.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						Операционная система специального назначения Astra Linux Special Edition РУСБ.10015-01 (очередное обновление 1.8)  — <br>
+						Dallas Lock Linux 5.8.306 (без использования модуля системы защиты информации от НСД)
+	</p>
+</div>
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/sert_OS-Astra-Linux-Special-Edition-1.7_Dallas-Lock-Linux–5.8.306.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_OS-Astra-Linux-Special-Edition-1.7_Dallas-Lock-Linux–5.8.306.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 Операционная система специального назначения Astra Linux Special Edition РУСБ.10015-01 (очередное обновление 1.8) — <br>
+			 Dallas Lock Linux 5.8.306 (без использования модуля системы защиты информации от НСД)
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_KOMRAD-Enterprise-SIEM_DL-8.0-K-S.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_KOMRAD-Enterprise-SIEM_DL-8.0-K-S.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						KOMRAD Enterprise SIEM  — <br>
+						СЗИ НСД Dallas Lock 8.0 редакции «К» и «С»
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_KOMRAD-Enterprise-SIEM_ECU-DL.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_KOMRAD-Enterprise-SIEM_ECU-DL.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						KOMRAD Enterprise SIEM — <br>
+						ЕЦУ Dallas Lock
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_SDZ-PR-DL_PAK-Guardant-ID-v.2.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SDZ-PR-DL_PAK-Guardant-ID-v.2.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						ПАК «Guardant ID» v.2
+	</p>
+</div>
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/sert_SDZ-ub-DL_AO-RAMEK.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SDZ-ub-DL_AO-RAMEK.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 СДЗ УБ Dallas Lock — <br>
+			 АО «РАМЭК-ВС»
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-SDZ-UB-DL_IntehPro.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-SDZ-UB-DL_IntehPro.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ УБ Dallas Lock — <br>
+						ИнтехПро
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-EZU-DL_RED-ADM.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-EZU-DL_RED-ADM.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						ЕЦУ Dallas Lock — <br>
+						система централизованного управления ИТ-инфраструктурой РЕД АДМ версии 2
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-szi-DLL_RED-ADM.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-szi-DLL_RED-ADM.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СЗИ Dallas Lock Linux — <br>
+						система централизованного управления ИТ-инфраструктурой РЕД АДМ версии 2
+	</p>
+</div>
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/sert_sdz-pr-DL_Getac-Technology-Corp.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_sdz-pr-DL_Getac-Technology-Corp.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 СДЗ ПР Dallas Lock — <br>
+			 «Getac Technology Corp»
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_SDZ-PR-Dallas-Lock_TONK.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SDZ-PR-Dallas-Lock_TONK.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						ТОНК
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_WAF-Dallas-Lock_Utinet.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_WAF-Dallas-Lock_Utinet.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						WAF Dallas Lock — <br>
+						Utinet
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_szi-vi-DL_red-virtualisazia.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_szi-vi-DL_red-virtualisazia.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СЗИ ВИ Dallas Lock — <br>
+						РЕД Виртуализация
+	</p>
+</div>
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/sert-szi-nsd-DL_ESMART.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-szi-nsd-DL_ESMART.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 СЗИ НСД Dallas Lock — <br>
+			 ESMART
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-szi-nsd-Dallas-Lock-Linux-(4.6.230)_MSWSfera-arm-9.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-szi-nsd-Dallas-Lock-Linux-(4.6.230)_MSWSfera-arm-9.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СЗИ НСД Dallas Lock Linux (4.6.230) — <br>
+						операционные системы МСВСфера АРМ 9 и МСВСфера Сервер 9
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_sdz-pr-DL_SRV-LEGION.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_sdz-pr-DL_SRV-LEGION.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						Серверы «SRV-LEGION»
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_sdz-pr_servery-triniti.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_sdz-pr_servery-triniti.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						Серверы «Тринити»
+	</p>
+</div>
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/sert_sdz-pr_Utinet-Corenetic_18.08.25.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_sdz-pr_Utinet-Corenetic_18.08.25.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 СДЗ ПР Dallas Lock — <br>
+			 Сервер серии «Utinet Corenetic»
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-DL8.0_ReSIEM-4.4.4_11.06.25.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-DL8.0_ReSIEM-4.4.4_11.06.25.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						Dallas Lock 8.0 — <br>
+						RuSIEM 4.4.4
+	</p>
+</div>
+
+
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/sert-f+_sdz.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-f+_sdz.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 СДЗ Dallas Lock — <br>
+			 F+ tech
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert-SDZ-PR- Dallas-Lock_IRBIS.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-SDZ-PR- Dallas-Lock_IRBIS.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						IRBIS 
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_szi-nsd_OS-MSVSfera.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_szi-nsd_OS-MSVSfera.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СЗИ НСД Dallas Lock — <br>
+						операционные системы «МСВСфера АРМ» 9 и «МСВСфера Сервер» 9
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/Sert_SZI_NSD_DLL_Alt_Domen.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/Sert_SZI_NSD_DLL_Alt_Domen.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СЗИ НСД Dallas Lock Linux — <br>
+						Альт Домен
+	</p>
+</div>
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/sert_ECU_DL_OS_Alt_SP.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_ECU_DL_OS_Alt_SP.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 ЕЦУ Dallas Lock — <br>
+			 операционная система Альт СП
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_ECU_DL_OS_Alt.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_ECU_DL_OS_Alt.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						ЕЦУ Dallas Lock — <br>
+						операционные системы Альт
+	</p>
+</div>
+
+<!-- <div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/SZI-HSD-Dallas-Lock-Linux_MSVSfera9.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/SZI-HSD-Dallas-Lock-Linux_MSVSfera9.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СЗИ НСД Dallas Lock Linux (4.6.230) — <br>
+						операционные системы «МСВСфера АРМ» 9 и «МСВСфера Сервер» 9
+	</p>
+</div> -->
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sert_ECU-ITSM_RED-ADM.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_ECU-ITSM_RED-ADM.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						Программный продукт ЕЦУ ITSM — <br>
+						Система централизованного управления ИТ-инфраструктурой РЕД АДМ
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/ECU_Dallas-Lock_IK3-3.0.280.0.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/ECU_Dallas-Lock_IK3-3.0.280.0.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						ЕЦУ Dallas Lock ИК3 — <br>
+						3.0.280.0
+	</p>
+</div>
+
+	
+	<div class="clear"> </div>
+</div>
+
+<div class="row">
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/ECU-Dallas-Lock_SUBD-Proxima-DB.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/ECU-Dallas-Lock_SUBD-Proxima-DB.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						ЕЦУ Dallas Lock — <br>
+						СУБД Proxima DB
+	</p>
+</div>
+
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/R-Vision-SIEM_ecu_Dallas-Lock.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/R-Vision-SIEM_ecu_Dallas-Lock.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						ЕЦУ Dallas Lock — <br>
+						R-Vision SIEM
+	</p>
+</div>
+
+	<div class="col">
+		<a rel="group" href="/upload/medialibrary/certif/R-Vision_SIEM-szi_nsd.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/R-Vision_SIEM-szi_nsd.jpg" height="210"></a>
+		<p>
+			<b>Сертификат совместимости</b><br>
+			 СЗИ НСД Dallas Lock 8.0 — <br>
+			 R-Vision SIEM
+		</p>
+	</div>
+	<div class="clear"> </div>
+</div>
+
+		<div class="row">
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sdz-ub-Dallas-Lock-ICL.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sdz-ub-Dallas-Lock-ICL.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ УБ Dallas Lock — <br>
+						ICL
+	</p>
+</div>
+<div class="col">
+	<a rel="group" href="/upload/medialibrary/certif/sdz-pr-Dallas-Lock-ICL.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sdz-pr-Dallas-Lock-ICL.jpg" height="210"></a>
+	<p>
+		<b>Сертификат совместимости</b><br>
+						СДЗ ПР Dallas Lock — <br>
+						ICL
+	</p>
+</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/SDZ-PR_Dallas-Lock_CyberBook.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/SDZ-PR_Dallas-Lock_CyberBook.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ ПР Dallas Lock — <br>
+					 CyberBook
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sdz-ub_gigant.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sdz-ub_gigant.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ УБ Dallas Lock — <br>
+					 Гигант
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sdz_pr_graviton4.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sdz_pr_graviton4.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ ПР Dallas Lock — <br>
+					 оборудование Гравитон
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sdz_pr_graviton3.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sdz_pr_graviton3.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ ПР Dallas Lock — <br>
+					 оборудование Гравитон
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sdz_pr_graviton1.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sdz_pr_graviton1.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ ПР Dallas Lock — <br>
+					 оборудование Гравитон
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sdz_pr_graviton2.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sdz_pr_graviton2.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ ПР Dallas Lock — <br>
+					 оборудование Гравитон
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/SDZ_UB_INFERIT.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/SDZ_UB_INFERIT.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ УБ Dallas Lock — <br>
+					 INFERIT
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/SDZ_PR_INFERIT.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/SDZ_PR_INFERIT.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ ПР Dallas Lock — <br>
+					 INFERIT
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert_SZI_NSD-RED_OS8.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SZI_NSD-RED_OS8.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СЗИ НСД Dallas Lock Linux — <br>
+					 операционная система РЕД ОС 8
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert_SZI_NSD-RED_ADM.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SZI_NSD-RED_ADM.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СЗИ НСД Dallas Lock Linux — <br>
+					 Система централизованного управления ИТ-инфраструктурой РЕД АДМ
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert_SDZ_Megapolis.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SDZ_Megapolis.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ УБ Dallas Lock — <br>
+					 Мегаполис-Телеком Регион
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/SDZ_UB_Rikor.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/SDZ_UB_Rikor.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ УБ Dallas Lock — <br>
+					 РИКОР
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/Sert_Graviton.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/Sert_Graviton.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ УБ Dallas Lock — <br>
+					 оборудование Гравитон
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert-sdzub-HN-X730-HN-G700.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-sdzub-HN-X730-HN-G700.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ УБ Dallas Lock — <br>
+					 моноблоки HN-X730 и HN-G700
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sdz-ub-QTECH.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sdz-ub-QTECH.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ УБ Dallas Lock — <br>
+					 Оборудование QTECH
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sdz-pr-QTECH.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sdz-pr-QTECH.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ ПР Dallas Lock — <br>
+					 Оборудование QTECH
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/ecu-dl-subd-jatoba.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/ecu-dl-subd-jatoba.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 ЕЦУ Dallas Lock — <br>
+					 СУБД Jatoba
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert-dl-pr-inferit.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-dl-pr-inferit.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ ПР Dallas Lock — <br>
+					 INFERIT
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert-inferit-2024.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-inferit-2024.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ УБ Dallas Lock — <br>
+					 INFERIT
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert-sdz-pr-rekor.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-sdz-pr-rekor.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ ПР Dallas Lock — <br>
+					 Моноблок РИКОР AIO 201.1
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert-sdz-ub-rekor.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-sdz-ub-rekor.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ УБ Dallas Lock — <br>
+					 Моноблок РИКОР AIO 201.1
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert_SZI-VI-DL_Rutoken.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SZI-VI-DL_Rutoken.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СЗИ ВИ Dallas Lock (ИК3 и выше) — <br>
+					 Рутокен ЭЦП 3.0 (в т.ч. с NFC), Рутокен Lite, Смарт-карта Рутокен ЭЦП 3.0 (в т.ч. ч NFC)
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert_SZI-NSD-DL-8.0_Rutoken.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SZI-NSD-DL-8.0_Rutoken.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СЗИ НСД Dallas Lock 8.0 — <br>
+					 Рутокен ЭЦП 3.0 (в т.ч. с NFC), Рутокен Lite, Смарт-карта Рутокен ЭЦП 3.0 (в т.ч. ч NFC)
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert_SZI-NSD-DLL_Rutoken.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SZI-NSD-DLL_Rutoken.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СЗИ НСД Dallas Lock Linux —<br>
+					 Рутокен ЭЦП 3.0 (в т.ч. с NFC), Рутокен Lite, Смарт-карта Рутокен ЭЦП 3.0 (в т.ч. ч NFC)
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert_ECU-DL_Rutoken.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_ECU-DL_Rutoken.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 ЕЦУ Dallas Lock —<br>
+					 Рутокен ЭЦП 3.0 (в т.ч. с NFC), Рутокен Lite, Смарт-карта Рутокен ЭЦП 3.0 (в т.ч. ч NFC)
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert_SDZ-PR-DL_Rutoken.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_SDZ-PR-DL_Rutoken.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ ПР Dallas Lock — <br>
+					 Рутокен ЭЦП 3.0 (в т.ч. с NFC), Рутокен Lite, Смарт-карта Рутокен ЭЦП 3.0 (в т.ч. ч NFC)
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sdz-ub-guardant-20.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sdz-ub-guardant-20.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ УБ Dallas Lock — <br>
+					 Guardand ID 2.0
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/dl80-guardant20.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/dl80-guardant20.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СЗИ Dallas Lock 8.0, ЕЦУ Dallas<br>
+					 Lock — Guardand ID 2.0
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert-SDZ-PC-KVADRA-TAU.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-SDZ-PC-KVADRA-TAU.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ Dallas Lock — ПК KVADRA TAU
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert_sdzub-irobo-2.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_sdzub-irobo-2.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ УБ Dallas Lock — IROBO-7000-N420-G2 и IROBO-7000-N511
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert_sdzub-irobo.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_sdzub-irobo.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ УБ Dallas Lock — IROBO-7000-N465
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/SDZ-Dallas-Lock_Server-Utinet.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/SDZ-Dallas-Lock_Server-Utinet.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ Dallas Lock — Сервер серии Utinet Corenetic
+				</p>
+			</div>
+			
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sertificate-dllinux-redos.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sertificate-dllinux-redos.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock Linux — РЕД ОС
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert-Linux-Alt.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert-Linux-Alt.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock Linux — ОС «Альт»
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/certificate-sdz-graviton.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/certificate-sdz-graviton.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ Dallas Lock — Гравитон
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/certificate-hostvm-szi-vi.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/certificate-hostvm-szi-vi.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СЗИ ВИ Dallas Lock — HOSTVM
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/certificate-redos-szivi.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/certificate-redos-szivi.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СЗИ ВИ Dallas Lock — РЕД Виртуализация<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/certificate-rikor-sdz.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/certificate-rikor-sdz.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ Dallas Lock — Сервер серии Rikor<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/szivi-epc30_2022.png" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/szivi-epc30_2022.png" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СЗИ ВИ Dallas Lock — Рутокен ЭЦП 3.0<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sdz-epc30_2022.png" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sdz-epc30_2022.png" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ Dallas Lock — Рутокен ЭЦП 3.0<br>
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/linux-epc30_2022.png" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/linux-epc30_2022.png" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock Linux — Рутокен ЭЦП 3.0<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/dallas80-epc30_2022.png" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/dallas80-epc30_2022.png" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 — Рутокен ЭЦП 3.0<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/Sertificate_SDZ-DL_YADRO-VEGMAN-N110.png" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/Sertificate_SDZ-DL_YADRO-VEGMAN-N110.png" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ Dallas Lock — Сервер YADRO VEGMAN N110<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert_DL8.0-RuSIEM%205.6.4_2021.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_DL8.0-RuSIEM%205.6.4_2021.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 — RuSIEM 5.6.4<br>
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/e0a/SDZ Dallas Lock — JaCarta.jpg" width="300" height="500"></a><a href="/upload/_pdf/Certificate_SDZ-and-JaCarta_2022.pdf" target="_blank"><img width="150" src="/upload/medialibrary/e0a/SDZ Dallas Lock — JaCarta.jpg" height="212"></a><br>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ Dallas Lock — JaCarta
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/Dallas_Lock_8.0-MIG.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/Dallas_Lock_8.0-MIG.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 — MIG T8X x86, T10 x86<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sertifikat_sovmestimosty_linux-alt9.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sertifikat_sovmestimosty_linux-alt9.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock Linux — Альт Рабочая станция 9<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/DLL-Orel 3559-2020.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/DLL-Orel 3559-2020.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock Linux — «Astra Linux Common Edition» релиз «Орёл»<br>
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/Сертификат совместимости DLL РЕД ОС.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/Сертификат совместимости DLL РЕД ОС.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock Linux — РЕД ОС<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/CCF19092019_page2.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/CCF19092019_page2.jpg" height="210"></a>
+				<p>
+ <b>Приложение к сертификату</b> совместимости Dallas Lock 8.0 — JaCarta. Таблица совместимости<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/CCF19092019_page1.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/CCF19092019_page1.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 — JaCarta<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/rutoken4.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/rutoken4.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СЗИ Dallas Lock 8.0 — Рутокен<br>
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/rutoken3.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/rutoken3.jpg" height="210"> </a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СЗИ Dallas Lock Linux — Рутокен<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/rutoken2.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/rutoken2.jpg" height="210"> </a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ Dallas Lock — Рутокен<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/rutoken1.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/rutoken1.jpg" height="210"> </a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СЗИ ВИ Dallas Lock — Рутокен<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/sert_dallas_komrad.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/sert_dallas_komrad.jpg" height="210"> </a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 — КОМРАД 2.0<br>
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/servificat_sovmestimosti_skaner_vs.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/servificat_sovmestimosti_skaner_vs.jpg" height="210"> </a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СЗИ Dallas Lock 8.0 — «Сканер-ВС»<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/CCF01022019.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/CCF01022019.jpg" height="210"> </a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СЗИ НСД Dallas Lock Linux - ОС Альт Рабочая станция 8<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/CC_RuSIEM.JPG" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/CC_RuSIEM.JPG" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 редакций «К» и «С» — RUSIEM 5.6.4<br>
+				</p>
+			</div>
+			
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a rel="group" href="/upload/medialibrary/certif/Сертификат совместимости СДЗ Dallas Lock - ESMART.jpg" width="300" height="500" class="fancybox"><img width="150" src="/upload/medialibrary/certif/Сертификат совместимости СДЗ Dallas Lock - ESMART.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ Dallas Lock 8.0 — ESMART.<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/machaon/pagespeed/medialibrary/457/4575ab930c49f6bee0c2c537b3245022.jpg.webp" width="300" height="500" class="fancybox"><img width="150" src="/upload/machaon/pagespeed/medialibrary/457/4575ab930c49f6bee0c2c537b3245022.jpg.webp" height="210"></a>
+				<p>
+ <b>Приложение к сертификату</b> совместимости СДЗ Dallas Lock 8.0 — eToken. Таблица совместимости.<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/machaon/pagespeed/medialibrary/527/5276fbabce1df42e74a7897fdc89c660.jpg.webp" width="300" height="500" class="fancybox"><img width="150" src="/upload/machaon/pagespeed/medialibrary/527/5276fbabce1df42e74a7897fdc89c660.jpg.webp" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 СДЗ Dallas Lock 8.0 — eToken.<br>
+				</p>
+			</div>
+			<div class="col">
+ <a rel="group" href="/upload/machaon/pagespeed/medialibrary/920/920b983b3c5e6a4347b30d2920f7ab2c.jpg.webp" width="300" height="500" class="fancybox"><img width="150" src="/upload/machaon/pagespeed/medialibrary/920/920b983b3c5e6a4347b30d2920f7ab2c.jpg.webp" height="210"></a>
+				<p>
+ <b>Приложение к сертификату</b> совместимости Dallas Lock 8.0 — SafeNet eToken. Таблица совместимости.<br>
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/machaon/pagespeed/medialibrary/06a/06a172d941d93207539d53ef8e9d79b4.jpg.webp" width="300" height="500"><img width="150" src="/upload/machaon/pagespeed/medialibrary/06a/06a172d941d93207539d53ef8e9d79b4.jpg.webp" height="210"> </a>
+				<p>
+ <b>Сертификат совместимости&nbsp;</b><br>
+					 Dallas Lock 8.0 — SafeNet eToken.<br>
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/fstek_alladin2.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/fstek_alladin2.jpg" height="210"> </a>
+				<p>
+ <b>Приложение к сертификату</b><br>
+ <b> совместимости</b> Dallas Lock Linux&nbsp;— eToken. Таблица совместимости.<br>
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/fstek_alladin1.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/fstek_alladin1.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock Linux —&nbsp;eToken&nbsp;
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/CCF30102015_00001.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/CCF30102015_00001.jpg" height="210"></a>
+				<p>
+ <b>Приложение к сертификату совместимости</b><br>
+					 Dallas Lock 8.0 редакций «К» и «С» — программный комплекс «VisitorControl 4». Таблица проверенных взаимодействий.
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/CCF30102015_00000.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/CCF30102015_00000.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 редакций «К» и «С» — программный комплекс «VisitorControl 4».
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/InfoWatch Traffic.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/InfoWatch Traffic.jpg" height="210"> </a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 — InfoWatch Traffic Monitor.
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/Zastava.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/Zastava.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0-K — VPN/FW «Застава».
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/ESET NOD 32.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/ESET NOD 32.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 редакций «К» и «С» — ESET NOD 32.
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/Rutoken_Bluetooth.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/Rutoken_Bluetooth.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 редакций «К» и «С» — Рутокен (ЭЦП Flash, ЭЦП Bluetooth).
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/Rutoken.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/Rutoken.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 редакций «К» и «С» — Рутокен (S, ЭЦП, Lite).
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/0111a/DL80-rut.jpg" width="300" height="500"><img width="150" src="/upload/0111a/DL80-rut.jpg" height="212"></a><br>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 редакций «К» и «С». Таблица совместимости.
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/JaCarta_table.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/JaCarta_table.jpg" height="210"></a><br>
+				<p>
+ <b>Приложение к сертификату</b><br>
+					 совместимости Dallas Lock 8.0 — JaCarta. Таблица совместимости.
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/JaCarta.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/JaCarta.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 — JaCarta.
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/SAM 8.0 SP3.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/SAM 8.0 SP3.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 — SAM 8.0 SP3.
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/eToken Network Logon.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/eToken Network Logon.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 — eToken Network Logon.
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/eToken_table.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/eToken_table.jpg" height="210"></a>
+				<p>
+ <b>Приложение к сертификату</b><br>
+					 совместимости Dallas Lock 8.0 — eToken. Таблица совместимости.
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/eToken.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/eToken.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 — eToken.
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/Coordinator 3.2.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/Coordinator 3.2.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 редакций «К» и «С» — Vip Net CUSTOM 3.2 и Vip Net Client/Coordinator 3.2.
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/VipNetCUSTOM 3.1.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/VipNetCUSTOM 3.1.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 редакций «К» и «С» — Vip Net CUSTOM 3.1.
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/medialibrary/certif/SearchInform 4.0.jpg" width="300" height="500"><img width="150" src="/upload/medialibrary/certif/SearchInform 4.0.jpg" height="210"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 редакций «К» и «С» — программное решение «Контур информационной безопасности SearchInform 4.0».
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+		<div class="row">
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/machaon/pagespeed/medialibrary/3f6/3f68c5438736e157e5924be8384a627a.jpg.webp" width="300" height="500"><img width="150" src="/upload/machaon/pagespeed/medialibrary/3f6/3f68c5438736e157e5924be8384a627a.jpg.webp" height="212"></a>
+				<p>
+ <b>Приложение к сертификату</b><br>
+					 Dallas Lock 8.0 — eToken. Таблица совместимости.
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/machaon/pagespeed/medialibrary/0f2/0f294e06097b11e53a9660b89f4509e9.jpg.webp" width="300" height="500"><img width="150" src="/upload/machaon/pagespeed/medialibrary/0f2/0f294e06097b11e53a9660b89f4509e9.jpg.webp" height="212"></a>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 — eToken.
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/machaon/pagespeed/medialibrary/765/765386baff8885b931edf1004be3f4a5.jpg.webp" width="300" height="500"><img width="150" src="/upload/machaon/pagespeed/medialibrary/765/765386baff8885b931edf1004be3f4a5.jpg.webp" height="212"></a><br>
+				<p>
+ <b>Приложение к сертификату</b><br>
+					 совместимости Dallas Lock 8.0 — JaCarta. Таблица совместимости.
+				</p>
+			</div>
+			<div class="col">
+ <a class="fancybox" rel="group" href="/upload/machaon/pagespeed/medialibrary/e0a/e0a55a2a9adfd6f0f18cdb9297ea9185.jpg.webp" width="300" height="500"><img width="150" src="/upload/machaon/pagespeed/medialibrary/e0a/e0a55a2a9adfd6f0f18cdb9297ea9185.jpg.webp" height="212"></a><br>
+				<p>
+ <b>Сертификат совместимости</b><br>
+					 Dallas Lock 8.0 — JaCarta
+				</p>
+			</div>
+			<div class="clear">
+			</div>
+		</div>
+ <br>
+ <br>
+	</div>
+ <br>
+</div>
+ <br>					<!-- #END OF WORKAREA# -->
+				</article>
+			</section>
+
+			<section class="container-adaptive">
+          			</section>
+			<section class="container-adaptive bottom-multilevel-menu">
+          
+<ul id="af_horizontal_multilevel_menu">
+
+
+	
+						<li class="bottom-parent">
+                <a href="/about/" class="bottom-menu__dropable-link">
+                    <div>Компания</div>
+                    <span class="bottom-cross">+</span>
+                </a>
+				<div class="bottom__list-menu">
+					<ul class="container-adaptive">
+            
+	
+	
+
+	
+										<li><a href="/about/"><div>Компания</div></a></li>
+						
+	
+
+	
+										<li><a href="/about/history.php"><div>История компании</div></a></li>
+						
+	
+
+	
+										<li><a href="/about/litsenzii/"><div>Лицензии</div></a></li>
+						
+	
+
+	
+										<li class="item-selected"><a href="/about/sertifikaty/"><div>Cертификаты</div></a></li>
+						
+	
+
+	
+										<li><a href="/about/news/?Y=2026"><div>Новости</div></a></li>
+						
+	
+
+	
+										<li><a href="/about/management/"><div>Руководство</div></a></li>
+						
+	
+
+	
+										<li><a href="/about/partnery/"><div>Партнеры</div></a></li>
+						
+	
+
+	
+										<li><a href="/bugbounty/"><div>BugBounty</div></a></li>
+						
+	
+
+	
+										<li><a href="/about/confident/"><div>Политика конфиденциальности</div></a></li>
+						
+	
+
+			</ul></div></li>	
+						<li class="bottom-parent">
+                <a href="/products/produktovaya-lineyka/" class="bottom-menu__dropable-link">
+                    <div>Продукты</div>
+                    <span class="bottom-cross">+</span>
+                </a>
+				<div class="bottom__list-menu">
+					<ul class="container-adaptive">
+            
+	
+	
+
+	
+										<li><a href="/products/szi-dallas-lock-8-0/"><div>СЗИ Dallas Lock 8.0</div></a></li>
+						
+	
+
+	
+										<li><a href="/products/szi-nsd-dallas-lock-linux/"><div>СЗИ Dallas Lock Linux</div></a></li>
+						
+	
+
+	
+										<li><a href="/products/sdz-dallas-lock/"><div>СДЗ Dallas Lock</div></a></li>
+						
+	
+
+	
+										<li><a href="/products/szi-vi-dallas-lock/"><div>СЗИ ВИ Dallas Lock</div></a></li>
+						
+	
+
+	
+										<li><a href="/products/waf-dallas-lock/"><div>WAF DALLAS LOCK</div></a></li>
+						
+	
+
+	
+										<li><a href="/products/nac-dallas-lock/"><div>NAC DALLAS LOCK</div></a></li>
+						
+	
+
+	
+										<li><a href="/products/edinyy-tsentr-upravleniya/"><div>ЕЦУ Dallas Lock</div></a></li>
+						
+	
+
+	
+										<li><a href="/products/faq/"><div>FAQ</div></a></li>
+						
+	
+
+			</ul></div></li>	
+						<li class="bottom-parent">
+                <a href="/resheniya/" class="bottom-menu__dropable-link">
+                    <div>Решения</div>
+                    <span class="bottom-cross">+</span>
+                </a>
+				<div class="bottom__list-menu">
+					<ul class="container-adaptive">
+            
+	
+	
+
+	
+										<li><a href="/resheniya/identifikatsiya-i-autentifikatsiya/"><div>Идентификация и аутентификация</div></a></li>
+						
+	
+
+	
+										<li><a href="/resheniya/obespechenie-tselostnosti-informatsii/"><div>Контроль целостности средств&nbsp;ВТ</div></a></li>
+						
+	
+
+	
+										<li><a href="/resheniya/upravlenie-dostupom/"><div>Управление доступом</div></a></li>
+						
+	
+
+	
+										<li><a href="/resheniya/obespechenie-doverennoy-zagruzki/"><div>Обеспечение доверенной загрузки</div></a></li>
+						
+	
+
+	
+										<li><a href="/resheniya/zashchita-ot-utechek-informatsii/"><div>Защита от утечек информации</div></a></li>
+						
+	
+
+	
+										<li><a href="/resheniya/upravlenie-sobytiyami/"><div>Управление событиями</div></a></li>
+						
+	
+
+	
+										<li><a href="/resheniya/obespechenie-dostupnosti-informatsii/"><div>Обеспечение доступности информации</div></a></li>
+						
+	
+
+	
+										<li><a href="/resheniya/garantirovannoe-unichtozhenie-informatsii/"><div>Гарантированное уничтожение информации</div></a></li>
+						
+	
+
+	
+										<li><a href="/resheniya/zashchita-virtualnoy-sredy/"><div>Защита виртуальной среды</div></a></li>
+						
+	
+
+	
+										<li><a href="/resheniya/zashchita-mobilnoy-sredy/"><div>Защита мобильной среды</div></a></li>
+						
+	
+
+	
+										<li><a href="/resheniya/zashchita-semnykh-nakopiteley/"><div>Защита съемных накопителей</div></a></li>
+						
+	
+
+	
+										<li><a href="/resheniya/mezhsetevoe-ekranirovanie/"><div>Межсетевое экранирование</div></a></li>
+						
+	
+
+	
+										<li><a href="/resheniya/obnaruzhenie-i-predotvraschenie-vtorzhenii/"><div>Обнаружение и предотвращение вторжений</div></a></li>
+						
+	
+
+			</ul></div></li>	
+						<li class="bottom-parent">
+                <a href="/services/" class="bottom-menu__dropable-link">
+                    <div>Услуги</div>
+                    <span class="bottom-cross">+</span>
+                </a>
+				<div class="bottom__list-menu">
+					<ul class="container-adaptive">
+            
+	
+	
+
+	
+										<li><a href="/services/tekhnicheskoe-soprovozhdenie/"><div>Техническое сопровождение</div></a></li>
+						
+	
+
+	
+										<li><a href="/services/vnedrenie/"><div>Внедрение</div></a></li>
+						
+	
+
+	
+										<li><a href="/services/obuchenie/"><div>Сертификация специалистов</div></a></li>
+						
+	
+
+			</ul></div></li>	
+										<li><a href="/zakazchiki/" class="bottom-menu__dropable-link"><div>Заказчики</div></a></li>
+						
+	
+
+	
+						<li class="bottom-parent">
+                <a href="/kupit/" class="bottom-menu__dropable-link">
+                    <div>Купить</div>
+                    <span class="bottom-cross">+</span>
+                </a>
+				<div class="bottom__list-menu">
+					<ul class="container-adaptive">
+            
+	
+	
+
+	
+										<li><a href="/kupit/"><div>Поиск партнера</div></a></li>
+						
+	
+
+	
+										<li><a href="/kalkulyator/"><div>Калькулятор стоимости</div></a></li>
+						
+	
+
+			</ul></div></li>	
+						<li class="bottom-parent">
+                <a href="/contacts/" class="bottom-menu__dropable-link">
+                    <div>Контакты</div>
+                    <span class="bottom-cross">+</span>
+                </a>
+				<div class="bottom__list-menu">
+					<ul class="container-adaptive">
+            
+	
+	
+
+	
+										<li><a href="/contacts/index.php"><div>Контактная информация</div></a></li>
+						
+	
+
+	
+										<li><a href="/contacts/feedback.php"><div>Задать вопрос</div></a></li>
+						
+	
+
+	
+										<li><a href="/contacts/support.php"><div>Техническая поддержка</div></a></li>
+						
+	
+
+	
+										<li><a href="/contacts/presskit/"><div>ПРЕСС-КИТ</div></a></li>
+						
+	
+
+	</ul></div></li>
+</ul>
+<div class="menu-clear-left"></div>
+			</section>
+
+			</div>
+		</div><!-- end div#content -->
+
+		<footer>
+			<div class="wrapper clearfix container-adaptive">
+					<div class="footer-row">
+						<a id="logo_footer" href="https://www.confident.ru" title="На главную страницу">
+							<!-- <img src="/bitrix/templates/artfactor/imgs/futer.svg" alt="Dallas Lock - система защиты информации от несанкционированного доступа"> -->
+							<img src="/bitrix/templates/artfactor/imgs/Confi_Logo_Blue.svg" alt="Dallas Lock - система защиты информации от несанкционированного доступа">
+						</a>
+              	<ul id="af_bottom_menu">
+									<li><a href="/about/" class="selected">Компания</a></li>
+												<li><a href="/products/produktovaya-lineyka/">Продукты</a></li>
+												<li><a href="/resheniya/">Решения</a></li>
+												<li><a href="/services/">Услуги</a></li>
+												<li><a href="/zakazchiki/">Заказчики</a></li>
+												<li><a href="/kupit/">Купить</a></li>
+												<li><a href="/contacts/">Контакты</a></li>
+						</ul>
+					</div>
+
+				<div id="footer_info" style="justify-content: space-between;">
+
+                    <div class="col" style="flex-direction: column; align-items: flex-start;">
+                        <a href="/about/confident/" target="_blank">Политика конфиденциальности</a>
+                        <a href="/about/personal/" target="_blank">Согласие на обработку персональных данных</a>
+                        <a href="/about/cookies/" target="_blank">Политика cookies</a>
+			        </div>
+
+					<div class="col address">
+						<div class="svg-wrapper">
+							<svg id="marker" xmlns="http://www.w3.org/2000/svg" width="14.236" height="21.354" viewBox="0 0 14.236 21.354">
+								<path id="Path_29" data-name="Path 29" d="M85.241,2.085a7.116,7.116,0,0,0-10.066,0A6.858,6.858,0,0,0,73.09,7.118a5.852,5.852,0,0,0,.459,2.489l5.075,10.761a1.6,1.6,0,0,0,.647.723,1.8,1.8,0,0,0,1.877,0,1.686,1.686,0,0,0,.66-.723l5.06-10.761a5.85,5.85,0,0,0,.459-2.489A6.856,6.856,0,0,0,85.241,2.085ZM82.724,9.635a3.558,3.558,0,0,1-5.033,0,3.429,3.429,0,0,1-1.043-2.516A3.429,3.429,0,0,1,77.692,4.6a3.558,3.558,0,0,1,5.033,0,3.429,3.429,0,0,1,1.043,2.516A3.43,3.43,0,0,1,82.724,9.635Z" transform="translate(-73.09)" fill="#545d6d"/>
+							</svg>
+						</div>
+
+						<a href="/contacts/index.php">
+						192029, г. Санкт-Петербург,<br>
+пр. Обуховской Обороны, 51, лит. К						</a>
+					</div>
+					<div class="col phone">
+						<div class="svg-wrapper">
+							<svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path fill-rule="evenodd" clip-rule="evenodd" d="M4 0C1.79086 0 0 1.79086 0 4V17.35C0 19.5591 1.79087 21.35 4 21.35H17.35C19.5591 21.35 21.35 19.5591 21.35 17.35V4C21.35 1.79086 19.5591 0 17.35 0H4ZM14.3804 12.7918C15.1779 13.0553 16.0195 13.1894 16.8766 13.1894C17.496 13.1894 18 13.6934 18 14.3127V16.8766C18 17.496 17.496 18 16.8766 18C9.77637 18 4 12.2237 4 5.12338C4 4.50397 4.50396 4 5.12339 4H7.69442C8.31385 4 8.81781 4.50397 8.81777 5.12341C8.81777 5.98093 8.95223 6.82214 9.21692 7.62384C9.34569 8.034 9.23821 8.47113 8.93856 8.77039L7.7852 10.3035C8.74639 12.1154 9.87091 13.2396 11.6965 14.2141L13.2706 13.0257C13.5091 12.7808 13.9896 12.6585 14.3804 12.7918Z" fill="#545D6D"/>
+							</svg>
+						</div>
+
+						<a href="/contacts/index.php">
+						Тел./факс: +7 (812) 325-1037 <br>
+Доп. тел.: +7 (812) 325-0006						</a>
+					</div>
+					<div class="col site">
+						<div class="svg-wrapper">
+							<svg id="earth-globe" xmlns="http://www.w3.org/2000/svg" width="21.354" height="21.354" viewBox="0 0 21.354 21.354">
+								<path id="Path_28" data-name="Path 28" d="M19.923,5.318a10.632,10.632,0,0,0-3.886-3.886A10.444,10.444,0,0,0,10.677,0a10.445,10.445,0,0,0-5.36,1.432A10.63,10.63,0,0,0,1.432,5.318,10.444,10.444,0,0,0,0,10.677a10.446,10.446,0,0,0,1.432,5.359,10.635,10.635,0,0,0,3.886,3.886,10.445,10.445,0,0,0,5.36,1.432,10.445,10.445,0,0,0,5.36-1.432,10.63,10.63,0,0,0,3.886-3.886,10.447,10.447,0,0,0,1.432-5.359A10.447,10.447,0,0,0,19.923,5.318Zm-7.91,10.977c-.093-.111-.125-.2-.1-.278a.2.2,0,0,1-.1.125,1.326,1.326,0,0,0-.25-.208,1.312,1.312,0,0,1-.25-.209c-.019-.028-.044-.067-.076-.118s-.074-.118-.125-.2a1.4,1.4,0,0,1-.111-.216c-.023-.06-.025-.095-.007-.1a.95.95,0,0,1-.765-.153,1.368,1.368,0,0,1-.292-.292.452.452,0,0,0-.4-.209q-.069.014-.188.049a.727.727,0,0,1-.2.035.634.634,0,0,1-.223-.056,1.793,1.793,0,0,1-.3-.16,1.993,1.993,0,0,0-.257-.146l-.181-.1-.222-.111a.683.683,0,0,1-.174-.132.441.441,0,0,1-.118-.188,2.677,2.677,0,0,1-.069-.334,1.039,1.039,0,0,0-.111-.361,1.253,1.253,0,0,0-.236-.278.438.438,0,0,0-.278-.139c.074,0,.074-.062,0-.188a1.408,1.408,0,0,0-.195-.271c-.019-.019-.074-.079-.167-.181s-.171-.19-.236-.264a1.111,1.111,0,0,1-.167-.257.3.3,0,0,1-.028-.243c.009-.009,0-.023-.028-.042a.721.721,0,0,0-.1-.056c-.042-.018-.081-.035-.118-.049a.273.273,0,0,0-.084-.021,1.062,1.062,0,0,1,.063.2.8.8,0,0,0,.076.216q.028.056.236.4a1.637,1.637,0,0,1,.334.862c-.056.018-.093.009-.111-.028a.506.506,0,0,1-.042-.153.874.874,0,0,0-.028-.139.523.523,0,0,0-.216-.181.472.472,0,0,1-.215-.195.065.065,0,0,0,.035-.014.067.067,0,0,1,.035-.014.478.478,0,0,0-.146-.32q-.16-.194-.132-.278a.681.681,0,0,1-.195-.327,1.226,1.226,0,0,0-.139-.313.6.6,0,0,0-.139-.146q-.083-.062-.209-.139t-.167-.1a.535.535,0,0,1-.111-.125q-.459-.556-.278-.6-.181.042-.3-.271A.866.866,0,0,1,4.13,8.8L4.1,8.787a2.061,2.061,0,0,0,.014-.327,3.215,3.215,0,0,1,.035-.494q.035-.222.132-.223-.1.014-.146-.174a.372.372,0,0,1-.007-.257c.009-.028.051-.009.125.056a.712.712,0,0,1,.125.125q.181-.1.139-.25a1.908,1.908,0,0,0-.292-.292,5.175,5.175,0,0,0-.612-.375.2.2,0,0,0-.042-.264q-.139.083-.16.042A.538.538,0,0,1,3.38,6.2c-.009-.074-.032-.116-.069-.125a.367.367,0,0,1-.167-.111A8.774,8.774,0,0,1,6.41,2.878a2.225,2.225,0,0,1,.306-.014.556.556,0,0,1,.208.069,1.1,1.1,0,0,1,.2.153q.1.1.16.139a.34.34,0,0,0-.069-.25q.028-.083.306-.167a.787.787,0,0,1,.417.014,3.657,3.657,0,0,0-.278-.348l-.069.069q-.111-.1-.584.1l-.139.076a1.625,1.625,0,0,1-.181.09.343.343,0,0,1-.167.014,7.876,7.876,0,0,1,1.307-.57,1.373,1.373,0,0,1,.139.118q.1.09.153.132c-.028-.018-.046-.009-.056.028a.359.359,0,0,0,0,.278.258.258,0,0,0,.188.111,1.035,1.035,0,0,0,.285-.014,1.731,1.731,0,0,1,.223-.028l.139.014q.445.042.348-.084a.892.892,0,0,1,.1.23.617.617,0,0,0,.125.243q.07-.056.028-.195a.228.228,0,0,1,0-.195.158.158,0,0,1,.083-.056l.16-.062q.09-.035.118-.049.083-.056-.111-.195a.949.949,0,0,0-.118-.042c-.06-.018-.114-.037-.16-.056a.883.883,0,0,1-.146-.076.119.119,0,0,1-.07-.111.376.376,0,0,1,.076-.16A.379.379,0,0,1,9.6,2.03a.688.688,0,0,1,.285.069q.376.209.111.375a1,1,0,0,1,.334.111q.194.1.153.209.111-.209.222-.209c.046.009.09.072.132.188a1.141,1.141,0,0,0,.076.188c.074.1.148.125.223.069a1.173,1.173,0,0,0,.229-.243q.118-.16.132-.146c-.093-.037-.1-.074-.028-.111a.445.445,0,0,1,.375-.069.527.527,0,0,1,.111.125q.125.251-.042.236a.3.3,0,0,1,.1.278c-.014.111-.086.162-.216.153a.493.493,0,0,1-.2-.069.625.625,0,0,0-.2-.076.335.335,0,0,0-.195.076,1.759,1.759,0,0,0-.146.236,1.064,1.064,0,0,1-.16.236.82.82,0,0,1-.7.153c.028,0,.025.028-.007.083a1.6,1.6,0,0,1-.132.188q-.083.1-.1.118a.709.709,0,0,0-.167.32q0,.028-.014.188a.7.7,0,0,1-.056.243q.167-.042.264.167t0,.209a1.641,1.641,0,0,1,.807.056q.5.181.57.361.083-.125.4-.014c.083.046.157.185.223.417a.9.9,0,0,0,.188.361.228.228,0,0,0,.285.083l.042-.028c.037-.018.067-.035.09-.049a.588.588,0,0,0,.076-.056.132.132,0,0,0,.049-.062.059.059,0,0,0-.021-.056.5.5,0,0,1-.146-.229.292.292,0,0,1,.021-.257.929.929,0,0,1,.222-.167.5.5,0,0,0,.222-.222.245.245,0,0,0-.139-.3q-.195-.118-.195-.215a.272.272,0,0,1,.09-.167A.219.219,0,0,0,12.86,4.6a.676.676,0,0,0-.049-.174.957.957,0,0,1-.056-.195.207.207,0,0,1,.062-.146.86.86,0,0,1,.459.007,1.552,1.552,0,0,1,.473.132,1.234,1.234,0,0,0,.181.083,1.674,1.674,0,0,1,.243.118c.069.042.109.081.118.118h-.069a.334.334,0,0,1,.118.195.145.145,0,0,1-.1.167.438.438,0,0,1,.222.042q.222.083.014.153a.892.892,0,0,1,.118-.028.32.32,0,0,0,.118-.042.391.391,0,0,0,.069-.049.229.229,0,0,1,.063-.042.444.444,0,0,1,.063-.014.113.113,0,0,1,.083.021c.01,0,.03-.023.063-.069s.067-.093.1-.139.069-.069.1-.069a.105.105,0,0,1,.076.035.292.292,0,0,1,.056.076c.014.028.028.058.042.09s.025.058.035.076a.37.37,0,0,0,.132.146.373.373,0,0,1,.132.146c.009.028.028.1.056.209a.458.458,0,0,0,.111.229.543.543,0,0,0,.208.1.219.219,0,0,0,.125-.014.333.333,0,0,1,.16-.014c.042.009.063.046.063.111q.083-.083.083-.111a.587.587,0,0,0,.091.292.247.247,0,0,0,.243.1l-.028.306a.31.31,0,0,1-.209.1.76.76,0,0,0-.209.063.96.96,0,0,0-.2.167c-.107.1-.15.162-.132.181a.677.677,0,0,0-.709-.153,3.5,3.5,0,0,0-.723.167,1.011,1.011,0,0,0-.306.208.437.437,0,0,0-.049.1q-.035.083-.069.153c-.023.046-.044.069-.062.069a.357.357,0,0,0,.188-.132.8.8,0,0,1,.132-.132.748.748,0,0,1,.6-.166q.306.083.1.223c-.018.018-.067.025-.146.021a.5.5,0,0,0-.16.007.734.734,0,0,1,.209.076.09.09,0,0,1,.041.132q.222.125.084.278a.5.5,0,0,1-.431.153q.042,0,0,.056l-.237.153q-.028.014-.181.069a.472.472,0,0,0-.209.125.278.278,0,0,0-.042.167A.738.738,0,0,1,14.1,8.7c-.009.037-.046.046-.111.028q-.042.083-.257.132a.468.468,0,0,0-.285.146.16.16,0,0,1-.014.223.178.178,0,0,1-.292-.028.2.2,0,0,0-.1.139.258.258,0,0,1-.1.153c.065.1.055.176-.028.222a.192.192,0,0,1,.062.028,1.045,1.045,0,0,1,.1.069.2.2,0,0,0,.069.042c-.037.083-.088.125-.153.125q.083.223-.208.487a.639.639,0,0,1-.174.111c-.079.037-.151.067-.216.09a.454.454,0,0,0-.111.049.942.942,0,0,0-.208.257.3.3,0,0,0-.021.257.314.314,0,0,0,.257.167l.013.111v.25l.014.111q.014.1.021.174a1.38,1.38,0,0,1,0,.195c0,.079-.025.123-.062.132a.253.253,0,0,1-.153-.028q-.112-.056-.264-.612a.928.928,0,0,0-.167-.334.419.419,0,0,1-.118.09c-.032.014-.056.017-.069.007a.915.915,0,0,1-.077-.062.929.929,0,0,0-.1-.076.738.738,0,0,0-.243-.069.45.45,0,0,1-.215-.069q-.334.251-.4-.125a.294.294,0,0,0,.007.188,1.09,1.09,0,0,1,.035.132q-.1.181-.306.028-.083-.083-.382-.021a.8.8,0,0,1-.4.021c.009,0,.028.014.056.042a.379.379,0,0,1,.056.042.175.175,0,0,1-.042.083.059.059,0,0,1-.056.021.141.141,0,0,0-.063,0,.234.234,0,0,0-.063.021.859.859,0,0,0-.139.146.692.692,0,0,1-.125.132.917.917,0,0,1,.077.341q-.007.118-.042.348a2.569,2.569,0,0,0-.035.369A1.278,1.278,0,0,0,9.2,13.5a.882.882,0,0,0,.313.4.822.822,0,0,0,.334.069.812.812,0,0,0,.334-.028.342.342,0,0,0,.125-.1.47.47,0,0,0,.069-.16q.028-.1.042-.146a.384.384,0,0,1,.361-.278.407.407,0,0,1,.244.035.122.122,0,0,1,.062.132.7.7,0,0,1-.055.174c-.028.06-.063.127-.1.2a.768.768,0,0,0-.076.167,2.317,2.317,0,0,0-.049.313,1.72,1.72,0,0,1-.035.243.809.809,0,0,0,.208.014.33.33,0,0,1,.021-.09.4.4,0,0,0,.021-.076.274.274,0,0,0,.223.125.211.211,0,0,0,.223-.111q.028.042.167.209a.6.6,0,0,1,.153.278c.009.037.028.1.055.181a.345.345,0,0,1,.028.174c-.009.032-.056.049-.139.049a.064.064,0,0,0-.069.042.189.189,0,0,0,0,.1.934.934,0,0,0,.035.118.9.9,0,0,0,.055.118.257.257,0,0,1,.035.076.468.468,0,0,0,.681.25q0,.4-.195.445C12.189,16.453,12.106,16.406,12.013,16.295Zm.208,3.141a1.113,1.113,0,0,1-.027-.222.512.512,0,0,1,.1-.3.643.643,0,0,0,.111-.285q-.222-.056-.167-.361a1.146,1.146,0,0,1,.4-.556.642.642,0,0,0,.167-.667,3.844,3.844,0,0,1-.07-.528,4.73,4.73,0,0,0-.056-.487c0,.028.044.053.132.076s.141.053.16.09a.842.842,0,0,0,.069-.153.707.707,0,0,1,.083-.167.473.473,0,0,1,.118-.1,1.365,1.365,0,0,1,.118-.076,1.065,1.065,0,0,0,.125-.09q.1-.076.16-.118a.462.462,0,0,1,.167-.062.119.119,0,0,1,.146.062q.07.084-.028.257t0,.244a1.037,1.037,0,0,0,.028-.181.336.336,0,0,1,.084-.209.316.316,0,0,1,.16-.1.2.2,0,0,1,.139.021,1.237,1.237,0,0,1,.146.1.391.391,0,0,0,.153.076,1.722,1.722,0,0,1,.5.306c-.009-.009-.009-.021,0-.035a.146.146,0,0,1,.056-.042c.028-.014.053-.028.076-.042a.389.389,0,0,1,.076-.034l.042-.014a.477.477,0,0,0,.139-.014.16.16,0,0,1,.118.028.948.948,0,0,1,.1.062l.1.076a1.222,1.222,0,0,1,.1.083l.153.1q.111.069.174.111a.365.365,0,0,1,.111.125.274.274,0,0,1,.035.181,2.2,2.2,0,0,1,.334.111.5.5,0,0,0,.174.048.335.335,0,0,1,.174.062A8.594,8.594,0,0,1,12.221,19.436Z" transform="translate(0 0)" fill="#545d6d"/>
+							</svg>
+						</div>
+
+
+						<a href="http://www.confident.ru" target="_blank">www.confident.ru</a>					</div>
+					<div class="col phone">
+						<div class="svg-wrapper">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="22px" height="22px">
+								<path d="M 25.154297 3.984375 C 24.829241 3.998716 24.526384 4.0933979 24.259766 4.2011719 C 24.010014 4.3016357 23.055766 4.7109106 21.552734 5.3554688 C 20.048394 6.0005882 18.056479 6.855779 15.931641 7.7695312 C 11.681964 9.5970359 6.9042108 11.654169 4.4570312 12.707031 C 4.3650097 12.746607 4.0439208 12.849183 3.703125 13.115234 C 3.3623292 13.381286 3 13.932585 3 14.546875 C 3 15.042215 3.2360676 15.534319 3.5332031 15.828125 C 3.8303386 16.121931 4.144747 16.267067 4.4140625 16.376953 C 5.3912284 16.775666 8.4218473 18.015862 8.9941406 18.25 C 9.195546 18.866983 10.29249 22.222526 10.546875 23.044922 C 10.714568 23.587626 10.874198 23.927519 11.082031 24.197266 C 11.185948 24.332139 11.306743 24.45034 11.453125 24.542969 C 11.511635 24.579989 11.575789 24.608506 11.640625 24.634766 L 11.644531 24.636719 C 11.659471 24.642719 11.67235 24.652903 11.6875 24.658203 C 11.716082 24.668202 11.735202 24.669403 11.773438 24.677734 C 11.925762 24.726927 12.079549 24.757812 12.216797 24.757812 C 12.80196 24.757814 13.160156 24.435547 13.160156 24.435547 L 13.181641 24.419922 L 16.191406 21.816406 L 19.841797 25.269531 C 19.893193 25.342209 20.372542 26 21.429688 26 C 22.057386 26 22.555319 25.685026 22.875 25.349609 C 23.194681 25.014192 23.393848 24.661807 23.478516 24.21875 L 23.478516 24.216797 C 23.557706 23.798129 26.921875 6.5273437 26.921875 6.5273438 L 26.916016 6.5507812 C 27.014496 6.1012683 27.040303 5.6826405 26.931641 5.2695312 C 26.822973 4.8564222 26.536648 4.4608905 26.181641 4.2480469 C 25.826669 4.0352506 25.479353 3.9700339 25.154297 3.984375 z M 24.966797 6.0742188 C 24.961997 6.1034038 24.970391 6.0887279 24.962891 6.1230469 L 24.960938 6.1347656 L 24.958984 6.1464844 C 24.958984 6.1464844 21.636486 23.196371 21.513672 23.845703 C 21.522658 23.796665 21.481573 23.894167 21.439453 23.953125 C 21.379901 23.91208 21.257812 23.859375 21.257812 23.859375 L 21.238281 23.837891 L 16.251953 19.121094 L 12.726562 22.167969 L 13.775391 17.96875 C 13.775391 17.96875 20.331562 11.182109 20.726562 10.787109 C 21.044563 10.471109 21.111328 10.360953 21.111328 10.251953 C 21.111328 10.105953 21.035234 10 20.865234 10 C 20.712234 10 20.506484 10.14875 20.396484 10.21875 C 18.963383 11.132295 12.671823 14.799141 9.8515625 16.439453 C 9.4033769 16.256034 6.2896636 14.981472 5.234375 14.550781 C 5.242365 14.547281 5.2397349 14.548522 5.2480469 14.544922 C 7.6958673 13.491784 12.47163 11.434667 16.720703 9.6074219 C 18.84524 8.6937992 20.838669 7.8379587 22.341797 7.1933594 C 23.821781 6.5586849 24.850125 6.1218894 24.966797 6.0742188 z"/>
+							</svg>
+						</div>
+
+						<a href="https://t.me/dallaslock_official" target="_blink" rel="nofollow">
+						Telegram						</a>
+					</div>
+				</div>
+			</div>   
+
+			<div id="bottom">
+				<div class="wrapper clearfix container-adaptive">
+				    <div style="float: right"><a style="color: #fff;" href="https://dfaktor.ru/podderzhka-saytov/?utm_source=dallaslock&utm_medium=banner&utm_content=link" target="_blank">Поддержка сайта</a> - DFAKTOR</div>
+				    <div id="copyright">&copy; 2026 Конфидент</div>					
+				</div>
+			</div>
+
+			<div id="toTop"></div>
+		</footer>            <div id="af_authorize" style="display:none">
+                <div class="content-form login-form">
+
+	<div class="fields">
+		<form name="form_auth" method="post" target="_top" action="/about/sertifikaty/?login=yes">
+			<div class="popup-auth-heading-wrapper">
+							<h3 class="popup-auth-heading-wrapper__heading">Вход в личный кабинет</h3>
+			</div>
+
+			<div class="popup-auth-inputs-wrapper">
+				<input type="hidden" name="AUTH_FORM" value="Y" />
+				<input type="hidden" name="TYPE" value="AUTH" />
+          						<input type="hidden" name="backurl" value="/about/sertifikaty/" />
+                    				<div class="field input-wrapper">
+					<!-- <label class="field-title">Логин</label> -->
+					<label class="popup__label">Логин</label>
+					<div class="form-input">
+						<input type="text" name="USER_LOGIN" maxlength="50" placeholder="Логин" value="" class="input-field popup__input"/>
+					</div>
+				</div>
+				<div class="field input-wrapper">
+					<!-- <label class="field-title">Пароль</label> -->
+					<label class="popup__label">Пароль</label>
+					<div class="form-input">
+						<input type="password" name="USER_PASSWORD" maxlength="50" placeholder="Пароль" value="" class="input-field popup__input" />
+              					</div>
+				</div>
+                    						<!-- <div class="field field-option">
+					<input type="checkbox" id="USER_REMEMBER" name="USER_REMEMBER" value="Y" /><label for="USER_REMEMBER">&nbsp;Запомнить меня</label>
+				</div> -->
+              				<div class="field field-button popup__submit">
+					<input type="submit" name="Login" value="Войти" />
+				</div>
+
+          <noindex>
+
+						<div class="field">
+							<a href="/forgot_password/" rel="nofollow">Забыли свой пароль?</a>
+							<a href="/reg/">Регистрация</a>
+							<!-- Следуйте  <a href="/about/sertifikaty/?forgot_password=yes" rel="nofollow">на форму для запроса пароля.</a><br />
+							 После получения контрольной строки следуйте на  <a href="/about/sertifikaty/?change_password=yes" rel="nofollow">форму для смены пароля.</a>-->
+						</div>
+						</noindex>			</div>
+		</form>
+		<script type="text/javascript">
+				try{document.form_auth.USER_LOGIN.focus();}catch(e){}
+				</script>
+	</div>
+
+	
+</div>
+            </div>
+				        	    <script src="/bitrix/templates/artfactor/js/jquery-ui.min.js"></script>
+<!--        <script-->
+<!--                src="https://code.jquery.com/jquery-2.2.4.min.js"-->
+<!--                integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44="-->
+<!--                crossorigin="anonymous"></script>-->
+<!--        <script-->
+<!--                src="https://code.jquery.com/ui/1.12.0/jquery-ui.min.js"-->
+<!--                integrity="sha256-eGE6blurk5sHj+rmkfsGYeKyZx3M4bG+ZlFyA7Kns7E="-->
+<!--                crossorigin="anonymous"></script>-->
+        <script>
+            $( document ).ready(function() {
+                $(".first-mouse-show").hide();
+                $('#kosmos-mouse').hover(
+                    function(){
+                        $("#kosmos-play").removeClass("kosmos-none");
+                        $("#kosmos-logo").addClass("kosmos-none");
+                    },
+                    function(){
+                        $("#kosmos-logo").removeClass("kosmos-none");
+                        $("#kosmos-play").addClass("kosmos-none");
+                    });
+
+                $('.slider_description').hover(
+                    function(){
+                        /*$(".first-mouse-hide").hide();*/
+                        $(".first-mouse-show").show();
+                    },
+                    function(){
+                        $(".first-mouse-show").hide();
+                        /*$(".first-mouse-hide").show();*/
+                    });
+
+                $('#kosmos-mouse').click(function() {
+                    $.fancybox({
+                        'padding'		: 0,
+                        'autoScale'		: false,
+                        'transitionIn'	: 'none',
+                        'transitionOut'	: 'none',
+                        'title'			: this.title,
+                        'width'		    : 680,
+                        'height'		: 495,
+                        'href'			: this.href.replace(new RegExp("watch\\?v=", "i"), 'v/'),
+                        'type'			: 'iframe',
+                        'iframe'			: {
+                            'wmode'		: 'transparent',
+                            'allowfullscreen'	: 'true'
+                        }
+                    });
+
+                    return false;
+                });
+
+                $('.hamburger-menu-mob').click(function () {
+                    $('.menu-adaptive-dropdown').slideToggle();
+                    if($('.nav-buttons').hasClass('vis-hidden')) {
+                      $('.nav-buttons').removeClass('vis-hidden');
+                    }
+                    else {
+                      $('.nav-buttons').addClass('vis-hidden');
+                    }
+                });
+                $('.menu-adaptive-dropdown').on('click', function () {
+                   $(this).slideToggle()
+                });
+
+                $('.banner-video').click(function() {
+                    $.fancybox({
+                        'padding'		: 0,
+                        'autoScale'		: false,
+                        'transitionIn'	: 'none',
+                        'transitionOut'	: 'none',
+                        'title'			: this.title,
+                        'width'		: 680,
+                        'height'		: 495,
+                        'href'			: this.href.replace(new RegExp("watch\\?v=", "i"), 'v/'),
+                        'type'			: 'swf',
+                        'swf'			: {
+                            'wmode'		: 'transparent',
+                            'allowfullscreen'	: 'true'
+                        }
+                    });
+
+                    return false;
+                });
+                $('.bottom-parent>a').click(function (e) {
+                    e.preventDefault();
+                });
+                $('.bottom-parent').click(function(e) {
+                    let cross = $(".bottom-cross");
+                    $(this).find('.bottom__list-menu').slideToggle();
+                    $(this).find(".bottom-cross").toggleClass("active");
+                })
+            });
+        </script>
+
+        
+	    <script src="/bitrix/templates/artfactor/js/jquery.bxslider/jquery.bxslider.min.js"></script>
+	    <link href="/bitrix/templates/artfactor/js/jquery.bxslider/jquery.bxslider.css" rel="stylesheet" />
+	    <script src="/bitrix/templates/artfactor/js/mCustomScrollbar/jquery.mCustomScrollbar.js"></script>
+	    <link href="/bitrix/templates/artfactor/js/mCustomScrollbar/jquery.mCustomScrollbar.min.css" rel="stylesheet" />
+	    <link rel="stylesheet" href="/bitrix/templates/artfactor/js/jquery.fancybox/jquery.fancybox.css?v=2.1.5" type="text/css" media="screen" />
+		<script type="text/javascript" src="/bitrix/templates/artfactor/js/jquery.fancybox/jquery.fancybox.pack.js?v=2.1.5"></script>
+		<script type="text/javascript" src="/bitrix/templates/artfactor/js/jquery.validate.min.js"></script>
+		<script type="text/javascript" src="/bitrix/templates/artfactor/js/dropdown.js"></script>
+		<script type="text/javascript" src="/bitrix/templates/artfactor/js/magnific-popup/jquery.magnific-popup.js"></script>
+	    <script src="/bitrix/templates/artfactor/js/plugins.js"></script>
+	    <script src="/bitrix/templates/artfactor/js/main.js"></script>
+        	
+<!--noindex--><div class="ag_cnotice_window color_theme_neutral ag_cnotice_position_bottom" id="js-cnotice-window" ><div class="ag_cnotice_window_content" style="opacity: 0.9;"><div class="ag_cnotice_window_image"><img src="/images/szvi-dallas-lock/central-manager/SB.png" alt=""></div><div class="ag_cnotice_window_text" >Этот сайт использует <a href="/about/cookies/" target="_blank" ><b><font color="#0072bc">cookie-файлы</font></b></a> и другие технологии, чтобы помочь Вам в навигации, а также для предоставления лучшего пользовательского опыта и анализа использования наших продуктов и услуг.</div><div class="ag_cnotice_window_buttons"><span class="ag_cnotice_window_button" id="js-cnotice-close" style="  ">Принять</span></div></div></div><!--/noindex-->
+<script>
+				if(typeof JAgCookie == "undefined"){
+					var cframe = document.querySelectorAll(".ag_cnotice_window");
+					if(cframe.length){cframe.forEach(function(element){element.remove();});}
+				}else{
+					var agcookie_params = {'cookie_name':'AG_COOKIE_ALERT','cookie_life':'30','agreement':'','timeout':'0','auto_accept':'0'};
+					var agcookie_obj = new JAgCookie(agcookie_params);
+				}
+					
+				
+			</script>
+
+</body>
+</html>

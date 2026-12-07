@@ -1,0 +1,25 @@
+[
+  {
+    "url": "https://publication.pravo.gov.ru/file/pdf?eoNumber=0001202602260020",
+    "file": "industry360/360-official.pdf",
+    "status": "failed",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>"
+  },
+  {
+    "url": "https://publication.pravo.gov.ru/file/pdf?eoNumber=0001202605290092",
+    "file": "industry360/1237-official.pdf",
+    "status": "failed",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>"
+  },
+  {
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_527541/d37ad27db4caccb007562c59493e630aa8a8a1da/",
+    "file": "industry360/consolidated.html",
+    "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_527541/d37ad27db4caccb007562c59493e630aa8a8a1da/",
+    "downloadedAt": "2026-12-04T01:32:32.440584+00:00",
+    "sha256": "8b09f2c0ced413ea1aed161be22925eb233d4043f38981d5f50ef82fbb28b0dd",
+    "bytes": 29742,
+    "lastModified": null,
+    "contentType": "text/html; charset=UTF-8",
+    "status": "downloaded"
+  }
+]

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net11.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
+  <ItemGroup><Compile Include="../Kii.Desktop/Core/*.cs" Link="Core/%(Filename)%(Extension)" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="../Kii.Desktop/ReferenceData/reference-pack.json" LogicalName="Kii.ReferenceData.reference-pack.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="../Kii.Desktop/ReferenceData/form236.json" LogicalName="Kii.ReferenceData.form236.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="../Kii.Desktop/ReferenceData/industry360.json" LogicalName="Kii.ReferenceData.industry360.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="../Kii.Desktop/ReferenceData/sector-categorization.json" LogicalName="Kii.ReferenceData.sector-categorization.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="../Kii.Desktop/ReferenceData/compliance-pack.json" LogicalName="Kii.ReferenceData.compliance-pack.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="../Kii.Desktop/ReferenceData/security-solution-audit.json" LogicalName="Kii.ReferenceData.security-solution-audit.json" /></ItemGroup>
+  <Import Project="../NormativeFiles.props" />
+</Project>

@@ -1,0 +1,721 @@
+[
+  {
+    "Id": "secret-net",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "3745",
+        "Version": "Secret Net Studio · исполнение №3745",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2030-05-16",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №3745: Подтверждён; срок 2030-05-16"
+  },
+  {
+    "Id": "dallas",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "2720",
+        "Version": "Dallas Lock 8.0-К",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2026-09-25",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      },
+      {
+        "Authority": "ФСТЭК",
+        "Number": "2945",
+        "Version": "Dallas Lock 8.0-С",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2029-08-16",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №2720: срок истёк 2026-09-25 ФСТЭК №2945: Подтверждён; срок 2029-08-16 Истёкший №2720 не допускает новую поставку 8.0-К; действующий №2945 относится только к 8.0-С."
+  },
+  {
+    "Id": "drweb",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "3509",
+        "Version": "Dr.Web ESS · сертифицированные подсистемы и исполнения",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2029-01-27",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      },
+      {
+        "Authority": "ФСТЭК",
+        "Number": "5003",
+        "Version": "Dr.Web ESS TL4 · отдельное изделие",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2030-11-28",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №3509: Подтверждён; срок 2029-01-27 ФСТЭК №5003: Подтверждён; срок 2030-11-28"
+  },
+  {
+    "Id": "kes",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "4068",
+        "Version": "KES Windows 12.12.0.522",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2029-01-22",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4068: Подтверждён; срок 2029-01-22"
+  },
+  {
+    "Id": "vipnet",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "4831",
+        "Version": "ViPNet Coordinator HW 5",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2029-07-25",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      },
+      {
+        "Authority": "ФСБ",
+        "Number": "СФ/124-5134",
+        "Version": "ViPNet Coordinator HW 5 · исполнение КС3",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2028-03-15",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+        "RegistryEdition": "05.11.2026",
+        "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4831: Подтверждён; срок 2029-07-25 ФСБ №СФ/124-5134: Подтверждён; срок 2028-03-15"
+  },
+  {
+    "Id": "usergate",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "3905",
+        "Version": "Межсетевой экран UserGate · исполнение №3905",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2031-03-26",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №3905: Подтверждён; срок 2031-03-26"
+  },
+  {
+    "Id": "ptnad",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "4042",
+        "Version": "PT Network Attack Discovery · исполнение №4042",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2028-11-30",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4042: Подтверждён; срок 2028-11-30"
+  },
+  {
+    "Id": "siem",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "4980",
+        "Version": "MaxPatrol SIEM · необходимо подтвердить исполнение по формуляру",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2030-09-22",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4980: Подтверждён; срок 2030-09-22"
+  },
+  {
+    "Id": "ug-siem",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "5073",
+        "Version": "UserGate SIEM · исполнение №5073",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2031-06-10",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №5073: Подтверждён; срок 2031-06-10"
+  },
+  {
+    "Id": "rv-siem",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "4888",
+        "Version": "R-Vision SIEM · сертифицированное исполнение",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2029-12-10",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4888: Подтверждён; срок 2029-12-10"
+  },
+  {
+    "Id": "vm",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "4980",
+        "Version": "MaxPatrol VM · необходимо подтвердить исполнение по формуляру",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2030-09-22",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4980: Подтверждён; срок 2030-09-22"
+  },
+  {
+    "Id": "redcheck",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "3172",
+        "Version": "RedCheck · исполнение №3172",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2030-06-23",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №3172: Подтверждён; срок 2030-06-23"
+  },
+  {
+    "Id": "scaner",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "2204",
+        "Version": "Сканер-ВС 7 · сертифицированное исполнение",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2029-11-13",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №2204: Подтверждён; срок 2029-11-13"
+  },
+  {
+    "Id": "rubackup",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "4879",
+        "Version": "RuBackup · сертифицированное исполнение",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2029-11-25",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4879: Подтверждён; срок 2029-11-25"
+  },
+  {
+    "Id": "cyber-storage",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "5049",
+        "Version": "Кибер Хранилище 6.0",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2031-03-12",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №5049: Подтверждён; срок 2031-03-12"
+  },
+  {
+    "Id": "cyber-backup",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "4337",
+        "Version": "Кибер Бэкап · исполнение №4337",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2025-12-11",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4337: срок истёк 2025-12-11"
+  },
+  {
+    "Id": "sterra",
+    "Certificates": [
+      {
+        "Authority": "ФСБ",
+        "Number": "СФ/114-5056",
+        "Version": "Программно-аппаратный комплекс «С-Терра Шлюз». Версия 5.0 (исполнение «3-1»: «С-Терра Шлюз ST КС1») (в комплектации согласно формуляру РЛКЕ.00033-01 30 01)",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2027-12-17",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+        "RegistryEdition": "05.11.2026",
+        "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f"
+      },
+      {
+        "Authority": "ФСБ",
+        "Number": "СФ/124-5057",
+        "Version": "Программно-аппаратный комплекс «С-Терра Шлюз». Версия 5.0 (исполнение «3-3»: «С-Терра Шлюз ST КС2») (в комплектации согласно формуляру РЛКЕ.00033-01 30 01)",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2027-12-17",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+        "RegistryEdition": "05.11.2026",
+        "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f"
+      },
+      {
+        "Authority": "ФСБ",
+        "Number": "СФ/124-5054",
+        "Version": "Программно-аппаратный комплекс «С-Терра Шлюз». Версия 5.0 (исполнение «3-5»: «С-Терра Шлюз ST КС3») (в комплектации согласно формуляру РЛКЕ.00033-01 30 02)",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2027-12-17",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+        "RegistryEdition": "05.11.2026",
+        "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f"
+      },
+      {
+        "Authority": "ФСБ",
+        "Number": "СФ/114-5058",
+        "Version": "Программно-аппаратный комплекс «С-Терра Шлюз». Версия 5.0 (исполнение «5-1»: «С-Терра Шлюз DP ST КС1») (в комплектации согласно формуляру РЛКЕ.00033-01 30 01)",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2027-12-17",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+        "RegistryEdition": "05.11.2026",
+        "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f"
+      },
+      {
+        "Authority": "ФСБ",
+        "Number": "СФ/124-5059",
+        "Version": "Программно-аппаратный комплекс «С-Терра Шлюз». Версия 5.0 (исполнение «5-3»: «С-Терра Шлюз DP ST КС2») (в комплектации согласно формуляру РЛКЕ.00033-01 30 01)",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2027-12-17",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+        "RegistryEdition": "05.11.2026",
+        "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f"
+      },
+      {
+        "Authority": "ФСБ",
+        "Number": "СФ/124-5055",
+        "Version": "Программно-аппаратный комплекс «С-Терра Шлюз». Версия 5.0 (исполнение «5-5»: «С-Терра Шлюз DP ST КС3») (в комплектации согласно формуляру РЛКЕ.00033-01 30 02)",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2027-12-17",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+        "RegistryEdition": "05.11.2026",
+        "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСБ №СФ/114-5056: Подтверждён; срок 2027-12-17 ФСБ №СФ/124-5057: Подтверждён; срок 2027-12-17 ФСБ №СФ/124-5054: Подтверждён; срок 2027-12-17 ФСБ №СФ/114-5058: Подтверждён; срок 2027-12-17 ФСБ №СФ/124-5059: Подтверждён; срок 2027-12-17 ФСБ №СФ/124-5055: Подтверждён; срок 2027-12-17"
+  },
+  {
+    "Id": "csp",
+    "Certificates": [
+      {
+        "Authority": "ФСБ",
+        "Number": "СФ/124-4869",
+        "Version": "КриптоПро CSP 5.0 R3 · 3-Base",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2027-05-01",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+        "RegistryEdition": "05.11.2026",
+        "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСБ №СФ/124-4869: Подтверждён; срок 2027-05-01"
+  },
+  {
+    "Id": "vip-csp",
+    "Certificates": [
+      {
+        "Authority": "ФСБ",
+        "Number": "СФ/124-5651",
+        "Version": "ViPNet CSP 4.4.8 · исполнения 1–6",
+        "RegistryStatus": "Не найден",
+        "Until": "2028-12-31",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+        "RegistryEdition": "05.11.2026",
+        "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f"
+      },
+      {
+        "Authority": "ФСБ",
+        "Number": "СФ/124-4702",
+        "Version": "ViPNet CSP 4.4.8 · КС1 · исполнения 1, 4 по №4702",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2026-12-28",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+        "RegistryEdition": "05.11.2026",
+        "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f"
+      },
+      {
+        "Authority": "ФСБ",
+        "Number": "СФ/124-4702",
+        "Version": "ViPNet CSP 4.4.8 · КС2 · исполнения 2, 5 по №4702",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2026-12-28",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+        "RegistryEdition": "05.11.2026",
+        "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f"
+      },
+      {
+        "Authority": "ФСБ",
+        "Number": "СФ/124-4702",
+        "Version": "ViPNet CSP 4.4.8 · КС3 · исполнения 3, 6 по №4702",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2026-12-28",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+        "RegistryEdition": "05.11.2026",
+        "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСБ №СФ/124-5651: Не найден; срок 2028-12-31 ФСБ №СФ/124-4702: Подтверждён; срок 2026-12-28 ФСБ №СФ/124-4702: Подтверждён; срок 2026-12-28 ФСБ №СФ/124-4702: Подтверждён; срок 2026-12-28 №5651 из новости отсутствует в опубликованной выписке: не включён в подбор. №4702 подтверждён только до 28.12.2026."
+  },
+  {
+    "Id": "vgate",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "2308",
+        "Version": "vGate R2 · исполнение №2308",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2030-03-28",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №2308: Подтверждён; срок 2030-03-28"
+  },
+  {
+    "Id": "dallas-vi",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "3837",
+        "Version": "СЗИ ВИ Dallas Lock",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2025-12-18",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №3837: срок истёк 2025-12-18"
+  },
+  {
+    "Id": "luntry",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "5116",
+        "Version": "Luntry Certified 1.0c",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2031-09-30",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №5116: Подтверждён; срок 2031-09-30"
+  },
+  {
+    "Id": "kcs",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "5122",
+        "Version": "Kaspersky Container Security 2.2.2.0",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2031-10-23",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №5122: Подтверждён; срок 2031-10-23"
+  },
+  {
+    "Id": "garda-waf",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "5066",
+        "Version": "Гарда WAF · сертифицированное исполнение",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2031-05-07",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №5066: Подтверждён; срок 2031-05-07"
+  },
+  {
+    "Id": "ug-waf",
+    "Certificates": [],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. Сертификат конкретного СЗИ не подтверждён. В подбор не включается. Сертификат №3905 на межсетевой экран UserGate не перенесён автоматически на отдельную карточку UserGate WAF."
+  },
+  {
+    "Id": "dallas-waf",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "4863",
+        "Version": "WAF Dallas Lock",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2029-10-08",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4863: Подтверждён; срок 2029-10-08"
+  },
+  {
+    "Id": "garda-db",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "4443",
+        "Version": "Гарда DBF · сертифицированное исполнение",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2031-08-20",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4443: Подтверждён; срок 2031-08-20"
+  },
+  {
+    "Id": "red-db",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "2729",
+        "Version": "РЕД База Данных 3.0 / 5.0 · сверить исполнение",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2028-10-08",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №2729: Подтверждён; срок 2028-10-08"
+  },
+  {
+    "Id": "safe-mobile",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "4845",
+        "Version": "UEM SafeMobile · сертифицированное исполнение",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2029-08-30",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4845: Подтверждён; срок 2029-08-30"
+  },
+  {
+    "Id": "aurora-center",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "4203",
+        "Version": "Аврора Центр · сертифицированное исполнение",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2029-12-30",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4203: Подтверждён; срок 2029-12-30"
+  },
+  {
+    "Id": "garda-ddos",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "5013",
+        "Version": "Гарда Anti-DDoS · новая сертифицированная версия",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2030-12-17",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №5013: Подтверждён; срок 2030-12-17"
+  },
+  {
+    "Id": "solar-ddos",
+    "Certificates": [],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. Сертификат конкретного СЗИ не подтверждён. В подбор не включается."
+  },
+  {
+    "Id": "orion",
+    "Certificates": [],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. Сертификат конкретного СЗИ не подтверждён. В подбор не включается."
+  },
+  {
+    "Id": "strazh",
+    "Certificates": [],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. Сертификат конкретного СЗИ не подтверждён. В подбор не включается."
+  },
+  {
+    "Id": "ptisim",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "4182",
+        "Version": "PT ISIM · исполнение №4182",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2030-08-08",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4182: Подтверждён; срок 2030-08-08"
+  },
+  {
+    "Id": "kics",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "4027",
+        "Version": "KICS for Networks 4.3.0.231",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2028-10-25",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4027: Подтверждён; срок 2028-10-25"
+  },
+  {
+    "Id": "drweb-mail",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "3509",
+        "Version": "Dr.Web Mail Security Suite · в составе сертифицированного ESS",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2029-01-27",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №3509: Подтверждён; срок 2029-01-27"
+  },
+  {
+    "Id": "ksmg",
+    "Certificates": [
+      {
+        "Authority": "ФСТЭК",
+        "Number": "3864",
+        "Version": "KSMG 3.1.0.9599 · appliance",
+        "RegistryStatus": "Подтверждён",
+        "Until": "2031-01-16",
+        "RegistryCheckedOn": "2026-12-07",
+        "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+        "RegistryEdition": "04.12.2026",
+        "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f"
+      }
+    ],
+    "Result": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №3864: Подтверждён; срок 2031-01-16"
+  }
+]

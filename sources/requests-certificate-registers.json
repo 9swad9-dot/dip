@@ -1,0 +1,22 @@
+[
+  {
+    "id": "fstec-registry",
+    "url": "https://reestr.fstec.ru/reg3",
+    "file": "certificate-registers/fstec-registry.html"
+  },
+  {
+    "id": "fsb-registry",
+    "url": "http://clsz.fsb.ru/clsz/certification.htm",
+    "file": "certificate-registers/fsb-registry.html"
+  },
+  {
+    "id": "fsb-registry-https",
+    "url": "https://clsz.fsb.ru/clsz/certification.htm",
+    "file": "certificate-registers/fsb-registry-https.html"
+  },
+  {
+    "id": "fstec-registry-http",
+    "url": "http://reestr.fstec.ru/reg3",
+    "file": "certificate-registers/fstec-registry-http.html"
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "url": "https://bdu.fstec.ru/",
+    "finalUrl": "https://bdu.fstec.ru/",
+    "status": 502,
+    "retrievedAt": "2026-12-02T20:56:06.809965+00:00",
+    "sha256": "8ccfad48be99b3a5b83994db69ee79aae2a5f36b07dd039684bd6426285dbf08",
+    "bytes": 107,
+    "file": "page-0.html",
+    "headers": {
+      "content-length": "107",
+      "cache-control": "no-cache",
+      "content-type": "text/html",
+      "connection": "close"
+    }
+  },
+  {
+    "url": "https://bdu.fstec.ru/documents",
+    "finalUrl": "https://bdu.fstec.ru/documents",
+    "status": 200,
+    "retrievedAt": "2026-12-02T20:56:07.169376+00:00",
+    "sha256": "f5851de6174977faac19b079b3fdf40697eb023f067a8c7b8d95fe4d251d55e2",
+    "bytes": 21686,
+    "file": "page-1.html",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "transfer-encoding": "chunked",
+      "date": "Wed, 02 Dec 2026 20:56:06 GMT",
+      "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+      "cache-control": "no-store, no-cache, must-revalidate",
+      "pragma": "no-cache",
+      "content-security-policy-report-only": "default-src 'self' informer.yandex.ru mc.yandex.ru;",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "x-content-type-options": "nosniff",
+      "referrer-policy": "origin",
+      "x-frame-options": "SAMEORIGIN",
+      "set-cookie": "PHPSESSID=56362b197d3dfe00ee35501b1c2da098; path=/; secure; HttpOnly; SameSite=Strict",
+      "connection": "close"
+    },
+    "links": [
+      {
+        "text": "Новый раздел угроз",
+        "href": "/threat-section"
+      }
+    ]
+  },
+  {
+    "url": "https://bdu.fstec.ru/threat-section",
+    "finalUrl": "https://bdu.fstec.ru/threat-section",
+    "status": 200,
+    "retrievedAt": "2026-12-02T20:56:07.407277+00:00",
+    "sha256": "e90eb4c2673bbb6ede2861c527727cb9cd5d680809f582b1d6af154a2934fee1",
+    "bytes": 15204,
+    "file": "page-2.html",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "transfer-encoding": "chunked",
+      "date": "Wed, 02 Dec 2026 20:56:07 GMT",
+      "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+      "cache-control": "no-store, no-cache, must-revalidate",
+      "pragma": "no-cache",
+      "content-security-policy-report-only": "default-src 'self' informer.yandex.ru mc.yandex.ru;",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "x-content-type-options": "nosniff",
+      "referrer-policy": "origin",
+      "x-frame-options": "SAMEORIGIN",
+      "set-cookie": "API=7690cbadbb66efa0a1e989ddc48614ac8ea8f7a8s%3A314%3A%22eyJhbGciOiJzaGE1MTIiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJiZHUuZnN0ZWMucnUiLCJhdWQiOm51bGwsImV4cCI6MTc5ODgzNjk2NywiYWNjIjpudWxsLCJqdGkiOiJjYjFjNjkyMTcyNWU0YzRlNDQ5MTc1ZjUwMTVhZDRlZiIsImlhdCI6MTc5NjI0NDk2Nywic3ViIjpudWxsLCJuYmYiOm51bGx9.ca71BxC1tTzeao_KDeqLOYW3vU70ge4tr9adv1U7KqwN7Zr8ALxELqeS93KvXbrimmMExdN2pEMWwxZZjW6ZaQ%22%3B; path=/api/auth/refresh-token; secure; HttpOnly; SameSite=Strict",
+      "connection": "close"
+    },
+    "links": [
+      {
+        "text": "Новый раздел угроз",
+        "href": "/threat-section"
+      }
+    ]
+  },
+  {
+    "url": "https://bdu.fstec.ru/threat-section/technics",
+    "finalUrl": "https://bdu.fstec.ru/threat-section/technics",
+    "status": 200,
+    "retrievedAt": "2026-12-02T20:56:07.616716+00:00",
+    "sha256": "9868e647247fa95c72531eef00b99e5117ec88a90f33246ff9a816d5b08bcf43",
+    "bytes": 15204,
+    "file": "page-3.html",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "transfer-encoding": "chunked",
+      "date": "Wed, 02 Dec 2026 20:56:07 GMT",
+      "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+      "cache-control": "no-store, no-cache, must-revalidate",
+      "pragma": "no-cache",
+      "content-security-policy-report-only": "default-src 'self' informer.yandex.ru mc.yandex.ru;",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "x-content-type-options": "nosniff",
+      "referrer-policy": "origin",
+      "x-frame-options": "SAMEORIGIN",
+      "set-cookie": "API=80d81fbf35de642acd0816d00f8d2c9bdd9a007bs%3A314%3A%22eyJhbGciOiJzaGE1MTIiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJiZHUuZnN0ZWMucnUiLCJhdWQiOm51bGwsImV4cCI6MTc5ODgzNjk2NywiYWNjIjpudWxsLCJqdGkiOiJkNTdmMDQ4YzFkYzQwOWQxNGE1YzYxMTdkYTkxMWM1YSIsImlhdCI6MTc5NjI0NDk2Nywic3ViIjpudWxsLCJuYmYiOm51bGx9._7ga4zNFdTBECmzvFLj6hOGC0SU3H5mVMDyHO-zNVqrBLefE_TJGyNjNc79opZd6KHVJ6-3mb4uGukjgSKzx7Q%22%3B; path=/api/auth/refresh-token; secure; HttpOnly; SameSite=Strict",
+      "connection": "close"
+    },
+    "links": [
+      {
+        "text": "Новый раздел угроз",
+        "href": "/threat-section"
+      }
+    ]
+  },
+  {
+    "url": "https://bdu.fstec.ru/threat-section/shaper-threats",
+    "finalUrl": "https://bdu.fstec.ru/threat-section/shaper-threats",
+    "status": 200,
+    "retrievedAt": "2026-12-02T20:56:07.830833+00:00",
+    "sha256": "84077aced5fbfa873b54299aebb14d2326199334458aa63edcb824555fbac63e",
+    "bytes": 15204,
+    "file": "page-4.html",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "transfer-encoding": "chunked",
+      "date": "Wed, 02 Dec 2026 20:56:07 GMT",
+      "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+      "cache-control": "no-store, no-cache, must-revalidate",
+      "pragma": "no-cache",
+      "content-security-policy-report-only": "default-src 'self' informer.yandex.ru mc.yandex.ru;",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "x-content-type-options": "nosniff",
+      "referrer-policy": "origin",
+      "x-frame-options": "SAMEORIGIN",
+      "set-cookie": "API=640edee579a33513d1874d7392eac71b9d58dabcs%3A314%3A%22eyJhbGciOiJzaGE1MTIiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJiZHUuZnN0ZWMucnUiLCJhdWQiOm51bGwsImV4cCI6MTc5ODgzNjk2NywiYWNjIjpudWxsLCJqdGkiOiIxYTU3OWNmYzAwMmEzMGVmYzBjYzcyYmM1ODNlNDA4YiIsImlhdCI6MTc5NjI0NDk2Nywic3ViIjpudWxsLCJuYmYiOm51bGx9.73Zs39MWL08Nj_rSaj54J49WL3lOzyrLi4DEOk7YFfyCH8vN7lieoul5Hs2cWVNQDhe-Ki3JeSCETST4Fv6giQ%22%3B; path=/api/auth/refresh-token; secure; HttpOnly; SameSite=Strict",
+      "connection": "close"
+    },
+    "links": [
+      {
+        "text": "Новый раздел угроз",
+        "href": "/threat-section"
+      }
+    ]
+  }
+]

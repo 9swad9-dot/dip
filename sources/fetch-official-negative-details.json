@@ -1,0 +1,626 @@
+[
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.1"
+    },
+    "file": "official-bdu/negative-1.json",
+    "downloadedAt": "2026-12-02T21:00:23.648744+00:00",
+    "status": 200,
+    "bytes": 582,
+    "sha256": "8615d12e4e6dd7ab6d913a0d9e5343fe0b565fc4fd9e0297913acf66fb3d414b"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.2"
+    },
+    "file": "official-bdu/negative-2.json",
+    "downloadedAt": "2026-12-02T21:00:23.648954+00:00",
+    "status": 200,
+    "bytes": 709,
+    "sha256": "3eced518938345a388ebed4043c779de0f23a0b92af696eb30c1aeae10c9600e"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.3"
+    },
+    "file": "official-bdu/negative-3.json",
+    "downloadedAt": "2026-12-02T21:00:23.628933+00:00",
+    "status": 200,
+    "bytes": 609,
+    "sha256": "3f5682a7c0ca2527b611c65475ae3daaf7f7267b672693522b8019ae5267080d"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.4"
+    },
+    "file": "official-bdu/negative-4.json",
+    "downloadedAt": "2026-12-02T21:00:23.629652+00:00",
+    "status": 200,
+    "bytes": 494,
+    "sha256": "9c66b24feb95d6d2a657c2bac1e0ab0807406706a0ab0d122d69dc70f56492e7"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.5"
+    },
+    "file": "official-bdu/negative-5.json",
+    "downloadedAt": "2026-12-02T21:00:23.857722+00:00",
+    "status": 200,
+    "bytes": 531,
+    "sha256": "e369d161a71b2230cc4fee3da6c89e440902c1fd110a13643aad70fe3fcd895b"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.6"
+    },
+    "file": "official-bdu/negative-6.json",
+    "downloadedAt": "2026-12-02T21:00:23.844474+00:00",
+    "status": 200,
+    "bytes": 1145,
+    "sha256": "1b79382aa323826cddd081a49096c6649dfd0b16c2882e0157dfdd4e1e2aefd0"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.7"
+    },
+    "file": "official-bdu/negative-7.json",
+    "downloadedAt": "2026-12-02T21:00:23.871653+00:00",
+    "status": 200,
+    "bytes": 613,
+    "sha256": "90ae1c45137523d84dc9c78ba7c1f06a7a82dd13aa64bee5c4366d19b525a2f6"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.8"
+    },
+    "file": "official-bdu/negative-8.json",
+    "downloadedAt": "2026-12-02T21:00:23.840749+00:00",
+    "status": 200,
+    "bytes": 486,
+    "sha256": "be024a624d0f38d57c139ed19ae5de88eb1d9c4a5f2de81afd9304994444df45"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.9"
+    },
+    "file": "official-bdu/negative-9.json",
+    "downloadedAt": "2026-12-02T21:00:24.054478+00:00",
+    "status": 200,
+    "bytes": 1280,
+    "sha256": "f4abe807affb4cdd73ec105499a3a05ca5c6576dddffd27b532610673a07469f"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.10"
+    },
+    "file": "official-bdu/negative-10.json",
+    "downloadedAt": "2026-12-02T21:00:24.055485+00:00",
+    "status": 200,
+    "bytes": 802,
+    "sha256": "7219724e1551611178c6efb6511e6e672348b6611466ec91977a1174ce36d58e"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.11"
+    },
+    "file": "official-bdu/negative-11.json",
+    "downloadedAt": "2026-12-02T21:00:24.073902+00:00",
+    "status": 200,
+    "bytes": 1292,
+    "sha256": "83ccdcdd7b262a56f762a8b19608cc009cb740f10bc615c311c2e47c1ed87241"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.12"
+    },
+    "file": "official-bdu/negative-12.json",
+    "downloadedAt": "2026-12-02T21:00:24.068657+00:00",
+    "status": 200,
+    "bytes": 1133,
+    "sha256": "0c291b4edbfef4d20dd57c4a909b7acaaab1d609704c2176dcc447703f293e56"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.13"
+    },
+    "file": "official-bdu/negative-13.json",
+    "downloadedAt": "2026-12-02T21:00:24.324524+00:00",
+    "status": 200,
+    "bytes": 1192,
+    "sha256": "b1adffaa984740cf11b93c80dff202d14be76a6af7ec67f8479e32ef1ae99629"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.14"
+    },
+    "file": "official-bdu/negative-14.json",
+    "downloadedAt": "2026-12-02T21:00:24.270592+00:00",
+    "status": 200,
+    "bytes": 1326,
+    "sha256": "37c5e73f4cd030dfe0911392a2733012c4c405eaf381ec198a509dd6643dfe3e"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.15"
+    },
+    "file": "official-bdu/negative-15.json",
+    "downloadedAt": "2026-12-02T21:00:24.306744+00:00",
+    "status": 200,
+    "bytes": 1025,
+    "sha256": "16d76fdea096a9ed6913540837ec98913e0f1e8928390b353f00d317a2391f01"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.16"
+    },
+    "file": "official-bdu/negative-16.json",
+    "downloadedAt": "2026-12-02T21:00:24.277796+00:00",
+    "status": 200,
+    "bytes": 1149,
+    "sha256": "1341c1ea902fb0c5f448719022867ea9b73d9b7120d16555e96eb0a3b45a4ab9"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.17"
+    },
+    "file": "official-bdu/negative-17.json",
+    "downloadedAt": "2026-12-02T21:00:24.465071+00:00",
+    "status": 200,
+    "bytes": 1259,
+    "sha256": "16d2381393bd0e310eef6f68646787d8b909198d8ebe2a3e95d98f14d91afa4b"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.18"
+    },
+    "file": "official-bdu/negative-18.json",
+    "downloadedAt": "2026-12-02T21:00:24.480328+00:00",
+    "status": 200,
+    "bytes": 1270,
+    "sha256": "1d187e8d17d38112be6ddcd1a6e181355f6683f0204045ee5c96ce9e5cb45be1"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.19"
+    },
+    "file": "official-bdu/negative-19.json",
+    "downloadedAt": "2026-12-02T21:00:24.545825+00:00",
+    "status": 200,
+    "bytes": 775,
+    "sha256": "4b572c8681d8799646d64346faec187b44ac72d547a22eac97e3d930e7650bb9"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.20"
+    },
+    "file": "official-bdu/negative-20.json",
+    "downloadedAt": "2026-12-02T21:00:24.536290+00:00",
+    "status": 200,
+    "bytes": 1258,
+    "sha256": "5b56ae62e4cc83bc359485a618556f49c987c026e3c7a1d0570b0d4311ce10e3"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.21"
+    },
+    "file": "official-bdu/negative-21.json",
+    "downloadedAt": "2026-12-02T21:00:24.952430+00:00",
+    "status": 200,
+    "bytes": 940,
+    "sha256": "f1bbebbc348b63f5c23d9abb4fe83eabdc2c0bd97dfc351a9c65c90da1e503ed"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.22"
+    },
+    "file": "official-bdu/negative-22.json",
+    "downloadedAt": "2026-12-02T21:00:24.689847+00:00",
+    "status": 200,
+    "bytes": 1233,
+    "sha256": "7f2cef1368b1971f8579c56ae0a0179a004e65e9f5ec5d0967c2a69957673003"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.23"
+    },
+    "file": "official-bdu/negative-23.json",
+    "downloadedAt": "2026-12-02T21:00:24.762163+00:00",
+    "status": 200,
+    "bytes": 960,
+    "sha256": "82451c6b4cabb494079a99c19843121cc4e473a446396e023df086b34235e880"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.24"
+    },
+    "file": "official-bdu/negative-24.json",
+    "downloadedAt": "2026-12-02T21:00:24.735341+00:00",
+    "status": 200,
+    "bytes": 897,
+    "sha256": "c9047b020c2cd5c4bb1def5c1b24ce8c070d5e98cd03ddc77cb4f684a1e58159"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.25"
+    },
+    "file": "official-bdu/negative-25.json",
+    "downloadedAt": "2026-12-02T21:00:24.890964+00:00",
+    "status": 200,
+    "bytes": 1009,
+    "sha256": "18ed80a5ead3285f85511a7bd78d6ba45606c10f022c8381290c4969936dc088"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.26"
+    },
+    "file": "official-bdu/negative-26.json",
+    "downloadedAt": "2026-12-02T21:00:24.938299+00:00",
+    "status": 200,
+    "bytes": 965,
+    "sha256": "18aa431b3157badb15b103b2db524b0df09899cff7c57889e19a08296b4d222a"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.27"
+    },
+    "file": "official-bdu/negative-27.json",
+    "downloadedAt": "2026-12-02T21:00:24.970789+00:00",
+    "status": 200,
+    "bytes": 914,
+    "sha256": "8122687a8b06163284c13a295eb4d995570e2ad4e445560c1a8346b50c86c756"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.28"
+    },
+    "file": "official-bdu/negative-28.json",
+    "downloadedAt": "2026-12-02T21:00:25.441330+00:00",
+    "status": 200,
+    "bytes": 977,
+    "sha256": "0f9b7fe7f336a6dc85a05d49896f0127893153df8ebeee35dc32f75f80c966fa"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.29"
+    },
+    "file": "official-bdu/negative-29.json",
+    "downloadedAt": "2026-12-02T21:00:25.142923+00:00",
+    "status": 200,
+    "bytes": 665,
+    "sha256": "ab431eb27777ebb10752d92c0ae34a8271cfb4969714a4aac05dd19da420a805"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.30"
+    },
+    "file": "official-bdu/negative-30.json",
+    "downloadedAt": "2026-12-02T21:00:25.188012+00:00",
+    "status": 200,
+    "bytes": 687,
+    "sha256": "20eac7e9fb4e483ed4dbb13217103c1350b8d141d0b124670cf8969eaec7ea56"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.31"
+    },
+    "file": "official-bdu/negative-31.json",
+    "downloadedAt": "2026-12-02T21:00:25.201371+00:00",
+    "status": 200,
+    "bytes": 907,
+    "sha256": "87e0132324d17f79aa7da42ed16ceffb475495e7c13b619ba2683f5b09deab8b"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.32"
+    },
+    "file": "official-bdu/negative-32.json",
+    "downloadedAt": "2026-12-02T21:00:25.357048+00:00",
+    "status": 200,
+    "bytes": 1133,
+    "sha256": "2172ad25090dbc479459473da9c1f6d7b0c3533ba630d11f2278ab08bd15ab4f"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.33"
+    },
+    "file": "official-bdu/negative-33.json",
+    "downloadedAt": "2026-12-02T21:00:25.386965+00:00",
+    "status": 200,
+    "bytes": 1110,
+    "sha256": "c49b7f4b4b12399f6907fea6c156cd8eabe60f83a87491b84bfbb260c1368973"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.34"
+    },
+    "file": "official-bdu/negative-34.json",
+    "downloadedAt": "2026-12-02T21:00:25.403518+00:00",
+    "status": 200,
+    "bytes": 1199,
+    "sha256": "4287553d6780f519b1d071edbbb5e6e9bcb0ae1917c9e3e2860eac6b6f1c6fd4"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.35"
+    },
+    "file": "official-bdu/negative-35.json",
+    "downloadedAt": "2026-12-02T21:00:25.580519+00:00",
+    "status": 200,
+    "bytes": 1263,
+    "sha256": "266b2b2dc7a19fe6f5bf8457e519fa1015fbed1ad9e8f2f2b950b155c8fe3de5"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.36"
+    },
+    "file": "official-bdu/negative-36.json",
+    "downloadedAt": "2026-12-02T21:00:25.588016+00:00",
+    "status": 200,
+    "bytes": 1040,
+    "sha256": "7c9fc568d21fe7a3452a126dc1c8b53b5a9212f3548dc7853101f993ab9e89f8"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.37"
+    },
+    "file": "official-bdu/negative-37.json",
+    "downloadedAt": "2026-12-02T21:00:25.608373+00:00",
+    "status": 200,
+    "bytes": 1156,
+    "sha256": "e626c097c12836344f750f225b85ffdd02542453980a4ca861c3e52bba5fe71f"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.38"
+    },
+    "file": "official-bdu/negative-38.json",
+    "downloadedAt": "2026-12-02T21:00:25.666653+00:00",
+    "status": 200,
+    "bytes": 1241,
+    "sha256": "84f38b43db3d1ee806d55a9e0148f709eebe841d81ec17b9c285b0dcf7545954"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.39"
+    },
+    "file": "official-bdu/negative-39.json",
+    "downloadedAt": "2026-12-02T21:00:25.790707+00:00",
+    "status": 200,
+    "bytes": 856,
+    "sha256": "21311494f72058fc0caeb24a2795c76c417c1283e257bb874253986ce26692c0"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.40"
+    },
+    "file": "official-bdu/negative-40.json",
+    "downloadedAt": "2026-12-02T21:00:25.811549+00:00",
+    "status": 200,
+    "bytes": 1557,
+    "sha256": "d0455ee217d8a9026439ffc2f004dc36f99c31b225393481ae2e074b33ac1322"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.41"
+    },
+    "file": "official-bdu/negative-41.json",
+    "downloadedAt": "2026-12-02T21:00:25.802827+00:00",
+    "status": 200,
+    "bytes": 1009,
+    "sha256": "5ade30284e00bf0dcba9390a8451dbef40a6a52e0a377744af325ed84b9f2294"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.42"
+    },
+    "file": "official-bdu/negative-42.json",
+    "downloadedAt": "2026-12-02T21:00:25.892946+00:00",
+    "status": 200,
+    "bytes": 1435,
+    "sha256": "c8e34502616fe2eb83828ef10b6ef2ef95eb5be0b8d2c62587e576510efa9746"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.43"
+    },
+    "file": "official-bdu/negative-43.json",
+    "downloadedAt": "2026-12-02T21:00:25.985725+00:00",
+    "status": 200,
+    "bytes": 1228,
+    "sha256": "377ff873f85bac18a4a9868a937dea0cbffe4693d8bc5a22059480067899adc5"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.44"
+    },
+    "file": "official-bdu/negative-44.json",
+    "downloadedAt": "2026-12-02T21:00:26.017805+00:00",
+    "status": 200,
+    "bytes": 1613,
+    "sha256": "fa55a842da3e924b868a076e7d177d1a9e7c0696dedbcc4666aafdce63ea3862"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.45"
+    },
+    "file": "official-bdu/negative-45.json",
+    "downloadedAt": "2026-12-02T21:00:26.064654+00:00",
+    "status": 200,
+    "bytes": 1181,
+    "sha256": "030b0bacab9d5c082130a7e40cce4c9c2380470e0fc3342f59e1990f461b7154"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.46"
+    },
+    "file": "official-bdu/negative-46.json",
+    "downloadedAt": "2026-12-02T21:00:26.107489+00:00",
+    "status": 200,
+    "bytes": 1531,
+    "sha256": "a0778e88649a75e264fde717e44840d3943b8279dc0ce8e70fd1b3fa7a651bd1"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.47"
+    },
+    "file": "official-bdu/negative-47.json",
+    "downloadedAt": "2026-12-02T21:00:26.216471+00:00",
+    "status": 200,
+    "bytes": 1405,
+    "sha256": "f897e8c7d335950f2bce23144745565f8aa44bb1b84935198d9ed7f92c9c803c"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.48"
+    },
+    "file": "official-bdu/negative-48.json",
+    "downloadedAt": "2026-12-02T21:00:26.215705+00:00",
+    "status": 200,
+    "bytes": 1158,
+    "sha256": "c1871c7d6395647678fa791e8ffb483089ed8655cff558fddcf5a69f71eddfe5"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.49"
+    },
+    "file": "official-bdu/negative-49.json",
+    "downloadedAt": "2026-12-02T21:00:26.315447+00:00",
+    "status": 200,
+    "bytes": 897,
+    "sha256": "79afaebc6523cdfa19da7301a209aba11532a531ff06e0b74737c41b8cc98c84"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.50"
+    },
+    "file": "official-bdu/negative-50.json",
+    "downloadedAt": "2026-12-02T21:00:26.342143+00:00",
+    "status": 200,
+    "bytes": 1090,
+    "sha256": "559fe832823184462c0eef8d8392961a583486f0509799d8512d10304563d62a"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.51"
+    },
+    "file": "official-bdu/negative-51.json",
+    "downloadedAt": "2026-12-02T21:00:26.425977+00:00",
+    "status": 200,
+    "bytes": 783,
+    "sha256": "e867922824faa2424138007bd068d5cd7774284136a7431708920d0736196420"
+  },
+  {
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/get-negative",
+    "method": "POST",
+    "requestBody": {
+      "id": "Н.52"
+    },
+    "file": "official-bdu/negative-52.json",
+    "downloadedAt": "2026-12-02T21:00:26.430368+00:00",
+    "status": 200,
+    "bytes": 913,
+    "sha256": "3a3e60d2758483617346e4f288d64cb73e44b83ebabc4d8792109f284418385c"
+  }
+]

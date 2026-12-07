@@ -1,0 +1,17 @@
+[
+  {
+    "id": "fstec-0",
+    "url": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=0",
+    "file": "certificate-registers/fstec-0.dat"
+  },
+  {
+    "id": "fstec-1",
+    "url": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+    "file": "certificate-registers/fstec-1.dat"
+  },
+  {
+    "id": "fsb-list",
+    "url": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+    "file": "certificate-registers/fsb-list.doc"
+  }
+]

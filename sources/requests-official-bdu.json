@@ -1,0 +1,30 @@
+[
+  {
+    "file": "official-bdu/objects.json",
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/download-objects?download_type=json&thr_group=%D0%92%D1%81%D0%B5"
+  },
+  {
+    "file": "official-bdu/thr-types.json",
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/download-thr-types?download_type=json&thr_group=%D0%92%D1%81%D0%B5"
+  },
+  {
+    "file": "official-bdu/negatives.json",
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/download-negatives?download_type=json&thr_group=%D0%92%D1%81%D0%B5"
+  },
+  {
+    "file": "official-bdu/potentials.json",
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/download-potentials?download_type=json"
+  },
+  {
+    "file": "official-bdu/defenses.json",
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/download-defenses?download_type=json&thr_group=%D0%92%D1%81%D0%B5"
+  },
+  {
+    "file": "official-bdu/technics.json",
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/download-technics?download_type=json&thr_group=%D0%92%D1%81%D0%B5"
+  },
+  {
+    "file": "official-bdu/components.json",
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/download-components?download_type=json&thr_group=%D0%92%D1%81%D0%B5"
+  }
+]

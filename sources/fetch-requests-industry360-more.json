@@ -1,0 +1,46 @@
+[
+  {
+    "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202602260020",
+    "file": "industry360/360-official.pdf",
+    "finalUrl": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202602260020",
+    "downloadedAt": "2026-12-04T01:33:40.556450+00:00",
+    "sha256": "0d48cbeea7e517535dac72a135712179b2aab1375e4b3e56f2197d5ccf5ed444",
+    "bytes": 33601562,
+    "lastModified": null,
+    "contentType": "application/octet-stream",
+    "status": "downloaded"
+  },
+  {
+    "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202605290092",
+    "file": "industry360/1237-official.pdf",
+    "finalUrl": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202605290092",
+    "downloadedAt": "2026-12-04T01:33:29.423121+00:00",
+    "sha256": "985af54a7242b5b40734c25082f330a13cdcf9fd8761bfaf3b048bc56e2e192c",
+    "bytes": 259391,
+    "lastModified": null,
+    "contentType": "application/octet-stream",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://base.garant.ru/413764774/",
+    "file": "industry360/garant.html",
+    "finalUrl": "https://base.garant.ru/413764774/",
+    "downloadedAt": "2026-12-04T01:33:31.248868+00:00",
+    "sha256": "4a91339a0cd5815acb9898da2eb3981f373170daef55b00466f30c360e84fb08",
+    "bytes": 336788,
+    "lastModified": "Fri, 04 Dec 2026 01:33:23 GMT",
+    "contentType": "text/html; charset=windows-1251",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://ipbd.ru/doc/0001202605290092/",
+    "file": "industry360/amendment-page.html",
+    "finalUrl": "https://ipbd.ru/doc/0001202605290092/",
+    "downloadedAt": "2026-12-04T01:33:29.884521+00:00",
+    "sha256": "baedea8dc8e4dfc6c38c22e3fa1902db73b174ff2d74a922d443b2e5ce2db543",
+    "bytes": 119123,
+    "lastModified": null,
+    "contentType": "text/html",
+    "status": "downloaded"
+  }
+]

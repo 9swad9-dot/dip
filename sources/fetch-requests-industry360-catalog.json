@@ -1,0 +1,52 @@
+[
+  {
+    "url": "https://sudact.ru/law/rasporiazhenie-pravitelstva-rf-ot-26022026-n-360-r/",
+    "file": "industry360/sudact.html",
+    "finalUrl": "https://sudact.ru/law/rasporiazhenie-pravitelstva-rf-ot-26022026-n-360-r/",
+    "downloadedAt": "2026-12-04T03:43:31.103362+00:00",
+    "sha256": "0fbff0e0dfb1a53429ee8ad6282d08d5835984e2ddd04b61032961f853b1231a",
+    "bytes": 576741,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://openlex.ru/lex/rpgov-609386261",
+    "file": "industry360/openlex.html",
+    "finalUrl": "https://openlex.ru/lex/rpgov-609386261",
+    "downloadedAt": "2026-12-04T03:43:32.145372+00:00",
+    "sha256": "3ff259bf3404d1a3ebff69dbebab85c24e7cc9727fc149c3c49339a9e505e8bd",
+    "bytes": 693178,
+    "lastModified": "Fri, 04 Dec 2026 00:29:40 GMT",
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://proinfosoft.ru/assets/files/news/2026/26022026N360.pdf",
+    "file": "industry360/360-text.pdf",
+    "finalUrl": "https://proinfosoft.ru/assets/files/news/2026/26022026N360.pdf",
+    "downloadedAt": "2026-12-04T03:43:30.879078+00:00",
+    "sha256": "b4bd44089bcf39a49c98b2d7a4d352ff132740c539b0cd548b0ec95c00a6c0af",
+    "bytes": 880936,
+    "lastModified": "Tue, 10 Mar 2026 08:32:13 GMT",
+    "contentType": "application/pdf",
+    "status": "downloaded"
+  },
+  {
+    "url": "http://pravo.gov.ru/proxy/ips/?docbody=&nd=609386261",
+    "file": "industry360/pravo-text.html",
+    "finalUrl": "http://pravo.gov.ru/proxy/ips/?docbody=&nd=609386261",
+    "downloadedAt": "2026-12-04T03:43:41.630828+00:00",
+    "sha256": "bc4c45d2b482cdac4b1a5bbed67d7139b9845c3d2573377136ccad0753123bd9",
+    "bytes": 27964,
+    "lastModified": null,
+    "contentType": "text/html",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=609386261",
+    "file": "industry360/pravo-text-https.html",
+    "status": "failed",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-246-07032026/",
+    "file": "sector/246.html",
+    "status": "failed",
+    "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+  },
+  {
+    "url": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-303-23032026/",
+    "file": "sector/303.html",
+    "finalUrl": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-303-23032026/",
+    "downloadedAt": "2026-12-06T00:36:12.399280+00:00",
+    "sha256": "8b211988478a75c6c7d9c48a1c738e60f1353b2a63a17094c7eb463916dfd0ff",
+    "bytes": 92909,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-356-31032026/",
+    "file": "sector/356.html",
+    "status": "failed",
+    "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+  },
+  {
+    "url": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-402-13042026/",
+    "file": "sector/402.html",
+    "finalUrl": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-402-13042026/",
+    "downloadedAt": "2026-12-06T00:36:12.357771+00:00",
+    "sha256": "f7eecd71bcdafd02aaa81b47657e324f3c61dd01c9924418b9799abab50cf220",
+    "bytes": 104350,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-1487-12112026/",
+    "file": "sector/1487.html",
+    "finalUrl": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-1487-12112026/",
+    "downloadedAt": "2026-12-06T00:36:29.289829+00:00",
+    "sha256": "121764c5051baf404ff111d9a463a4a814a51b06030d4b256eea3667807e0b4e",
+    "bytes": 108740,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  }
+]

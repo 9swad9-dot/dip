@@ -1,0 +1,47 @@
+[
+  {
+    "file": "mirror-bdu.html",
+    "url": "https://service.securitm.ru/bdu",
+    "finalUrl": "https://service.securitm.ru/bdu",
+    "downloadedAt": "2026-12-02T19:08:59.192226+00:00",
+    "sha256": "580245e48cf94d0a7a146aa1b84542c41a50c0c988a205796604ca487e070c4d",
+    "bytes": 819483,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "file": "239-consolidated.html",
+    "url": "https://sudact.ru/law/prikaz-fstek-rossii-ot-25122017-n-239/trebovaniia-po-obespecheniiu-bezopasnosti-znachimykh/prilozhenie/",
+    "finalUrl": "https://sudact.ru/law/prikaz-fstek-rossii-ot-25122017-n-239/trebovaniia-po-obespecheniiu-bezopasnosti-znachimykh/prilozhenie/",
+    "downloadedAt": "2026-12-02T19:09:00.520085+00:00",
+    "sha256": "7e78e134afd578797e1d67b94f432c08901ab63c37b9e001ace99b244998c20e",
+    "bytes": 89453,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "file": "127-consolidated.html",
+    "url": "https://actrf.ru/310344-ob-utverzhdenii-pravil-kategorirovaniya-obektov-kriticheskoy",
+    "finalUrl": "https://actrf.ru/310344-ob-utverzhdenii-pravil-kategorirovaniya-obektov-kriticheskoy",
+    "downloadedAt": "2026-12-02T19:08:59.007018+00:00",
+    "sha256": "e88462701ff4093f51a87358c622b2994d861327d52ac69cfcfe7ccf4c31b0ed",
+    "bytes": 172931,
+    "lastModified": "Wed, 02 Dec 2026 05:36:43 GMT",
+    "contentType": "text/html; charset=UTF-8",
+    "status": "downloaded"
+  },
+  {
+    "file": "187-official.html",
+    "url": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102439340",
+    "status": "failed",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>"
+  },
+  {
+    "file": "127-official.html",
+    "url": "https://publication.pravo.gov.ru/document/0001201802130006",
+    "status": "failed",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>"
+  }
+]

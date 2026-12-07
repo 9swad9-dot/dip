@@ -1,0 +1,74 @@
+[
+  {
+    "file": "official-bdu/objects.json",
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/download-objects?download_type=json&thr_group=%D0%92%D1%81%D0%B5",
+    "finalUrl": "https://bdu.fstec.ru/api/site/threat_section/directories/download-objects?download_type=json&thr_group=%D0%92%D1%81%D0%B5",
+    "downloadedAt": "2026-12-02T20:57:36.464238+00:00",
+    "sha256": "b9005a36a20ba56fe154a1298e546f0571b658bfc7a7ed3ede754c84e97e448f",
+    "bytes": 19201,
+    "lastModified": null,
+    "contentType": "application/json",
+    "status": "downloaded"
+  },
+  {
+    "file": "official-bdu/thr-types.json",
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/download-thr-types?download_type=json&thr_group=%D0%92%D1%81%D0%B5",
+    "finalUrl": "https://bdu.fstec.ru/api/site/threat_section/directories/download-thr-types?download_type=json&thr_group=%D0%92%D1%81%D0%B5",
+    "downloadedAt": "2026-12-02T20:57:39.465360+00:00",
+    "sha256": "aee7ec63eda361f7acc7740b4d77928c608011cba0065cd6afecd09d8ae6232d",
+    "bytes": 214644,
+    "lastModified": null,
+    "contentType": "application/json",
+    "status": "downloaded"
+  },
+  {
+    "file": "official-bdu/negatives.json",
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/download-negatives?download_type=json&thr_group=%D0%92%D1%81%D0%B5",
+    "status": "failed",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "file": "official-bdu/potentials.json",
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/download-potentials?download_type=json",
+    "finalUrl": "https://bdu.fstec.ru/api/site/threat_section/directories/download-potentials?download_type=json",
+    "downloadedAt": "2026-12-02T20:57:36.379924+00:00",
+    "sha256": "ea4bcfd11baed7d12ceba12724c09e85b36c19ffb133f3aa5476173798584f3b",
+    "bytes": 12213,
+    "lastModified": null,
+    "contentType": "application/json",
+    "status": "downloaded"
+  },
+  {
+    "file": "official-bdu/defenses.json",
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/download-defenses?download_type=json&thr_group=%D0%92%D1%81%D0%B5",
+    "finalUrl": "https://bdu.fstec.ru/api/site/threat_section/directories/download-defenses?download_type=json&thr_group=%D0%92%D1%81%D0%B5",
+    "downloadedAt": "2026-12-02T20:57:38.171666+00:00",
+    "sha256": "53a88b02dd525c668df17d5351efb9c09d53b710d11a8d3b6818664197daf861",
+    "bytes": 727354,
+    "lastModified": null,
+    "contentType": "application/json",
+    "status": "downloaded"
+  },
+  {
+    "file": "official-bdu/technics.json",
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/download-technics?download_type=json&thr_group=%D0%92%D1%81%D0%B5",
+    "finalUrl": "https://bdu.fstec.ru/api/site/threat_section/directories/download-technics?download_type=json&thr_group=%D0%92%D1%81%D0%B5",
+    "downloadedAt": "2026-12-02T20:57:40.383635+00:00",
+    "sha256": "f305b7d12d3dc7a185d56e8bfa411b500301ebae784c141335185f7df82d8940",
+    "bytes": 1133136,
+    "lastModified": null,
+    "contentType": "application/json",
+    "status": "downloaded"
+  },
+  {
+    "file": "official-bdu/components.json",
+    "url": "https://bdu.fstec.ru/api/site/threat_section/directories/download-components?download_type=json&thr_group=%D0%92%D1%81%D0%B5",
+    "finalUrl": "https://bdu.fstec.ru/api/site/threat_section/directories/download-components?download_type=json&thr_group=%D0%92%D1%81%D0%B5",
+    "downloadedAt": "2026-12-02T20:57:37.404309+00:00",
+    "sha256": "f598de30d497469cc94126ff300503ef0a6d60ae7ed7005ce72c0dcfb6b75bfc",
+    "bytes": 289199,
+    "lastModified": null,
+    "contentType": "application/json",
+    "status": "downloaded"
+  }
+]

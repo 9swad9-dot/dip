@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <TargetPlatformMoniker>Windows,Version=7.0</TargetPlatformMoniker>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>KII</AssemblyName>
+    <RootNamespace>Kii</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.15.0</Version>
+    <ApplicationIcon>Assets/kii.ico</ApplicationIcon>
+    <AssemblyTitle>КИИ</AssemblyTitle>
+    <Product>КИИ</Product>
+    <Description>КИИ</Description>
+  </PropertyGroup>
+  <ItemGroup><Resource Include="Assets/kii.ico" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="ReferenceData/reference-pack.json" LogicalName="Kii.ReferenceData.reference-pack.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="ReferenceData/form236.json" LogicalName="Kii.ReferenceData.form236.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="ReferenceData/industry360.json" LogicalName="Kii.ReferenceData.industry360.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="ReferenceData/sector-categorization.json" LogicalName="Kii.ReferenceData.sector-categorization.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="ReferenceData/compliance-pack.json" LogicalName="Kii.ReferenceData.compliance-pack.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="../Kii.Desktop/ReferenceData/security-solution-audit.json" LogicalName="Kii.ReferenceData.security-solution-audit.json" /></ItemGroup>
+  <Import Project="../NormativeFiles.props" />
+</Project>

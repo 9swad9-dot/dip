@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script type="text/javascript" src="/js/jquery.min.js"></script>
+<title>БДУ - Загрузка...</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name='yandex-verification' content='6e77e36010cdf1ed' />
+    <meta name="base-url" content=""/>
+    <link rel="stylesheet" href="/themes/fstec/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/themes/fstec/css/style.css">
+
+
+    <!--[if lt IE 9]>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <script src="/themes/fstec/js/html5shiv.js"></script>
+        <script src="/themes/fstec/js/respond.min.js"></script>
+    <![endif]-->
+    <style>
+        .preloader {
+            position: fixed;
+            left: 0;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            background-image: radial-gradient(#ffffff, #757575);
+            opacity: 0.6;
+            z-index: 1001;
+        }
+        .preloader__row {
+            position: relative;
+            top: 50%;
+            left: 50%;
+            width: 34px;
+            height: 34px;
+            margin-top: -17px;
+            margin-left: -17px;
+            background-color: #ffffff;
+            background-repeat: no-repeat;
+            background-image: url('/themes/fstec/images/loading.gif');
+            opacity: 1;
+        }
+        .loaded_hiding .preloader {
+            transition: 0.3s opacity;
+            opacity: 0;
+        }
+        .loaded .preloader {
+            display: none;
+        }
+    </style>
+</head>
+<body><script type="text/javascript" id="api-token-script">
+/*<![CDATA[*/
+document.body.removeChild(document.getElementById("api-token-script"));let _iAT=(function(){let t="eyJhbGciOiJzaGE1MTIiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJiZHUuZnN0ZWMucnUiLCJhdWQiOm51bGwsImV4cCI6MTc5NjI0ODU2NywiYWNjIjoiIiwianRpIjoiY2IxYzY5MjE3MjVlNGM0ZTQ0OTE3NWY1MDE1YWQ0ZWYiLCJpYXQiOjE3OTYyNDQ5NjcsInN1YiI6bnVsbCwibmJmIjpudWxsfQ.1xCy3t0hfb_aumH-FJRYkAXeSdimB9nW3C_DYOPRbjH1vZaFvwq6NQIzLEOl80Q8rj76Epi74Oq2qHJOfobAFg";return{v:function(){let a=t;t=0;_iAT=0;return a;}};})();
+/*]]>*/
+</script>
+
+    <div class="preloader">
+      <div class="preloader__row">
+        <div class="preloader__item"></div>
+      </div>
+    </div> 
+    <div id="wrap">
+
+    
+        <div class="page-header litegray-gradient">
+            <div class="row inner">
+                <div class="col-md-2 col-lg-2 visible-md visible-lg text-center ">
+                    <a href="http://fstec.ru" target="_blank" rel="noopener noreferrer" title=""><img class="fstec" src="/themes/fstec/css/images/fstec.png" alt='&laquo;ФСТЭК России&raquo;'></a>
+                </div>
+                <div class="col-md-8 col-lg8 text-center">
+                                            <h1>Банк данных угроз безопасности информации</h1>
+                    
+                    <div class="row text-center">
+                        <div class="col-lg-6 text-left visible-md visible-lg">
+                            <h4>Федеральная служба по техническому и экспортному контролю</h4>
+                            <h4><small>ФСТЭК России</small></h4>
+                        </div>
+                        <div class="col-lg-6 text-left visible-md visible-lg">
+                            <h4>Государственный научно-исследовательский испытательный институт проблем технической защиты информации</h4>
+                            <h4><small>ФАУ &laquo;ГНИИИ ПТЗИ ФСТЭК России&raquo;</small></h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-2 col-lg-2 visible-md visible-lg text-center">
+                    <img class="gniii" src="/themes/fstec/css/images/gniii.png" alt='ФАУ &laquo;ГНИИИ ПТЗИ ФСТЭК России&raquo;'>
+                </div>
+            </div>
+        </div>
+                <div class="nav-wrapper">
+            <nav id="top-nav" class="navbar navbar-inverse" role="navigation">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#top-menu">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                </div>
+
+                <div class="collapse navbar-collapse" id="top-menu">
+                                        <ul class="nav navbar-nav" id="menu">
+<li class="dropdown active"><a class="dropdown-toggle" data-toggle="dropdown" href="/threat">Угрозы <span class="caret"></span></a>
+<ul class="dropdown-menu">
+<li><a href="/threat">Перечень угроз</a></li>
+<li class="active"><a href="/threat-section">Новый раздел угроз</a></li>
+<li><a href="/threat/ai">Угрозы ИИ</a></li>
+</ul>
+</li>
+<li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="/vul">Уязвимости <span class="caret"></span></a>
+<ul class="dropdown-menu">
+<li><a href="/vul">Список уязвимостей</a></li>
+<li><a href="/webvulns">Типовые уязвимости веб-приложений</a></li>
+<li><a href="/vul/danger">Наиболее опасные уязвимости</a></li>
+<li><a href="/vul/ai">Уязвимости в ПО для разработки ИИ</a></li>
+<li><a href="/charts">Инфографика</a></li>
+<li><a href="/calc">Калькулятор CVSS V2</a></li>
+<li><a href="/calc3">Калькулятор CVSS V3</a></li>
+<li><a href="/calc31">Калькулятор CVSS V3.1</a></li>
+<li><a href="/calc4">Калькулятор CVSS V4</a></li>
+<li><a href="/scanoval">ScanOVAL</a></li>
+<li><a href="/scanovalforlinux">ScanOVAL для Linux</a></li>
+<li><a href="/software-section/bducpe">Каталог ПО</a></li>
+</ul>
+</li>
+<li title="Результаты тестирования обновлений ПО"><a href="/software-section/updates">Тестирование обновлений</a></li>
+<li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="/documents">Документы <span class="caret"></span></a>
+<ul class="dropdown-menu">
+<li><a href="/terms">Термины</a></li>
+<li><a href="/regulations">Регламент включения уязвимостей</a></li>
+<li><a href="/documents">Все документы</a></li>
+</ul>
+</li>
+<li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="/contacts/sendmail">Обратная связь<span class="caret"></span></a>
+<ul class="dropdown-menu">
+<li><a href="/contacts/sendmail">Написать администратору</a></li>
+<li><a href="/contacts/email">Электронная почта</a></li>
+<li><a href="/contacts/vulreport">Сообщить об уязвимости</a></li>
+<li><a href="/contacts/threatreport">Сообщить об угрозе</a></li>
+</ul>
+</li>
+<li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="/news/summary">Обновления <span class="caret"></span></a>
+<ul class="dropdown-menu">
+<li><a href="/news/summary">Новости сайта</a></li>
+<li><a href="/feed">Список каналов (RSS, Atom)</a></li>
+<li><a target="window" rel="noopener noreferrer" href="https://t.me/bdufstecru">Telegram</a></li>
+<li><a target="window" rel="noopener noreferrer" href="https://max.ru/id3666088317_gos">MAX</a></li>
+</ul>
+</li>
+<li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="/site/partners">Участники <span class="caret"></span></a>
+<ul class="dropdown-menu">
+<li><a href="/partners">Организации</a></li>
+<li><a href="/contacts/vulreport/list">Исследователи</a></li>
+<li><a href="/rating">Рейтинг исследователей</a></li>
+</ul>
+</li>
+<li title="Обучение"><a href="/education">Обучение</a></li>
+<li title="Банк данных угроз АСУ ТП"><a target="_blank" rel="noopener noreferrer" href="https://bduasutp.fstec.ru">БДУ АСУ ТП</a></li>
+<li title="Официальный сайт ФСТЭК России"><a target="_blank" rel="noopener noreferrer" href="http://fstec.ru">ФСТЭК России</a></li>
+</ul>                    
+                                            <div class="row">
+                            <div class="col-xs-12 col-sm-3 col-md-3 pull-right">
+
+                                <form action="/search" class="form-control-static" role="search">
+                                    <div class="input-group">
+                                        <input type="text" class="form-control" placeholder="Поиск" name="q">
+                                        <div class="input-group-btn">
+                                            <button class="btn btn-default" type="submit"><i class="glyphicon glyphicon-search"></i></button>
+                                        </div>
+                                    </div>
+                                </form>
+
+                            </div>
+                        </div>
+                                </nav>
+        </div>
+                <div class="container-fluid">
+
+                            <!-- breadcrumbs -->
+                        <div class="row">
+                    <div class="col-sm-12 col-md-12 col-lg-12">
+        <div id="bdu-vue-app" class="loading" style="width: 100vm; height: 50vh"></div>    </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="portlet-full summary" id="yw0">
+<div class="portlet-content">
+<p>Угрозы: <span class="badge">248</span> Уязвимости: <span class="badge">101373</span> Последнее обновление: <span class="badge">02.12.2026</span></p>
+</div>
+</div>        		<p class="text-center">&copy; ФАУ &laquo;ГНИИИ ПТЗИ ФСТЭК России&raquo;</p>
+        <div id="counters" class="text-left">
+                            <!-- Yandex.Metrika informer -->
+                <a href="https://metrika.yandex.ru/stat/?id=28243701&amp;from=informer"
+                   target="_blank" rel="nofollow noopener noreferrer"><img src="https://informer.yandex.ru/informer/28243701/3_0_707070FF_505050FF_1_pageviews"
+                                                       style="width:88px; height:31px; border:0;" alt="Яндекс.Метрика" title="Яндекс.Метрика: данные за сегодня (просмотры, визиты и уникальные посетители)" class="ym-advanced-informer" data-cid="28243701" data-lang="ru" /></a>
+                <!-- /Yandex.Metrika informer -->
+
+                <!-- Yandex.Metrika counter -->
+                <script type="text/javascript" >
+                    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+                        m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+                    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+                    ym(28243701, "init", {
+                        clickmap:true,
+                        trackLinks:true,
+                        accurateTrackBounce:true
+                    });
+                </script>
+                <noscript><div><img src="https://mc.yandex.ru/watch/28243701" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+                <!-- /Yandex.Metrika counter -->
+                    </div>
+    </div>
+
+    <script src="/themes/fstec/js/bootstrap.min.js"></script>
+    <script src="/themes/fstec/js/affix.js"></script>
+    <script>
+        $(function(){
+            $('#top-nav').affix({
+                offset: {
+                    top: $('.page-header').outerHeight(true)
+                }
+            });
+        })
+        window.onload = function () {
+        document.body.classList.add('loaded_hiding');
+        window.setTimeout(function () {
+            document.body.classList.add('loaded');
+            document.body.classList.remove('loaded_hiding');
+        }, 500);
+
+        document.getElementsByTagName('body')[0].onclick = function (e) {
+            let target = e && e.target || event.srcElement;
+            if(e.ctrlKey === true || e.shiftKey === true || e.altKey === true)
+                return;
+            if (target.tagName === "A" || target.tagName === "INPUT") {
+                if (target?.classList.contains('dropdown-toggle')
+                    || target?.classList.contains('toggle')
+                    || target?.classList.contains('dropdown')
+                    || target?.hash !== undefined && target?.hash !== ""
+                    || target?.href !== undefined && target?.href.includes('#')
+                    || target?.href !== undefined && target?.href.includes('blob:')
+                    || target?.href !== undefined && target?.href.includes('/site/agreement')
+                    || target?.href !== undefined && target?.href.includes('/bdu_public.key')
+                    || target?.href !== undefined && target?.href.includes('/files/')
+                    || target?.href !== undefined && target?.href.includes('/education')
+                    || target?.href !== undefined && target?.href.includes('/education/')
+                    || target?.href !== undefined && target?.href.includes('/software-section')
+                    || target?.href !== undefined && target?.href.includes('/software-section/')
+                    || target?.href !== undefined && target?.href.includes('/threat-section')
+                    || target?.href !== undefined && target?.href.includes('/threat-section/')
+                    || target?.href !== undefined && target?.href.includes('/mailing-profiles')
+                    || target?.href !== undefined && target?.href.includes('/mailing-profiles/')
+                    || target?.href !== undefined && target?.href === ""
+                    || target?.download !== undefined && target?.download !== ""
+                    || target.tagName === "INPUT" && target.type !== "submit") {
+                    return;
+                }
+                if (target.target !== "_blank" || target.type === "submit") {
+                    $(document).on("ajaxComplete", function (event, xhr, settings) {
+                        document.body.classList.add('loaded_hiding');
+                        window.setTimeout(function () {
+                            document.body.classList.add('loaded');
+                            document.body.classList.remove('loaded_hiding');
+                        }, 500);
+                    });
+                    document.body.classList.remove('loaded');
+                }
+            }
+        }
+    }
+    </script>
+
+
+    <script type="text/javascript" src="/assets/d2cae34e/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+[
+ {"file":"mirror-components.html","url":"https://service.securitm.ru/bdu/components"},
+ {"file":"mirror-negatives.html","url":"https://service.securitm.ru/bdu/negatives"},
+ {"file":"mirror-objects.html","url":"https://service.securitm.ru/bdu/objects"},
+ {"file":"mirror-potential.html","url":"https://service.securitm.ru/bdu/potential"},
+ {"file":"mirror-defenses.html","url":"https://service.securitm.ru/bdu/defenses"},
+ {"file":"mirror-technic-sample.html","url":"https://service.securitm.ru/bdu/technic/sp-1-1"},
+ {"file":"mirror-threat-sample.html","url":"https://service.securitm.ru/bdu/threat/ubi-1"}
+]

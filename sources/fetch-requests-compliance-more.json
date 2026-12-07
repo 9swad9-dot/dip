@@ -1,0 +1,69 @@
+[
+  {
+    "id": "31-current",
+    "url": "https://legalacts.ru/doc/prikaz-fstek-rossii-ot-14032014-n-31/",
+    "file": "compliance/31-current.html",
+    "finalUrl": "https://legalacts.ru/doc/prikaz-fstek-rossii-ot-14032014-n-31/",
+    "downloadedAt": "2026-12-03T13:53:22.394870+00:00",
+    "sha256": "bce5fb51fb2b4352ceff051b08f1adef17a0dbd94ac36689de31ba9ba4eb3570",
+    "bytes": 264048,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "id": "378-annex",
+    "url": "https://base.garant.ru/70727118/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+    "file": "compliance/378-annex.html",
+    "finalUrl": "https://base.garant.ru/70727118/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+    "downloadedAt": "2026-12-03T13:53:20.960291+00:00",
+    "sha256": "e1c4422b5129bfd35636a2bdbc668e5fd1079675b8e9de4fcf0db0a8f7f1d7d2",
+    "bytes": 108761,
+    "lastModified": "Thu, 03 Dec 2026 13:53:13 GMT",
+    "contentType": "text/html; charset=windows-1251",
+    "status": "downloaded"
+  },
+  {
+    "id": "method-2026",
+    "url": "https://legalacts.ru/doc/metodicheskii-dokument-sostav-i-soderzhanie-meroprijatii-i-mer-po/",
+    "file": "compliance/method-2026.html",
+    "finalUrl": "https://legalacts.ru/doc/metodicheskii-dokument-sostav-i-soderzhanie-meroprijatii-i-mer-po/",
+    "downloadedAt": "2026-12-03T13:53:22.135528+00:00",
+    "sha256": "5f4f6dfbf0e89e1e6944ab4cec75313f7d34f409910a93f5a2db6f505d3ca6df",
+    "bytes": 930671,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "id": "method-official",
+    "url": "https://fstec.ru/dokumenty/vse-dokumenty/spetsialnye-normativnye-dokumenty/metodicheskij-dokument-ot-12-aprelya-2026-g",
+    "file": "compliance/method-official.html",
+    "finalUrl": "https://fstec.ru/dokumenty/vse-dokumenty/spetsialnye-normativnye-dokumenty/metodicheskij-dokument-ot-12-aprelya-2026-g",
+    "downloadedAt": "2026-12-03T13:53:21.488525+00:00",
+    "sha256": "459e6103aeb1fc7b555d16b57a18a52d428fb2c381351348e8edead7c5eb5acc",
+    "bytes": 139098,
+    "lastModified": "Thu, 03 Dec 2026 13:53:20 GMT",
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "id": "21-official",
+    "url": "https://minjust.consultant.ru/files/6146",
+    "file": "compliance/21-official.pdf",
+    "finalUrl": "https://minjust.consultant.ru/files/6146",
+    "downloadedAt": "2026-12-03T13:53:22.417191+00:00",
+    "sha256": "248024338187c2bd7751db577a999e76e4c224b130aa5cebaae09c88c54cce5f",
+    "bytes": 1219132,
+    "lastModified": "Thu, 03 Dec 2026 13:53:26 GMT",
+    "contentType": "application/pdf",
+    "status": "downloaded"
+  },
+  {
+    "id": "117-official",
+    "url": "https://publication.pravo.gov.ru/Document/View/0001202506170011",
+    "file": "compliance/117-official.html",
+    "status": "failed",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>"
+  }
+]

@@ -1,0 +1,4 @@
+[
+ {"file":"official-bdu/negatives-unfiltered.json","url":"https://bdu.fstec.ru/api/site/threat_section/directories/download-negatives?download_type=json"},
+ {"file":"official-bdu/negatives.xml","url":"https://bdu.fstec.ru/api/site/threat_section/directories/download-negatives?download_type=xml&thr_group=%D0%92%D1%81%D0%B5"}
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "553-1",
+    "url": "https://base.garant.ru/413395816/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+    "file": "compliance/553-1.html",
+    "finalUrl": "https://base.garant.ru/413395816/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+    "downloadedAt": "2026-12-03T13:56:57.214614+00:00",
+    "sha256": "d6865817e11072e09a85421d111967a497c104af3f9f4063a233039cf9cda351",
+    "bytes": 96758,
+    "lastModified": "Thu, 03 Dec 2026 13:56:50 GMT",
+    "contentType": "text/html; charset=windows-1251",
+    "status": "downloaded"
+  },
+  {
+    "id": "553-2",
+    "url": "https://base.garant.ru/413395816/f7ee959fd36b5699076b35abf4f52c5c/",
+    "file": "compliance/553-2.html",
+    "finalUrl": "https://base.garant.ru/413395816/f7ee959fd36b5699076b35abf4f52c5c/",
+    "downloadedAt": "2026-12-03T13:56:57.151513+00:00",
+    "sha256": "48bd1deba6b3d49d28e89cd27d694f9d9292c4f2a716175a934fa0d9f2cf674f",
+    "bytes": 79518,
+    "lastModified": "Thu, 03 Dec 2026 13:56:50 GMT",
+    "contentType": "text/html; charset=windows-1251",
+    "status": "downloaded"
+  }
+]

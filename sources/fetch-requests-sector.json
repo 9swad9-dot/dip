@@ -1,0 +1,65 @@
+[
+  {
+    "url": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-4-16012026/",
+    "file": "sector/4.html",
+    "finalUrl": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-4-16012026/",
+    "downloadedAt": "2026-12-06T00:21:31.274802+00:00",
+    "sha256": "c89cab16dd0d19133689ff35bc880dcfeca927edecf02ceca25f73d68eb91510",
+    "bytes": 110978,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-92-06022026/",
+    "file": "sector/92.html",
+    "finalUrl": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-92-06022026/",
+    "downloadedAt": "2026-12-06T00:21:47.355325+00:00",
+    "sha256": "c727cb3b5205676dd54071b5995d1618f64c79a46ea8ead35a04f3e0e3cf0c7d",
+    "bytes": 145480,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-246-07032026/",
+    "file": "sector/246.html",
+    "status": "failed",
+    "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+  },
+  {
+    "url": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-303-23032026/",
+    "file": "sector/303.html",
+    "status": "failed",
+    "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+  },
+  {
+    "url": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-356-31032026/",
+    "file": "sector/356.html",
+    "status": "failed",
+    "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+  },
+  {
+    "url": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-402-13042026/",
+    "file": "sector/402.html",
+    "status": "failed",
+    "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+  },
+  {
+    "url": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-796-27062026/",
+    "file": "sector/796.html",
+    "finalUrl": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-796-27062026/",
+    "downloadedAt": "2026-12-06T00:22:01.335409+00:00",
+    "sha256": "184c1302d5cffc8e7f6de9ef642ff8136030be1bb936c1bb7cca4e7361ff0910",
+    "bytes": 145000,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://www.zakonrf.info/postanovlenie-pravitelstvo-rf-1487-12112026/",
+    "file": "sector/1487.html",
+    "status": "failed",
+    "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+  }
+]

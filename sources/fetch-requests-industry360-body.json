@@ -1,0 +1,13 @@
+[
+  {
+    "url": "http://pravo.gov.ru/proxy/ips/?doc_itself=&nd=609386261&page=1&rdk=1",
+    "file": "industry360/pravo-body-1.html",
+    "finalUrl": "http://pravo.gov.ru/proxy/ips/?doc_itself=&nd=609386261&page=1&rdk=1",
+    "downloadedAt": "2026-12-04T03:45:04.442170+00:00",
+    "sha256": "87374f5457a29968ad1b32eafd06eb623e9983c85928735a3ff7e05c688d0abf",
+    "bytes": 297473,
+    "lastModified": null,
+    "contentType": "text/html; charset=windows-1251",
+    "status": "downloaded"
+  }
+]

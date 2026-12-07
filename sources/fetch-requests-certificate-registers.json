@@ -1,0 +1,45 @@
+[
+  {
+    "id": "fstec-registry",
+    "url": "https://reestr.fstec.ru/reg3",
+    "file": "certificate-registers/fstec-registry.html",
+    "finalUrl": "https://reestr.fstec.ru/reg3",
+    "downloadedAt": "2026-12-07T01:39:04.928930+00:00",
+    "sha256": "70d4742886a8e82748b9cf734e87f79e92a7c95cbd4c8c67280d76f3b526c383",
+    "bytes": 46568,
+    "lastModified": "Mon, 07 Dec 2026 01:39:04 GMT",
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "id": "fsb-registry",
+    "url": "http://clsz.fsb.ru/clsz/certification.htm",
+    "file": "certificate-registers/fsb-registry.html",
+    "finalUrl": "http://clsz.fsb.ru/clsz/certification.htm",
+    "downloadedAt": "2026-12-07T01:39:04.565784+00:00",
+    "sha256": "b058059b626250caf7a2118e7ae35c3696a71b358d1c8c24b1de5372c69ae0e9",
+    "bytes": 11019,
+    "lastModified": "Wed, 02 Dec 2026 10:39:10 GMT",
+    "contentType": "text/html",
+    "status": "downloaded"
+  },
+  {
+    "id": "fsb-registry-https",
+    "url": "https://clsz.fsb.ru/clsz/certification.htm",
+    "file": "certificate-registers/fsb-registry-https.html",
+    "status": "failed",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>"
+  },
+  {
+    "id": "fstec-registry-http",
+    "url": "http://reestr.fstec.ru/reg3",
+    "file": "certificate-registers/fstec-registry-http.html",
+    "finalUrl": "https://reestr.fstec.ru:443/reg3",
+    "downloadedAt": "2026-12-07T01:39:05.074017+00:00",
+    "sha256": "2e82ea06978f335ec59509e62349ed3f1cf441af2a2ce763ee115bb0708acac7",
+    "bytes": 46568,
+    "lastModified": "Mon, 07 Dec 2026 01:39:04 GMT",
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  }
+]

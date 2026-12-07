@@ -1,0 +1,38 @@
+[
+  {
+    "id": "fstec-0",
+    "url": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=0",
+    "file": "certificate-registers/fstec-0.dat",
+    "finalUrl": "https://reestr.fstec.ru/uploads/reg3.ods",
+    "downloadedAt": "2026-12-07T01:39:33.135494+00:00",
+    "sha256": "f65060224260d9a85aa8c37f85b38fe7e75d60a635f9ae35fe7f1d3022fdd4e1",
+    "bytes": 218587,
+    "lastModified": "Fri, 04 Dec 2026 10:53:38 GMT",
+    "contentType": "application/vnd.oasis.opendocument.spreadsheet",
+    "status": "downloaded"
+  },
+  {
+    "id": "fstec-1",
+    "url": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+    "file": "certificate-registers/fstec-1.dat",
+    "finalUrl": "https://reestr.fstec.ru/uploads/reg3.csv",
+    "downloadedAt": "2026-12-07T01:39:33.621008+00:00",
+    "sha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+    "bytes": 1030568,
+    "lastModified": "Fri, 04 Dec 2026 10:53:39 GMT",
+    "contentType": "application/octet-stream",
+    "status": "downloaded"
+  },
+  {
+    "id": "fsb-list",
+    "url": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+    "file": "certificate-registers/fsb-list.doc",
+    "finalUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+    "downloadedAt": "2026-12-07T01:39:33.797418+00:00",
+    "sha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f",
+    "bytes": 2900480,
+    "lastModified": "Wed, 02 Dec 2026 10:39:10 GMT",
+    "contentType": "application/msword",
+    "status": "downloaded"
+  }
+]

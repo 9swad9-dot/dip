@@ -1,0 +1,1478 @@
+{
+  "Version": "2026.12.07.2",
+  "ReviewedOn": "2026-12-07",
+  "RegistersReviewed": true,
+  "Products": [
+    {
+      "Id": "secret-net",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://www.securitycode.net/upload/iblock/1fe/Secret%20Net%20Studio%208.5.pdf",
+      "SourceSha256": "",
+      "SourceAvailable": false,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №3745: Подтверждён; срок 2030-05-16",
+      "Profiles": [
+        {
+          "Number": "3745",
+          "Version": "Secret Net Studio · исполнение №3745",
+          "TrustLevel": 4,
+          "ProtectionClass": 5,
+          "Scheme": "СВТ",
+          "Families": [
+            "access",
+            "endpoint"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2030-05-16",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "cредство защиты информации Secret Net Studio",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования к МЭ, Профиль защиты МЭ(В четвертого класса защиты. ИТ.МЭ.В4.ПЗ), Требования к САВЗ, Профиль защиты САВЗ(А четвертого класса защиты. ИТ.САВЗ.А4.ПЗ), Профиль защиты САВЗ(Б четвертого класса защиты. ИТ.САВЗ.Б4.ПЗ), Профиль защиты САВЗ(В четвертого класса защиты. ИТ.САВЗ.В4.ПЗ), Профиль защиты САВЗ(Г четвертого класса защиты. ИТ.САВЗ.Г4.ПЗ), Требования к СКН, Профиль защиты СКН(контроля подключения съемных машинных носителей информации четвертого класса защиты. ИТ.СКН.П4.ПЗ), Требования к СОВ, Профили защиты СОВ(узла четвертого класса защиты. ИТ.СОВ.У4.ПЗ), ЗБ, РД СВТ(5)",
+          "ValidFrom": "2017-05-16",
+          "SupportUntil": "2031-05-16",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [
+        "Windows"
+      ],
+      "EndpointOnly": true
+    },
+    {
+      "Id": "dallas",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://dallaslock.ru/about/sertifikaty/",
+      "SourceSha256": "b7c3f317dee5e21e580793c111a9e7bb181890aa03d68f5d3a60bc313a0fa9f0",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №2720: срок истёк 2026-09-25 ФСТЭК №2945: Подтверждён; срок 2029-08-16 Истёкший №2720 не допускает новую поставку 8.0-К; действующий №2945 относится только к 8.0-С.",
+      "Profiles": [
+        {
+          "Number": "2720",
+          "Version": "Dallas Lock 8.0-К",
+          "TrustLevel": 4,
+          "ProtectionClass": 5,
+          "Scheme": "СВТ",
+          "Families": [
+            "access",
+            "endpoint"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2026-09-25",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "cистема защиты информации от несанкционированного доступа «Dallas Lock 8.0-K»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования к МЭ, Профиль защиты МЭ(В четвертого класса защиты. ИТ.МЭ.В4.ПЗ), Требования к СКН, Профиль защиты СКН(контроля отчуждения (переноса) информации со съемных машинных носителей информации четвертого класса защиты. ИТ.СКН.Н4.ПЗ), Профиль защиты СКН(контроля подключения съемных машинных носителей информации четвертого класса защиты. ИТ.СКН.П4.ПЗ), Требования к СОВ, Профили защиты СОВ(узла четвертого класса защиты. ИТ.СОВ.У4.ПЗ), РД СВТ(5)",
+          "ValidFrom": "2012-09-25",
+          "SupportUntil": "2032-09-25",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        },
+        {
+          "Number": "2945",
+          "Version": "Dallas Lock 8.0-С",
+          "TrustLevel": 2,
+          "ProtectionClass": 3,
+          "Scheme": "СВТ",
+          "Families": [
+            "access",
+            "endpoint"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2029-08-16",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "система защиты информации от несанкционированного доступа «Dallas Lock 8.0-C»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(2), Требования к МЭ, Профиль защиты МЭ(В четвертого класса защиты. ИТ.МЭ.В4.ПЗ), Требования к СКН, Профиль защиты СКН(контроля отчуждения (переноса) информации со съемных машинных носителей информации четвертого класса защиты. ИТ.СКН.Н4.ПЗ), Профиль защиты СКН(контроля подключения съемных машинных носителей информации второго класса защиты. ИТ.СКН.П2.ПЗ), Требования к СОВ, Профили защиты СОВ(узла четвертого класса защиты. ИТ.СОВ.У4.ПЗ), РД СВТ(3)",
+          "ValidFrom": "2013-08-16",
+          "SupportUntil": "2030-08-16",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "drweb",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://company.drweb.ru/licenses_and_certificates/fstek/",
+      "SourceSha256": "78961e5e347669df4dee436bd9e7c16906b2c2214f08ba46777a3ae006978695",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №3509: Подтверждён; срок 2029-01-27 ФСТЭК №5003: Подтверждён; срок 2030-11-28",
+      "Profiles": [
+        {
+          "Number": "3509",
+          "Version": "Dr.Web ESS · сертифицированные подсистемы и исполнения",
+          "TrustLevel": 2,
+          "ProtectionClass": 2,
+          "Scheme": "САВЗ",
+          "Families": [
+            "antivirus"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2029-01-27",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "Dr.Web Enterprise Security Suite",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(2), Требования доверия(4), Требования к САВЗ, Профиль защиты САВЗ(А второго класса защиты. ИТ.САВЗ.А2.ПЗ), Профиль защиты САВЗ(А четвертого класса защиты. ИТ.САВЗ.А4.ПЗ), Профиль защиты САВЗ(Б второго класса защиты. ИТ.САВЗ.Б2.ПЗ), Профиль защиты САВЗ(Б четвертого класса защиты. ИТ.САВЗ.Б4.ПЗ), Профиль защиты САВЗ(В второго класса защиты. ИТ.САВЗ.В2.ПЗ), Профиль защиты САВЗ(В четвертого класса защиты. ИТ.САВЗ.В4.ПЗ), Профиль защиты САВЗ(Г второго класса защиты. ИТ.САВЗ.Г2.ПЗ), Профиль защиты САВЗ(Г четвертого класса защиты. ИТ.САВЗ.Г4.ПЗ), ЗБ",
+          "ValidFrom": "2016-01-27",
+          "SupportUntil": "2031-12-31",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        },
+        {
+          "Number": "5003",
+          "Version": "Dr.Web ESS TL4 · отдельное изделие",
+          "TrustLevel": 4,
+          "ProtectionClass": 4,
+          "Scheme": "САВЗ",
+          "Families": [
+            "antivirus"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2030-11-28",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "Dr.Web Enterprise Security Suite TL4",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования к САВЗ, Профиль защиты САВЗ(А четвертого класса защиты. ИТ.САВЗ.А4.ПЗ), Профиль защиты САВЗ(Б четвертого класса защиты. ИТ.САВЗ.Б4.ПЗ), Профиль защиты САВЗ(В четвертого класса защиты. ИТ.САВЗ.В4.ПЗ), Профиль защиты САВЗ(Г четвертого класса защиты. ИТ.САВЗ.Г4.ПЗ)",
+          "ValidFrom": "2025-11-28",
+          "SupportUntil": "",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "kes",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://support.kaspersky.ru/corporate/lifecycle/certified-versions",
+      "SourceSha256": "73d757ef2e98105eeaae68fe1545adecbadd3400f4b8a61ad7c52879e14a7312",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4068: Подтверждён; срок 2029-01-22",
+      "Profiles": [
+        {
+          "Number": "4068",
+          "Version": "KES Windows 12.12.0.522",
+          "TrustLevel": 2,
+          "ProtectionClass": 2,
+          "Scheme": "САВЗ",
+          "Families": [
+            "antivirus"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2029-01-22",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программное изделие «Kaspersky Endpoint Security для Windows»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(2), Требования к САВЗ, Профиль защиты САВЗ(Б второго класса защиты. ИТ.САВЗ.Б2.ПЗ), Профиль защиты САВЗ(В второго класса защиты. ИТ.САВЗ.В2.ПЗ), Профиль защиты САВЗ(Г второго класса защиты. ИТ.САВЗ.Г2.ПЗ), Требования к СКН, Профиль защиты СКН(контроля подключения съемных машинных носителей информации второго класса защиты. ИТ.СКН.П2.ПЗ), ЗБ",
+          "ValidFrom": "2019-01-22",
+          "SupportUntil": "2029-01-22",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [
+        "Windows"
+      ],
+      "EndpointOnly": true
+    },
+    {
+      "Id": "vipnet",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://infotecs.ru/press-center/publications/uvedomlenie-o-planakh-zaversheniya-prodazh-vipnet-coordinator-hw-4/",
+      "SourceSha256": "21da93f9373ae38ff665ee2d5ff2d31fae759a678d3e92876216e729ce683a21",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4831: Подтверждён; срок 2029-07-25 ФСБ №СФ/124-5134: Подтверждён; срок 2028-03-15",
+      "Profiles": [
+        {
+          "Number": "4831",
+          "Version": "ViPNet Coordinator HW 5",
+          "TrustLevel": 4,
+          "ProtectionClass": 4,
+          "Scheme": "МЭ",
+          "Families": [
+            "network",
+            "intrusion"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2029-07-25",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "ViPNet Coordinator HW 5",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования к МЭ, Профиль защиты МЭ(А четвертого класса защиты. ИТ.МЭ.А4.ПЗ), Профиль защиты МЭ(Б четвертого класса защиты. ИТ.МЭ.Б4.ПЗ), Требования к СОВ, Профили защиты СОВ(cети четвертого класса защиты. ИТ.СОВ.С4.ПЗ), Требования к МЭ NGFW(4)",
+          "ValidFrom": "2024-07-25",
+          "SupportUntil": "2029-07-25",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        },
+        {
+          "Number": "СФ/124-5134",
+          "Version": "ViPNet Coordinator HW 5 · исполнение КС3",
+          "TrustLevel": 0,
+          "ProtectionClass": 0,
+          "Scheme": "Не установлен",
+          "Families": [
+            "crypto"
+          ],
+          "Authority": "ФСБ",
+          "CryptoClasses": [
+            "КС3"
+          ],
+          "Until": "2028-03-15",
+          "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+          "RegistryEdition": "05.11.2026",
+          "RegistryStatus": "Подтверждён",
+          "RegisteredName": "Программно-аппаратный комплекс\nViPNet Coordinator HW 5\n(исполнения: ViPNet Coordinator HW50 на аппаратных платформах: HW50 N1, HW50 N2, HW50 N3, HW50 N4; ViPNet Coordinator HW100 на аппаратных платформах: HW100 N1, HW100 N2, HW100 N3, HW100 Q1, HW100 Q2; ViPNet Coordinator HW1000 на аппаратных платформах: HW1000 Q4, HW1000 Q7; ViPNet Coordinator HW1000 C на аппаратных платформах: HW1000 Q5, HW1000 Q8; ViPNet Coordinator HW1000 D на аппаратных платформах: HW1000 Q6, HW1000 Q9; ViPNet Coordinator HW2000 на аппаратных платформах: HW2000 Q4, HW2000 Q5; ViPNet Coodinator HW5000 на аппаратных платформах: HW5000 Q1, HW5000 Q2 со специальным программным обеспечением версии 5.3.2)",
+          "RegisteredRequirements": "соответствует Требованиям к средствам криптографической защиты информации, предназначенным для защиты информации, не содержащей сведений, составляющих государственную тайну, класса КС3 и может использоваться для криптографической защиты (шифрование и имитозащита данных, передаваемых в IP-пакетах по общим сетям передачи данных) информации, не содержащей сведений, составляющих государственную тайну",
+          "ValidFrom": "2025-03-15",
+          "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "usergate",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://usergate.com/pravovaya-informaciya/licenzii-sertifikaty",
+      "SourceSha256": "0125dbcd1cc3af363df32bd5a8cfc8fce62612e14b051ad7648a84e299ef86e6",
+      "SourceAvailable": false,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №3905: Подтверждён; срок 2031-03-26",
+      "Profiles": [
+        {
+          "Number": "3905",
+          "Version": "Межсетевой экран UserGate · исполнение №3905",
+          "TrustLevel": 4,
+          "ProtectionClass": 4,
+          "Scheme": "МЭ",
+          "Families": [
+            "network"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2031-03-26",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "изделие «Межсетевой экран «UserGate»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования к МЭ, Профиль защиты МЭ(А четвертого класса защиты. ИТ.МЭ.А4.ПЗ), Профиль защиты МЭ(Б четвертого класса защиты. ИТ.МЭ.Б4.ПЗ), Профиль защиты МЭ(Г четвертого класса защиты. ИТ.МЭ.Г4.ПЗ), Профиль защиты МЭ(Д четвертого класса защиты. ИТ.МЭ.Д4.ПЗ), Требования к СОВ, Профили защиты СОВ(cети четвертого класса защиты. ИТ.СОВ.С4.ПЗ)",
+          "ValidFrom": "2018-03-26",
+          "SupportUntil": "",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "ptnad",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://ptsecurity.com/docs/certificates/",
+      "SourceSha256": "b76391971396aa85fa90cae094bc997284d7428a58e92db1b285793e741fa08a",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4042: Подтверждён; срок 2028-11-30",
+      "Profiles": [
+        {
+          "Number": "4042",
+          "Version": "PT Network Attack Discovery · исполнение №4042",
+          "TrustLevel": 4,
+          "ProtectionClass": 4,
+          "Scheme": "СОВ",
+          "Families": [
+            "intrusion"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2028-11-30",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программное изделие «Система обнаружения и предотвращения вторжений Positive Technologies Network Attack Discovery»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования к СОВ, Профили защиты СОВ(cети четвертого класса защиты. ИТ.СОВ.С4.ПЗ)",
+          "ValidFrom": "2018-11-30",
+          "SupportUntil": "2029-06-01",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "siem",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://ptsecurity.com/products/mpsiem/",
+      "SourceSha256": "2f9c0bf12b872b9b83c57c82f02f9208684cfcdf6cbdc9f72d6582387a9b0c2c",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4980: Подтверждён; срок 2030-09-22",
+      "Profiles": [
+        {
+          "Number": "4980",
+          "Version": "MaxPatrol SIEM · необходимо подтвердить исполнение по формуляру",
+          "TrustLevel": 4,
+          "ProtectionClass": 0,
+          "Scheme": "ТУ",
+          "Families": [
+            "audit",
+            "incident"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2030-09-22",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программное изделие «Средство обеспечения безопасности информационных систем MaxPatrol»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования к САВЗ, Профиль защиты САВЗ(А четвертого класса защиты. ИТ.САВЗ.А4.ПЗ), Профиль защиты САВЗ(Б четвертого класса защиты. ИТ.САВЗ.Б4.ПЗ), Профиль защиты САВЗ(В четвертого класса защиты. ИТ.САВЗ.В4.ПЗ), ТУ, Требования к EDR(4)",
+          "ValidFrom": "2025-09-22",
+          "SupportUntil": "2031-09-22",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "ug-siem",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://usergate.com/pravovaya-informaciya/licenzii-sertifikaty",
+      "SourceSha256": "0125dbcd1cc3af363df32bd5a8cfc8fce62612e14b051ad7648a84e299ef86e6",
+      "SourceAvailable": false,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №5073: Подтверждён; срок 2031-06-10",
+      "Profiles": [
+        {
+          "Number": "5073",
+          "Version": "UserGate SIEM · исполнение №5073",
+          "TrustLevel": 4,
+          "ProtectionClass": 0,
+          "Scheme": "ТУ",
+          "Families": [
+            "audit",
+            "incident"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2031-06-10",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "платформа сбора, мониторинга, анализа данных и реагирования на угрозы информационной безопасности UserGate SIEM",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), ТУ",
+          "ValidFrom": "2026-06-10",
+          "SupportUntil": "",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "rv-siem",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://rvision.ru/news/r-vision-siem-poluchil-sertifikat-sootvetstviya-fstek-rossii",
+      "SourceSha256": "9eadcd70c2d58619912d6090f4aadfd1b2d121405d952297b8272369d0dc0f2d",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4888: Подтверждён; срок 2029-12-10",
+      "Profiles": [
+        {
+          "Number": "4888",
+          "Version": "R-Vision SIEM · сертифицированное исполнение",
+          "TrustLevel": 4,
+          "ProtectionClass": 0,
+          "Scheme": "ТУ",
+          "Families": [
+            "audit",
+            "incident"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2029-12-10",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программный комплекс «Система управления событиями информационной безопасности R-Vision Security Information and Event Management»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), ТУ",
+          "ValidFrom": "2024-12-10",
+          "SupportUntil": "",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "vm",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://ptsecurity.com/products/mp-vm/",
+      "SourceSha256": "45286b7fb5f2e538ec6220b520fbe0876314647ec1671940b749e52fa0b3ff86",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4980: Подтверждён; срок 2030-09-22",
+      "Profiles": [
+        {
+          "Number": "4980",
+          "Version": "MaxPatrol VM · необходимо подтвердить исполнение по формуляру",
+          "TrustLevel": 4,
+          "ProtectionClass": 0,
+          "Scheme": "ТУ",
+          "Families": [
+            "vulnerability",
+            "updates"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2030-09-22",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программное изделие «Средство обеспечения безопасности информационных систем MaxPatrol»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования к САВЗ, Профиль защиты САВЗ(А четвертого класса защиты. ИТ.САВЗ.А4.ПЗ), Профиль защиты САВЗ(Б четвертого класса защиты. ИТ.САВЗ.Б4.ПЗ), Профиль защиты САВЗ(В четвертого класса защиты. ИТ.САВЗ.В4.ПЗ), ТУ, Требования к EDR(4)",
+          "ValidFrom": "2025-09-22",
+          "SupportUntil": "2031-09-22",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "redcheck",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://www.redcheck.ru/",
+      "SourceSha256": "",
+      "SourceAvailable": false,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №3172: Подтверждён; срок 2030-06-23",
+      "Profiles": [
+        {
+          "Number": "3172",
+          "Version": "RedCheck · исполнение №3172",
+          "TrustLevel": 4,
+          "ProtectionClass": 0,
+          "Scheme": "ТУ",
+          "Families": [
+            "vulnerability",
+            "updates"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2030-06-23",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "средство анализа защищенности RedCheck",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), ТУ",
+          "ValidFrom": "2014-06-23",
+          "SupportUntil": "2030-06-23",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "scaner",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://etecs.ru/getscanervs/",
+      "SourceSha256": "6edfb960693dd3545b6e43bb5cc1031bbf60fb7037239b40cb8ce1395cc804ff",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №2204: Подтверждён; срок 2029-11-13",
+      "Profiles": [
+        {
+          "Number": "2204",
+          "Version": "Сканер-ВС 7 · сертифицированное исполнение",
+          "TrustLevel": 4,
+          "ProtectionClass": 0,
+          "Scheme": "ТУ",
+          "Families": [
+            "vulnerability"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2029-11-13",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программный комплекс «Средство анализа защищенности «Сканер-ВС»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), ТУ",
+          "ValidFrom": "2010-11-13",
+          "SupportUntil": "2030-11-13",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "rubackup",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://www.rubackup.ru/news/rubackup-poluchil-sertifikat-fstek-rossii-po-4-mu-urovnyu-doveriya/",
+      "SourceSha256": "6928afab2a13398dbd098044c19d080aeac03d29818cf775b9a450773caaf182",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4879: Подтверждён; срок 2029-11-25",
+      "Profiles": [
+        {
+          "Number": "4879",
+          "Version": "RuBackup · сертифицированное исполнение",
+          "TrustLevel": 4,
+          "ProtectionClass": 0,
+          "Scheme": "ТУ",
+          "Families": [
+            "availability"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2029-11-25",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программное изделие «Система резервного копирования «RuBackup»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), ТУ",
+          "ValidFrom": "2024-11-25",
+          "SupportUntil": "2050-12-31",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "cyber-storage",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://cyberprotect.ru/products/",
+      "SourceSha256": "347dd00be21f8eec9915ab87b5185357209a25b15697cc1c847f8907c9f62078",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №5049: Подтверждён; срок 2031-03-12",
+      "Profiles": [
+        {
+          "Number": "5049",
+          "Version": "Кибер Хранилище 6.0",
+          "TrustLevel": 4,
+          "ProtectionClass": 0,
+          "Scheme": "ТУ",
+          "Families": [
+            "availability"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2031-03-12",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программный комплекс «Кибер Хранилище»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), ТУ",
+          "ValidFrom": "2026-03-12",
+          "SupportUntil": "",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "cyber-backup",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://cyberprotect.ru/products/",
+      "SourceSha256": "347dd00be21f8eec9915ab87b5185357209a25b15697cc1c847f8907c9f62078",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4337: срок истёк 2025-12-11",
+      "Profiles": [
+        {
+          "Number": "4337",
+          "Version": "Кибер Бэкап · исполнение №4337",
+          "TrustLevel": 4,
+          "ProtectionClass": 0,
+          "Scheme": "ТУ",
+          "Families": [
+            "availability"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2025-12-11",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программный комплекс «Кибер Бэкап»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), ТУ",
+          "ValidFrom": "2020-12-11",
+          "SupportUntil": "2030-12-31",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "sterra",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://www.s-terra.ru/press/news/polucheny-sertifikaty-na-kriptoshlyuzy-s-terra-versii-5-0/",
+      "SourceSha256": "0c7b5c18173ba9ab76569afe044fff4c141a311352b87bbb8826e0f324cee123",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСБ №СФ/114-5056: Подтверждён; срок 2027-12-17 ФСБ №СФ/124-5057: Подтверждён; срок 2027-12-17 ФСБ №СФ/124-5054: Подтверждён; срок 2027-12-17 ФСБ №СФ/114-5058: Подтверждён; срок 2027-12-17 ФСБ №СФ/124-5059: Подтверждён; срок 2027-12-17 ФСБ №СФ/124-5055: Подтверждён; срок 2027-12-17",
+      "Profiles": [
+        {
+          "Number": "СФ/114-5056",
+          "Version": "Программно-аппаратный комплекс «С-Терра Шлюз». Версия 5.0 (исполнение «3-1»: «С-Терра Шлюз ST КС1») (в комплектации согласно формуляру РЛКЕ.00033-01 30 01)",
+          "TrustLevel": 0,
+          "ProtectionClass": 0,
+          "Scheme": "Не установлен",
+          "Families": [
+            "crypto"
+          ],
+          "Authority": "ФСБ",
+          "CryptoClasses": [
+            "КС1"
+          ],
+          "Until": "2027-12-17",
+          "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+          "RegistryEdition": "05.11.2026",
+          "RegistryStatus": "Подтверждён",
+          "RegisteredName": "Программно-аппаратный комплекс\n«С-Терра Шлюз».\nВерсия 5.0\n(исполнение «3-1»:\n«С-Терра Шлюз ST КС1»)\n\n(в комплектации согласно формуляру РЛКЕ.00033-01 30 01)",
+          "RegisteredRequirements": "соответствует Требованиям к средствам криптографической защиты информации, предназначенным для защиты информации, не содержащей сведений, составляющих государственную тайну, класса КС1 и может использоваться для криптографической защиты (шифрование и имитозащита пакетов по протоколам IPsec AH и/или IPsec ESP, криптографическая аутентификация абонентов при установлении соединения) информации, не содержащей сведений, составляющих государственную тайну",
+          "ValidFrom": "2024-12-17",
+          "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f",
+          "RegistryCheckedOn": "2026-12-07"
+        },
+        {
+          "Number": "СФ/124-5057",
+          "Version": "Программно-аппаратный комплекс «С-Терра Шлюз». Версия 5.0 (исполнение «3-3»: «С-Терра Шлюз ST КС2») (в комплектации согласно формуляру РЛКЕ.00033-01 30 01)",
+          "TrustLevel": 0,
+          "ProtectionClass": 0,
+          "Scheme": "Не установлен",
+          "Families": [
+            "crypto"
+          ],
+          "Authority": "ФСБ",
+          "CryptoClasses": [
+            "КС2"
+          ],
+          "Until": "2027-12-17",
+          "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+          "RegistryEdition": "05.11.2026",
+          "RegistryStatus": "Подтверждён",
+          "RegisteredName": "Программно-аппаратный комплекс\n«С-Терра Шлюз».\nВерсия 5.0\n(исполнение «3-3»:\n«С-Терра Шлюз ST КС2»)\n\n(в комплектации согласно формуляру РЛКЕ.00033-01 30 01)",
+          "RegisteredRequirements": "соответствует Требованиям к средствам криптографической защиты информации, предназначенным для защиты информации, не содержащей сведений, составляющих государственную тайну, класса КС2 и может использоваться для криптографической защиты (шифрование и имитозащита пакетов по протоколам IPsec AH и/или IPsec ESP, криптографическая аутентификация абонентов при установлении соединения) информации, не содержащей сведений, составляющих государственную тайну",
+          "ValidFrom": "2024-12-17",
+          "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f",
+          "RegistryCheckedOn": "2026-12-07"
+        },
+        {
+          "Number": "СФ/124-5054",
+          "Version": "Программно-аппаратный комплекс «С-Терра Шлюз». Версия 5.0 (исполнение «3-5»: «С-Терра Шлюз ST КС3») (в комплектации согласно формуляру РЛКЕ.00033-01 30 02)",
+          "TrustLevel": 0,
+          "ProtectionClass": 0,
+          "Scheme": "Не установлен",
+          "Families": [
+            "crypto"
+          ],
+          "Authority": "ФСБ",
+          "CryptoClasses": [
+            "КС3"
+          ],
+          "Until": "2027-12-17",
+          "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+          "RegistryEdition": "05.11.2026",
+          "RegistryStatus": "Подтверждён",
+          "RegisteredName": "Программно-аппаратный комплекс\n«С-Терра Шлюз».\nВерсия 5.0\n(исполнение «3-5»:\n«С-Терра Шлюз ST КС3»)\n\n(в комплектации согласно формуляру РЛКЕ.00033-01 30 02)",
+          "RegisteredRequirements": "соответствует Требованиям к средствам криптографической защиты информации, предназначенным для защиты информации, не содержащей сведений, составляющих государственную тайну, класса КС3 и может использоваться для криптографической защиты (шифрование и имитозащита пакетов по протоколам IPsec AH и/или IPsec ESP, криптографическая аутентификация абонентов при установлении соединения) информации, не содержащей сведений, составляющих государственную тайну",
+          "ValidFrom": "2024-12-17",
+          "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f",
+          "RegistryCheckedOn": "2026-12-07"
+        },
+        {
+          "Number": "СФ/114-5058",
+          "Version": "Программно-аппаратный комплекс «С-Терра Шлюз». Версия 5.0 (исполнение «5-1»: «С-Терра Шлюз DP ST КС1») (в комплектации согласно формуляру РЛКЕ.00033-01 30 01)",
+          "TrustLevel": 0,
+          "ProtectionClass": 0,
+          "Scheme": "Не установлен",
+          "Families": [
+            "crypto"
+          ],
+          "Authority": "ФСБ",
+          "CryptoClasses": [
+            "КС1"
+          ],
+          "Until": "2027-12-17",
+          "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+          "RegistryEdition": "05.11.2026",
+          "RegistryStatus": "Подтверждён",
+          "RegisteredName": "Программно-аппаратный комплекс\n«С-Терра Шлюз».\nВерсия 5.0\n(исполнение «5-1»:\n«С-Терра Шлюз DP ST КС1»)\n\n(в комплектации согласно формуляру РЛКЕ.00033-01 30 01)",
+          "RegisteredRequirements": "соответствует Требованиям к средствам криптографической защиты информации, предназначенным для защиты информации, не содержащей сведений, составляющих государственную тайну, класса КС1 и может использоваться для криптографической защиты (шифрование и имитозащита пакетов по протоколам IPsec AH и/или IPsec ESP, криптографическая аутентификация абонентов при установлении соединения) информации, не содержащей сведений, составляющих государственную тайну",
+          "ValidFrom": "2024-12-17",
+          "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f",
+          "RegistryCheckedOn": "2026-12-07"
+        },
+        {
+          "Number": "СФ/124-5059",
+          "Version": "Программно-аппаратный комплекс «С-Терра Шлюз». Версия 5.0 (исполнение «5-3»: «С-Терра Шлюз DP ST КС2») (в комплектации согласно формуляру РЛКЕ.00033-01 30 01)",
+          "TrustLevel": 0,
+          "ProtectionClass": 0,
+          "Scheme": "Не установлен",
+          "Families": [
+            "crypto"
+          ],
+          "Authority": "ФСБ",
+          "CryptoClasses": [
+            "КС2"
+          ],
+          "Until": "2027-12-17",
+          "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+          "RegistryEdition": "05.11.2026",
+          "RegistryStatus": "Подтверждён",
+          "RegisteredName": "Программно-аппаратный комплекс\n«С-Терра Шлюз».\nВерсия 5.0\n(исполнение «5-3»:\n«С-Терра Шлюз DP ST КС2»)\n\n(в комплектации согласно формуляру РЛКЕ.00033-01 30 01)",
+          "RegisteredRequirements": "соответствует Требованиям к средствам криптографической защиты информации, предназначенным для защиты информации, не содержащей сведений, составляющих государственную тайну, класса КС2 и может использоваться для криптографической защиты (шифрование и имитозащита пакетов по протоколам IPsec AH и/или IPsec ESP, криптографическая аутентификация абонентов при установлении соединения) информации, не содержащей сведений, составляющих государственную тайну",
+          "ValidFrom": "2024-12-17",
+          "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f",
+          "RegistryCheckedOn": "2026-12-07"
+        },
+        {
+          "Number": "СФ/124-5055",
+          "Version": "Программно-аппаратный комплекс «С-Терра Шлюз». Версия 5.0 (исполнение «5-5»: «С-Терра Шлюз DP ST КС3») (в комплектации согласно формуляру РЛКЕ.00033-01 30 02)",
+          "TrustLevel": 0,
+          "ProtectionClass": 0,
+          "Scheme": "Не установлен",
+          "Families": [
+            "crypto"
+          ],
+          "Authority": "ФСБ",
+          "CryptoClasses": [
+            "КС3"
+          ],
+          "Until": "2027-12-17",
+          "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+          "RegistryEdition": "05.11.2026",
+          "RegistryStatus": "Подтверждён",
+          "RegisteredName": "Программно-аппаратный комплекс\n«С-Терра Шлюз».\nВерсия 5.0\n(исполнение «5-5»:\n«С-Терра Шлюз DP ST КС3»)\n\n(в комплектации согласно формуляру РЛКЕ.00033-01 30 02)",
+          "RegisteredRequirements": "соответствует Требованиям к средствам криптографической защиты информации, предназначенным для защиты информации, не содержащей сведений, составляющих государственную тайну, класса КС3 и может использоваться для криптографической защиты (шифрование и имитозащита пакетов по протоколам IPsec AH и/или IPsec ESP, криптографическая аутентификация абонентов при установлении соединения) информации, не содержащей сведений, составляющих государственную тайну",
+          "ValidFrom": "2024-12-17",
+          "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "csp",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://cryptopro.ru/certificates?page=1&pid=1417",
+      "SourceSha256": "3efd32ba9e22af44604b6c3e5249a3515584c22a172ca43921ba7bd2708f7459",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСБ №СФ/124-4869: Подтверждён; срок 2027-05-01",
+      "Profiles": [
+        {
+          "Number": "СФ/124-4869",
+          "Version": "КриптоПро CSP 5.0 R3 · 3-Base",
+          "TrustLevel": 0,
+          "ProtectionClass": 0,
+          "Scheme": "Не установлен",
+          "Families": [
+            "crypto"
+          ],
+          "Authority": "ФСБ",
+          "CryptoClasses": [
+            "КС3"
+          ],
+          "Until": "2027-05-01",
+          "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+          "RegistryEdition": "05.11.2026",
+          "RegistryStatus": "Подтверждён",
+          "RegisteredName": "СКЗИ\n«КриптоПро CSP»\nверсия 5.0 R3 КС3\n(исполнение 3-Base)\n\n(образцы с № 385Б3А-001102 по № 385Б3А-051000)",
+          "RegisteredRequirements": "соответствует Требованиям к средствам криптографической защиты информации, предназначенным для защиты информации, не содержащей сведений, составляющих государственную тайну, класса КС3, Требованиям к средствам электронной подписи, утверждённым приказом ФСБ России от 27 декабря 2011 г. № 796, установленным для класса КС3, и может использоваться для криптографической защиты (создание и управление ключевой информацией, шифрование файлов и данных, содержащихся в областях оперативной памяти (в том числе, с использованием протокола EFS), и IP-трафика, вычисление имитовставки для файлов и данных, содержащихся в областях оперативной памяти, и IP-трафика, вычисление значения хэш-функции для файлов и данных, содержащихся в областях оперативной памяти, защита TLS-соединений, криптографическая аутентификация абонентов при установлении соединения, создание электронной подписи, проверка электронной подписи, создание ключа электронной подписи, создание ключа проверки электронной подписи) информации, не содержащей сведений, составляющих государственную тайну",
+          "ValidFrom": "2024-05-01",
+          "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "vip-csp",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://www.infotecs.ru/products/vipnet-csp/",
+      "SourceSha256": "2a56febbda0331ab119f5a66d10ba77e6679f5f1539901ebe86c408a54cae3c4",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСБ №СФ/124-5651: Не найден; срок 2028-12-31 ФСБ №СФ/124-4702: Подтверждён; срок 2026-12-28 ФСБ №СФ/124-4702: Подтверждён; срок 2026-12-28 ФСБ №СФ/124-4702: Подтверждён; срок 2026-12-28 №5651 из новости отсутствует в опубликованной выписке: не включён в подбор. №4702 подтверждён только до 28.12.2026.",
+      "Profiles": [
+        {
+          "Number": "СФ/124-5651",
+          "Version": "ViPNet CSP 4.4.8 · исполнения 1–6",
+          "TrustLevel": 0,
+          "ProtectionClass": 0,
+          "Scheme": "Не установлен",
+          "Families": [
+            "crypto"
+          ],
+          "Authority": "ФСБ",
+          "CryptoClasses": [
+            "КС1",
+            "КС2",
+            "КС3"
+          ],
+          "Until": "2028-12-31",
+          "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+          "RegistryEdition": "05.11.2026",
+          "RegistryStatus": "Не найден",
+          "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f",
+          "RegistryCheckedOn": "2026-12-07"
+        },
+        {
+          "Number": "СФ/124-4702",
+          "Version": "ViPNet CSP 4.4.8 · КС1 · исполнения 1, 4 по №4702",
+          "TrustLevel": 0,
+          "ProtectionClass": 0,
+          "Scheme": "Не установлен",
+          "Families": [
+            "crypto"
+          ],
+          "Authority": "ФСБ",
+          "CryptoClasses": [
+            "КС1"
+          ],
+          "Until": "2026-12-28",
+          "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+          "RegistryEdition": "05.11.2026",
+          "RegistryStatus": "Подтверждён",
+          "RegisteredName": "СКЗИ\nViPNet CSP 4.4\n(Версия 4.4.8)\n(исполнения: 1, 2, 3, 4, 5, 6)",
+          "RegisteredRequirements": "соответствует Требованиям к средствам криптографической защиты информации, предназначенным для защиты информации, не содержащей сведений, составляющих государственную тайну, класса КС1 (для исполнений: 1, 4), класса КС2 (для исполнений: 2, 5), класса КС3 (для исполнений: 3, 6), Требованиям к средствам электронной подписи, утверждённым приказом ФСБ России от 27 декабря 2011 г. № 796, установленным для класса КС1 (для исполнений: 1, 4), класса КС2 (для исполнений: 2, 5), класса КС3 (для исполнений: 3, 6), и может использоваться для криптографической защиты (создание и управление ключевой информацией, шифрование файлов и данных, содержащихся в областях оперативной памяти, вычисление имитовставки для файлов и данных, содержащихся в областях оперативной памяти, вычисление значения хэш-функции для файлов и данных, содержащихся в областях оперативной памяти, защита TLS-соединений, криптографическая аутентификация абонентов при установлении соединения, создание электронной подписи, проверка электронной подписи, создание ключа электронной подписи, создание ключа проверки электронной подписи) информации, не содержащей сведений, составляющих государственную тайну",
+          "ValidFrom": "2023-12-28",
+          "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f",
+          "RegistryCheckedOn": "2026-12-07"
+        },
+        {
+          "Number": "СФ/124-4702",
+          "Version": "ViPNet CSP 4.4.8 · КС2 · исполнения 2, 5 по №4702",
+          "TrustLevel": 0,
+          "ProtectionClass": 0,
+          "Scheme": "Не установлен",
+          "Families": [
+            "crypto"
+          ],
+          "Authority": "ФСБ",
+          "CryptoClasses": [
+            "КС2"
+          ],
+          "Until": "2026-12-28",
+          "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+          "RegistryEdition": "05.11.2026",
+          "RegistryStatus": "Подтверждён",
+          "RegisteredName": "СКЗИ\nViPNet CSP 4.4\n(Версия 4.4.8)\n(исполнения: 1, 2, 3, 4, 5, 6)",
+          "RegisteredRequirements": "соответствует Требованиям к средствам криптографической защиты информации, предназначенным для защиты информации, не содержащей сведений, составляющих государственную тайну, класса КС1 (для исполнений: 1, 4), класса КС2 (для исполнений: 2, 5), класса КС3 (для исполнений: 3, 6), Требованиям к средствам электронной подписи, утверждённым приказом ФСБ России от 27 декабря 2011 г. № 796, установленным для класса КС1 (для исполнений: 1, 4), класса КС2 (для исполнений: 2, 5), класса КС3 (для исполнений: 3, 6), и может использоваться для криптографической защиты (создание и управление ключевой информацией, шифрование файлов и данных, содержащихся в областях оперативной памяти, вычисление имитовставки для файлов и данных, содержащихся в областях оперативной памяти, вычисление значения хэш-функции для файлов и данных, содержащихся в областях оперативной памяти, защита TLS-соединений, криптографическая аутентификация абонентов при установлении соединения, создание электронной подписи, проверка электронной подписи, создание ключа электронной подписи, создание ключа проверки электронной подписи) информации, не содержащей сведений, составляющих государственную тайну",
+          "ValidFrom": "2023-12-28",
+          "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f",
+          "RegistryCheckedOn": "2026-12-07"
+        },
+        {
+          "Number": "СФ/124-4702",
+          "Version": "ViPNet CSP 4.4.8 · КС3 · исполнения 3, 6 по №4702",
+          "TrustLevel": 0,
+          "ProtectionClass": 0,
+          "Scheme": "Не установлен",
+          "Families": [
+            "crypto"
+          ],
+          "Authority": "ФСБ",
+          "CryptoClasses": [
+            "КС3"
+          ],
+          "Until": "2026-12-28",
+          "RegistrySourceUrl": "http://clsz.fsb.ru/files/download/svedeniya_po_sertifikatam_051126.doc",
+          "RegistryEdition": "05.11.2026",
+          "RegistryStatus": "Подтверждён",
+          "RegisteredName": "СКЗИ\nViPNet CSP 4.4\n(Версия 4.4.8)\n(исполнения: 1, 2, 3, 4, 5, 6)",
+          "RegisteredRequirements": "соответствует Требованиям к средствам криптографической защиты информации, предназначенным для защиты информации, не содержащей сведений, составляющих государственную тайну, класса КС1 (для исполнений: 1, 4), класса КС2 (для исполнений: 2, 5), класса КС3 (для исполнений: 3, 6), Требованиям к средствам электронной подписи, утверждённым приказом ФСБ России от 27 декабря 2011 г. № 796, установленным для класса КС1 (для исполнений: 1, 4), класса КС2 (для исполнений: 2, 5), класса КС3 (для исполнений: 3, 6), и может использоваться для криптографической защиты (создание и управление ключевой информацией, шифрование файлов и данных, содержащихся в областях оперативной памяти, вычисление имитовставки для файлов и данных, содержащихся в областях оперативной памяти, вычисление значения хэш-функции для файлов и данных, содержащихся в областях оперативной памяти, защита TLS-соединений, криптографическая аутентификация абонентов при установлении соединения, создание электронной подписи, проверка электронной подписи, создание ключа электронной подписи, создание ключа проверки электронной подписи) информации, не содержащей сведений, составляющих государственную тайну",
+          "ValidFrom": "2023-12-28",
+          "RegistrySha256": "49456e9f94f682fc925c4587194c97cf81b56ceacdcac3d7bf8af464817b0e1f",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "vgate",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://www.securitycode.net/products/vgate/",
+      "SourceSha256": "a25054e864453551978c219908cd79aba31c3915bebe094056204831472b9dfb",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №2308: Подтверждён; срок 2030-03-28",
+      "Profiles": [
+        {
+          "Number": "2308",
+          "Version": "vGate R2 · исполнение №2308",
+          "TrustLevel": 4,
+          "ProtectionClass": 5,
+          "Scheme": "СВТ",
+          "Families": [
+            "virtual"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2030-03-28",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "cредство защиты информации «vGate R2»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования к МЭ, Профиль защиты МЭ(Б четвертого класса защиты. ИТ.МЭ.Б4.ПЗ), РД СВТ(5)",
+          "ValidFrom": "2011-03-28",
+          "SupportUntil": "",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "dallas-vi",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://dallaslock.ru/about/sertifikaty/",
+      "SourceSha256": "b7c3f317dee5e21e580793c111a9e7bb181890aa03d68f5d3a60bc313a0fa9f0",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №3837: срок истёк 2025-12-18",
+      "Profiles": [
+        {
+          "Number": "3837",
+          "Version": "СЗИ ВИ Dallas Lock",
+          "TrustLevel": 4,
+          "ProtectionClass": 5,
+          "Scheme": "СВТ",
+          "Families": [
+            "virtual"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2025-12-18",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "cистема защиты информации в виртуальных инфраструктурах «Dallas Lock»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), РД СВТ(5)",
+          "ValidFrom": "2017-12-18",
+          "SupportUntil": "2031-12-18",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "luntry",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://rt-solar.ru/products/luntry/certified_fstec_1c/",
+      "SourceSha256": "d938dc29c343f10c5b70a736c6fd10a94aff4129b66e41ed5d58312f36673cb1",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №5116: Подтверждён; срок 2031-09-30",
+      "Profiles": [
+        {
+          "Number": "5116",
+          "Version": "Luntry Certified 1.0c",
+          "TrustLevel": 4,
+          "ProtectionClass": 0,
+          "Scheme": "ТУ",
+          "Families": [
+            "containers"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2031-09-30",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программное обеспечение Luntry (Лантри) Certified",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), ТУ",
+          "ValidFrom": "2026-09-30",
+          "SupportUntil": "",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "kcs",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://www.kaspersky.ru/about/press-releases/kaspersky-container-security-uspeshno-proshyol-sertifikaciyu-fstek",
+      "SourceSha256": "5a537351e17bdc7db0782813ebaf9a8b49855b4f76a887b6481d2408d0260372",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №5122: Подтверждён; срок 2031-10-23",
+      "Profiles": [
+        {
+          "Number": "5122",
+          "Version": "Kaspersky Container Security 2.2.2.0",
+          "TrustLevel": 4,
+          "ProtectionClass": 4,
+          "Scheme": "САВЗ",
+          "Families": [
+            "containers"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2031-10-23",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программное изделие «Kaspersky Security для контейнеров»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования к САВЗ, Профиль защиты САВЗ(Б четвертого класса защиты. ИТ.САВЗ.Б4.ПЗ)",
+          "ValidFrom": "2026-10-23",
+          "SupportUntil": "",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false,
+      "AdditionalSourceUrls": [
+        "https://www.kaspersky.ru/about/press-releases/kaspersky-container-security-uspeshno-proshyol-sertifikaciyu-fstek"
+      ]
+    },
+    {
+      "Id": "garda-waf",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://garda.ai/blog/news/garda-sertifitsirovala-flagmanskiy-produkt-garda-waf-po-trebovaniyam-fstek-rossii",
+      "SourceSha256": "1c148810318dee018b4695a7cbfcfa5cba7365780d98ff470600483d7c3912c2",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №5066: Подтверждён; срок 2031-05-07",
+      "Profiles": [
+        {
+          "Number": "5066",
+          "Version": "Гарда WAF · сертифицированное исполнение",
+          "TrustLevel": 4,
+          "ProtectionClass": 4,
+          "Scheme": "МЭ",
+          "Families": [
+            "web",
+            "api"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2031-05-07",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "межсетевой экран уровня приложений «Гарда WAF»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования к МЭ, Профиль защиты МЭ(Г четвертого класса защиты. ИТ.МЭ.Г4.ПЗ)",
+          "ValidFrom": "2026-05-07",
+          "SupportUntil": "",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "ug-waf",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://usergate.com/news/usergate-obnovil-sertifikat-fstek-na-svoj-flagmanskij-produkt-12130",
+      "SourceSha256": "0125dbcd1cc3af363df32bd5a8cfc8fce62612e14b051ad7648a84e299ef86e6",
+      "SourceAvailable": false,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. Сертификат конкретного СЗИ не подтверждён. В подбор не включается. Сертификат №3905 на межсетевой экран UserGate не перенесён автоматически на отдельную карточку UserGate WAF.",
+      "Profiles": [],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "dallas-waf",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://dallaslock.ru/about/sertifikaty/",
+      "SourceSha256": "b7c3f317dee5e21e580793c111a9e7bb181890aa03d68f5d3a60bc313a0fa9f0",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4863: Подтверждён; срок 2029-10-08",
+      "Profiles": [
+        {
+          "Number": "4863",
+          "Version": "WAF Dallas Lock",
+          "TrustLevel": 4,
+          "ProtectionClass": 4,
+          "Scheme": "МЭ",
+          "Families": [
+            "web",
+            "api"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2029-10-08",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "Шлюз безопасности Web Application Firewall (WAF) «Dallas Lock» («WAF Dallas Lock»)",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования к МЭ, Профиль защиты МЭ(Б четвертого класса защиты. ИТ.МЭ.Б4.ПЗ), Профиль защиты МЭ(Г четвертого класса защиты. ИТ.МЭ.Г4.ПЗ), Требования к СОВ, Профили защиты СОВ(cети четвертого класса защиты. ИТ.СОВ.С4.ПЗ)",
+          "ValidFrom": "2024-10-08",
+          "SupportUntil": "",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "garda-db",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://garda.ai/products/data-protection/dbf",
+      "SourceSha256": "3fcdc0cdd0cc5bab95839828668c5a87b7c0e32699ec7a357b31c403e13014c2",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4443: Подтверждён; срок 2031-08-20",
+      "Profiles": [
+        {
+          "Number": "4443",
+          "Version": "Гарда DBF · сертифицированное исполнение",
+          "TrustLevel": 4,
+          "ProtectionClass": 0,
+          "Scheme": "ТУ",
+          "Families": [
+            "database"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2031-08-20",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программный комплекс «Гарда DBF»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), ТУ",
+          "ValidFrom": "2021-08-20",
+          "SupportUntil": "2032-12-31",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "red-db",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://rdb.red-soft.ru/about/news/novosti/prodleno-deystvie-sertifikata-fstek-rossii-dlya-subd-red-baza-dannykh-4-uroven-doveriya-i-4-klass-za/",
+      "SourceSha256": "921459781a148d4ace7b8df00632ad557fdc27810e9051ac91ad915b5f7f3cfd",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №2729: Подтверждён; срок 2028-10-08",
+      "Profiles": [
+        {
+          "Number": "2729",
+          "Version": "РЕД База Данных 3.0 / 5.0 · сверить исполнение",
+          "TrustLevel": 4,
+          "ProtectionClass": 4,
+          "Scheme": "СУБД",
+          "Families": [
+            "database"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2028-10-08",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "система управления базами данных «Ред База Данных»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), ТУ, Требования к СУБД(4)",
+          "ValidFrom": "2012-10-08",
+          "SupportUntil": "2030-10-08",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "safe-mobile",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://safe-mobile.ru/faq/security-and-certifications/",
+      "SourceSha256": "45530ad7bd52f7f2a4a0c66c5bf4e3e71453ba4588344ab3f4f92eddfc5c43f8",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4845: Подтверждён; срок 2029-08-30",
+      "Profiles": [
+        {
+          "Number": "4845",
+          "Version": "UEM SafeMobile · сертифицированное исполнение",
+          "TrustLevel": 4,
+          "ProtectionClass": 0,
+          "Scheme": "ТУ",
+          "Families": [
+            "mobile"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2029-08-30",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программный комплекс UEM SafeMobile",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования доверия(6), ТУ",
+          "ValidFrom": "2024-08-30",
+          "SupportUntil": "",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "aurora-center",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://auroraos.ru/tpost/kal7jc1ef1-fstek-rossii-prodlila-sertifikat-na-os-a",
+      "SourceSha256": "90df8ad3691ea044575e69a834a1cd0052b851b96b27af8f2a756814ebeb6d23",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4203: Подтверждён; срок 2029-12-30",
+      "Profiles": [
+        {
+          "Number": "4203",
+          "Version": "Аврора Центр · сертифицированное исполнение",
+          "TrustLevel": 4,
+          "ProtectionClass": 0,
+          "Scheme": "ТУ",
+          "Families": [
+            "mobile"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2029-12-30",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "прикладное программное обеспечение «Аврора Центр»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), ТУ",
+          "ValidFrom": "2019-12-30",
+          "SupportUntil": "",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "garda-ddos",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://garda.ai/blog/news/obnovlennaya-versiya-garda-anti-ddos-proshla-sertifikatsiyu-fstek-rossii",
+      "SourceSha256": "eb5d33317aa39e21973173e66c3fa789dad06bc616fe5d8bd4ad418358318f9f",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №5013: Подтверждён; срок 2030-12-17",
+      "Profiles": [
+        {
+          "Number": "5013",
+          "Version": "Гарда Anti-DDoS · новая сертифицированная версия",
+          "TrustLevel": 4,
+          "ProtectionClass": 4,
+          "Scheme": "Защита от отказа в обслуживании",
+          "Families": [
+            "dos"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2030-12-17",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программный комплекс «Гарда Anti-DDoS»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования к СЗИ от DDoS(4), ТУ",
+          "ValidFrom": "2025-12-17",
+          "SupportUntil": "",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "solar-ddos",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://rt-solar.ru/products/",
+      "SourceSha256": "431eb0d22e9d7158285726f9ad29fe11d32ed3b61b09c77b941ab0bb18d5bb90",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. Сертификат конкретного СЗИ не подтверждён. В подбор не включается.",
+      "Profiles": [],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "orion",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://portal.bolid.ru/projects/iso-orion/safety-and-security/access-control/",
+      "SourceSha256": "d1cbd2768f851f50fbee9d5e282832b3810c6d9950dda70301840bd69f00b665",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. Сертификат конкретного СЗИ не подтверждён. В подбор не включается.",
+      "Profiles": [],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "strazh",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://products.rubezh.ru/solutions/strazh/",
+      "SourceSha256": "c37b1b5ed9f9cf29bae227b86028828bb91313ca92fe60706b3d06b91fd67de5",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. Сертификат конкретного СЗИ не подтверждён. В подбор не включается.",
+      "Profiles": [],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "ptisim",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://ptsecurity.com/products/isim/",
+      "SourceSha256": "95948d531858b74fcaf3155a3a1cdabb925acc378c85fe81d68133b88d847159",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4182: Подтверждён; срок 2030-08-08",
+      "Profiles": [
+        {
+          "Number": "4182",
+          "Version": "PT ISIM · исполнение №4182",
+          "TrustLevel": 4,
+          "ProtectionClass": 4,
+          "Scheme": "СОВ",
+          "Families": [
+            "iot"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2030-08-08",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программное изделие «Система мониторинга защищенности и управления инцидентами информационной безопасности промышленных систем Positive Technologies Industrial Security Incident Manager»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования к САВЗ, Профиль защиты САВЗ(А четвертого класса защиты. ИТ.САВЗ.А4.ПЗ), Профиль защиты САВЗ(Б четвертого класса защиты. ИТ.САВЗ.Б4.ПЗ), Профиль защиты САВЗ(В четвертого класса защиты. ИТ.САВЗ.В4.ПЗ), Требования к СОВ, Профили защиты СОВ(cети четвертого класса защиты. ИТ.СОВ.С4.ПЗ), ЗБ, Требования к EDR(4)",
+          "ValidFrom": "2019-12-09",
+          "SupportUntil": "2030-08-08",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "kics",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://support.kaspersky.ru/corporate/lifecycle/certified-versions",
+      "SourceSha256": "73d757ef2e98105eeaae68fe1545adecbadd3400f4b8a61ad7c52879e14a7312",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №4027: Подтверждён; срок 2028-10-25",
+      "Profiles": [
+        {
+          "Number": "4027",
+          "Version": "KICS for Networks 4.3.0.231",
+          "TrustLevel": 4,
+          "ProtectionClass": 4,
+          "Scheme": "СОВ",
+          "Families": [
+            "iot"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2028-10-25",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программное изделие «Kaspersky Industrial CyberSecurity for Networks»",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования к СОВ, Профили защиты СОВ(cети четвертого класса защиты. ИТ.СОВ.С4.ПЗ), ЗБ",
+          "ValidFrom": "2018-10-25",
+          "SupportUntil": "2028-10-25",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "drweb-mail",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://company.drweb.ru/licenses_and_certificates/fstek/",
+      "SourceSha256": "78961e5e347669df4dee436bd9e7c16906b2c2214f08ba46777a3ae006978695",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №3509: Подтверждён; срок 2029-01-27",
+      "Profiles": [
+        {
+          "Number": "3509",
+          "Version": "Dr.Web Mail Security Suite · в составе сертифицированного ESS",
+          "TrustLevel": 2,
+          "ProtectionClass": 2,
+          "Scheme": "САВЗ",
+          "Families": [
+            "mail"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2029-01-27",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "Dr.Web Enterprise Security Suite",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(2), Требования доверия(4), Требования к САВЗ, Профиль защиты САВЗ(А второго класса защиты. ИТ.САВЗ.А2.ПЗ), Профиль защиты САВЗ(А четвертого класса защиты. ИТ.САВЗ.А4.ПЗ), Профиль защиты САВЗ(Б второго класса защиты. ИТ.САВЗ.Б2.ПЗ), Профиль защиты САВЗ(Б четвертого класса защиты. ИТ.САВЗ.Б4.ПЗ), Профиль защиты САВЗ(В второго класса защиты. ИТ.САВЗ.В2.ПЗ), Профиль защиты САВЗ(В четвертого класса защиты. ИТ.САВЗ.В4.ПЗ), Профиль защиты САВЗ(Г второго класса защиты. ИТ.САВЗ.Г2.ПЗ), Профиль защиты САВЗ(Г четвертого класса защиты. ИТ.САВЗ.Г4.ПЗ), ЗБ",
+          "ValidFrom": "2016-01-27",
+          "SupportUntil": "2031-12-31",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    },
+    {
+      "Id": "ksmg",
+      "CheckedOn": "2026-12-07",
+      "SourceUrl": "https://support.kaspersky.ru/corporate/lifecycle/certified-versions",
+      "SourceSha256": "73d757ef2e98105eeaae68fe1545adecbadd3400f4b8a61ad7c52879e14a7312",
+      "SourceAvailable": true,
+      "AuditNote": "Сопоставлено с официальной выгрузкой ФСТЭК от 04.12.2026 и выпиской ФСБ от 05.11.2026. ФСТЭК №3864: Подтверждён; срок 2031-01-16",
+      "Profiles": [
+        {
+          "Number": "3864",
+          "Version": "KSMG 3.1.0.9599 · appliance",
+          "TrustLevel": 4,
+          "ProtectionClass": 4,
+          "Scheme": "САВЗ",
+          "Families": [
+            "mail"
+          ],
+          "Authority": "ФСТЭК",
+          "CryptoClasses": [],
+          "Until": "2031-01-16",
+          "RegistrySourceUrl": "https://reestr.fstec.ru/reg3?option=com_rajax&module=rfiles&method=download&format=file&mod=209&file=1",
+          "RegistrySha256": "f2d476507ed9dc65d1b5f9e6d212336db173053155462baf970c3a573d15244f",
+          "RegistryEdition": "04.12.2026",
+          "RegisteredName": "программное изделие «Kaspersky Secure Mail Gateway» (исполнение appliance)",
+          "RegisteredRequirements": "Соответствует требованиям документов: Требования доверия(4), Требования к САВЗ, Профиль защиты САВЗ(Б четвертого класса защиты. ИТ.САВЗ.Б4.ПЗ), ЗБ",
+          "ValidFrom": "2018-01-16",
+          "SupportUntil": "2031-01-16",
+          "RegistryStatus": "Подтверждён",
+          "RegistryCheckedOn": "2026-12-07"
+        }
+      ],
+      "Platforms": [],
+      "EndpointOnly": false
+    }
+  ]
+}

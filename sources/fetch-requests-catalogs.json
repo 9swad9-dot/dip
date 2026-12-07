@@ -1,0 +1,74 @@
+[
+  {
+    "file": "mirror-components.html",
+    "url": "https://service.securitm.ru/bdu/components",
+    "finalUrl": "https://service.securitm.ru/bdu/components",
+    "downloadedAt": "2026-12-02T19:10:36.530520+00:00",
+    "sha256": "1076466f07988d33900952c823e337e8bd59bb03ecefbd48ff8eb44a8c51b053",
+    "bytes": 170385,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "file": "mirror-negatives.html",
+    "url": "https://service.securitm.ru/bdu/negatives",
+    "finalUrl": "https://service.securitm.ru/bdu/negatives",
+    "downloadedAt": "2026-12-02T19:10:36.472461+00:00",
+    "sha256": "cea40100a16d4afc9ce5ec0630b15004ed4a337a64e4cf89d219394d6c7283de",
+    "bytes": 129049,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "file": "mirror-objects.html",
+    "url": "https://service.securitm.ru/bdu/objects",
+    "finalUrl": "https://service.securitm.ru/bdu/objects",
+    "downloadedAt": "2026-12-02T19:10:36.432808+00:00",
+    "sha256": "d30541961a65368b0bb92ccd4ed20f06a3a041c04897a0c068e99ca823bb13d6",
+    "bytes": 121443,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "file": "mirror-potential.html",
+    "url": "https://service.securitm.ru/bdu/potential",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "mirror-defenses.html",
+    "url": "https://service.securitm.ru/bdu/defenses",
+    "finalUrl": "https://service.securitm.ru/bdu/defenses",
+    "downloadedAt": "2026-12-02T19:10:36.975947+00:00",
+    "sha256": "b62051a99dd4754b83d2ea0249deed7b962e8281e12a805b199559e168346e49",
+    "bytes": 151883,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "file": "mirror-technic-sample.html",
+    "url": "https://service.securitm.ru/bdu/technic/sp-1-1",
+    "finalUrl": "https://service.securitm.ru/bdu/technic/sp-1-1",
+    "downloadedAt": "2026-12-02T19:10:37.280813+00:00",
+    "sha256": "da75a1dbe3382579f7914b318e6756a0f7578e642da6717271c7b38c3b19ce8e",
+    "bytes": 178625,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  },
+  {
+    "file": "mirror-threat-sample.html",
+    "url": "https://service.securitm.ru/bdu/threat/ubi-1",
+    "finalUrl": "https://service.securitm.ru/bdu/threat/ubi-1",
+    "downloadedAt": "2026-12-02T19:10:37.308772+00:00",
+    "sha256": "74166e3f7ed84064dbb28a45b2e061883a4cafd31e96691d4423489e0a90a9a1",
+    "bytes": 211348,
+    "lastModified": null,
+    "contentType": "text/html; charset=utf-8",
+    "status": "downloaded"
+  }
+]
